@@ -1,9 +1,5 @@
 # PPTBridge SK FAQ
 
-## Where are the official installers?
-
-Use the [official installer page](https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads) to see the current packages and access instructions. Downloaded packages run without an activation code. To update, quit OBS and run the installer from the new ZIP.
-
 ## Which download should I use?
 
 Use the Windows x64 ZIP for Windows 10/11. Use the Apple Silicon ZIP for M-series Macs. Use the Intel ZIP only for older Macs where `About This Mac` says `Processor: Intel`.

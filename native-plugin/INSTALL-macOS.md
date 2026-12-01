@@ -17,7 +17,7 @@ To check, open `Apple menu > About This Mac`. If it says `Chip: Apple M...`, use
 
    Apple Silicon:
 
-   <https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads>
+   <https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip>
 
    Intel:
 
