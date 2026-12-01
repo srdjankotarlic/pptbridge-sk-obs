@@ -6,14 +6,14 @@ This folder contains the native OBS plugin version of PPTBridge SK for **PDF and
 
 The main public release paths are the Windows x64 and Apple Silicon ZIPs:
 
-- [Download stable Windows x64 build](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)
-- [Download stable Apple Silicon v0.5.13 build](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip)
+- [Download stable Windows x64 build](https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads)
+- [Download stable Apple Silicon v0.5.13 build](https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads)
 - [Download Intel Mac beta build](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip)
 - [Open the Windows v0.5.10 stable release page](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10)
 
 The Windows release is a minimal binary plugin ZIP with a double-click installer:
 
-- [Download Windows plugin ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)
+- [Download Windows plugin ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads)
 - [Open the Windows stable release page](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10)
 
 It is designed to show up inside OBS as real source types:
