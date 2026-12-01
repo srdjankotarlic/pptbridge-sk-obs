@@ -44,7 +44,7 @@ Recommended:
 ### Windows 10/11 x64
 
 1. Download and extract the
-   [Windows v0.5.10 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)
+   [Windows v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads)
 2. Quit OBS if it is open
 3. Double-click `INSTALL.cmd` and approve the administrator prompt
 4. Open OBS Studio 30 or newer
@@ -54,7 +54,7 @@ Full Windows details: [native-plugin/INSTALL-Windows.md](native-plugin/INSTALL-W
 ### macOS
 
 1. Download and unzip the right ZIP for your Mac:
-   - [Apple Silicon v0.5.13 stable](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip)
+   - [Apple Silicon v0.5.13 stable](https://srdjankotarlic.github.io/pptbridge-sk-obs/#downloads)
    - [Intel v0.4.4 beta](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip)
 2. Quit OBS if it is open
 3. Open `START-HERE-macOS.txt`
