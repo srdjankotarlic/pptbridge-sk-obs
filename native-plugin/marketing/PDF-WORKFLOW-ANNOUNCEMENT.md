@@ -26,4 +26,6 @@ PDF pages are static: they do not carry PowerPoint animations, click builds, or 
 
 **[Read the complete PDF setup guide](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html)**
 
-PPTBridge SK is free and open source. If you use it for a PDF presentation, share your workflow or setup questions here.
+Get the official Windows or Mac installer for $1 once through December 8, 2026 at 12:28 CET. The source code is public. Share your PDF presentation workflow or setup questions here.
+
+[Get PPTBridge SK](https://srdjankotarlic.github.io/protimer/download/)

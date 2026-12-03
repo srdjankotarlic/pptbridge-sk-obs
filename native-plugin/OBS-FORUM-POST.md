@@ -8,7 +8,7 @@ PPTBridge SK — PDF and PowerPoint presentations directly in OBS
 
 ## Tagline
 
-Free Windows and macOS OBS plugin: present PDFs without PowerPoint or a PDF reader, with clean pages and an optional presenter view.
+Windows and macOS OBS plugin: present PDFs without PowerPoint or a PDF reader, with clean pages and an optional presenter view.
 
 ## Description
 
@@ -121,3 +121,5 @@ PPTBridge SK can be controlled without keyboard focus:
 ## Author
 
 Created by **Srdjan Kotarlic**
+
+[Get PPTBridge SK](https://srdjankotarlic.github.io/protimer/download/)

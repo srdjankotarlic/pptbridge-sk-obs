@@ -12,7 +12,7 @@ Turn pages with source buttons, OBS hotkeys, supported clicker keys, or Companio
 
 PDF pages stay static; use the original PowerPoint file for animations, embedded media, and PowerPoint speaker notes.
 
-Free and open source. Setup + downloads:
+Official Windows and Mac installers are $1 once through December 8, 2026 at 12:28 CET:
 https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html
 
 Created by Srdjan Kotarlic.
@@ -29,9 +29,11 @@ Stranice menjaš dugmadima u izvoru, OBS prečicama, podržanim tasterima kliker
 
 PDF prikazuje statične stranice; za animacije, ugrađeni audio/video i PowerPoint beleške koristi originalnu PowerPoint datoteku.
 
-Besplatno i otvorenog koda. Uputstvo i preuzimanje:
+Zvanični instaleri su 1 USD jednokratno do 8. decembra 2026. u 12.28. Preuzimanje:
 https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html
 
 Autor: Srdjan Kotarlic.
 
 #OBSStudio #PDF #Presentations #EventProduction #OpenSource
+
+[Get PPTBridge SK](https://srdjankotarlic.github.io/protimer/download/)

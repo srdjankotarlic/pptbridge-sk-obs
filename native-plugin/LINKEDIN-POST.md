@@ -23,11 +23,11 @@ Main things it solves:
 - OBS can open quietly and start PowerPoint only when the operator is ready
 - native OBS workflow instead of fragile window-capture workarounds
 
-The project is public and free to use.
+The source is public. Get the official installers for $1 once through December 8, 2026 at 12:28 CET.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 
-Latest release: `https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/latest`
+Latest release: `https://srdjankotarlic.github.io/protimer/download/`
 
 Built by **Srdjan Kotarlic**
 
@@ -52,11 +52,11 @@ Cilj mi je bio da napravim praktičan workflow:
 
 Najvažnije mi je što sada radi kao pravi OBS plugin, a ne kao improvizacija preko window capture ili sličnih workaround-a.
 
-Projekat je javan i besplatan za korišćenje.
+Izvorni kod je javan. Zvanični instaleri koštaju 1 USD jednokratno do 8. decembra 2026. u 12.28.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 
-Latest release: `https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/latest`
+Latest release: `https://srdjankotarlic.github.io/protimer/download/`
 
 Autor: **Srdjan Kotarlic**
 

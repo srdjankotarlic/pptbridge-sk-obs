@@ -303,20 +303,20 @@ def card_workflow(path):
     pill(draw, (302, 1206), "Presenter notes")
     pill(draw, (598, 1206), "Timer + next slide")
     pill(draw, (954, 1206), "Stage monitor")
-    footer(draw, "PPTBridge SK for OBS", "Free macOS release")
+    footer(draw, "PPTBridge SK for OBS", "Official installers")
     img.save(path)
 
 
 def card_download(path):
     img, draw = make_canvas()
-    pill(draw, (78, 76), "free download", fill=(83, 212, 190, 38), text_fill=WHITE, border=(83, 212, 190))
+    pill(draw, (78, 76), "Windows and Mac", fill=(83, 212, 190, 38), text_fill=WHITE, border=(83, 212, 190))
     draw.text((78, 186), "Download", font=H1, fill=TEXT)
     draw.text((78, 290), "PPTBridge SK", font=H1, fill=ACCENT)
     text_block(
         draw,
         78,
         414,
-        "Native macOS OBS plugin for PowerPoint slides and presenter view. Free to use now. Windows version planned next.",
+        "Present PDFs and PowerPoint in OBS on Windows and Mac. Keep the presenter view separate from your audience output.",
         BODY,
         TEXT,
         760,
@@ -324,7 +324,7 @@ def card_download(path):
     )
     rounded(draw, (78, 592, W - 78, 836), fill=(9, 14, 24, 220), outline=(83, 212, 190, 110), width=2, radius=34)
     draw.text((112, 634), "Latest release", font=LABEL, fill=MUTED)
-    release_url = "github.com/srdjankotarlic/pptbridge-sk-obs/releases/latest"
+    release_url = "srdjankotarlic.github.io/protimer/download/"
     text_block(draw, 112, 688, release_url, MONO, WHITE, W - 240, line_gap=12)
 
     features = [
