@@ -227,7 +227,7 @@ The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjank
 
 Support is completely optional and does not unlock a different download or version.
 
-For speaker timing alongside presentation playback, see [ProTimer](https://srdjankotarlic.github.io/protimer/), the free stage timer and phone-remote project from the same author.
+For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/download/).
 
 ## License
 
