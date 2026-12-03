@@ -9,12 +9,9 @@ contact_links:
   - name: Support checklist
     url: https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/SUPPORT.md
     about: Check what information to include before opening an issue.
-  - name: Latest release
-    url: https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/latest
-    about: Download the current public builds.
-  - name: Windows stable
-    url: https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10
-    about: Download the stable Windows x64 plugin.
+  - name: Get the official installers
+    url: https://srdjankotarlic.github.io/protimer/download/
+    about: Get the Windows x64 and Apple Silicon installers in the one-time $1 GitHub Sponsors bundle.
   - name: v1.0 release checklist
     url: https://github.com/srdjankotarlic/pptbridge-sk-obs/issues/1
     about: Track signing, notarization, and launch readiness.

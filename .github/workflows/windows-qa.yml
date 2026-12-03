@@ -161,10 +161,3 @@ jobs:
               Sort-Object LastWriteTime -Descending | Select-Object -First 1
             if ($log) { Get-Content $log.FullName -Tail 100 }
           }
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
-        with:
-          name: windows-x64-obs-${{ matrix.obs }}
-          path: |
-            packages/*.zip
-            packages/*.sha256
-          if-no-files-found: error
