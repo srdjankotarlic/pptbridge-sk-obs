@@ -19,15 +19,13 @@ Use it when you want:
 - slide control from OBS hotkeys, source buttons, Companion, local OSC, or a show-control surface
 - OBS to open quietly until you choose to start PowerPoint
 
-Windows 10/11 x64 and Apple Silicon macOS are stable release platforms. Intel
-Mac remains available as a separate v0.4.4 beta while real Intel feedback is
-collected.
+The current installer bundle supports Windows 10/11 x64 and Apple Silicon macOS.
 
 ## Requirements
 
 You need:
 
-- Windows 10/11 x64, Apple Silicon macOS 12+, or an Intel Mac for the beta build
+- Windows 10/11 x64 or Apple Silicon macOS 12+
 - OBS Studio 30 or newer, 64-bit
 - at least one `.pptx` or `.pdf` file
 - desktop Microsoft PowerPoint for PowerPoint files and live mode; PDF decks do
@@ -41,10 +39,12 @@ Recommended:
 
 ## Install The Plugin
 
+Get the [one-time installer bundle](https://srdjankotarlic.github.io/protimer/download/) and accept the GitHub invitation before opening the installer links below.
+
 ### Windows 10/11 x64
 
 1. Download and extract the
-   [Windows v0.5.10 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)
+   [Windows v0.5.10 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)
 2. Quit OBS if it is open
 3. Double-click `INSTALL.cmd` and approve the administrator prompt
 4. Open OBS Studio 30 or newer
@@ -54,8 +54,7 @@ Full Windows details: [native-plugin/INSTALL-Windows.md](native-plugin/INSTALL-W
 ### macOS
 
 1. Download and unzip the right ZIP for your Mac:
-   - [Apple Silicon v0.5.13 stable](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip)
-   - [Intel v0.4.4 beta](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip)
+   - [Apple Silicon v0.5.13 stable](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)
 2. Quit OBS if it is open
 3. Open `START-HERE-macOS.txt`
 4. Double-click `1-Install-PPTBridge-SK.command`

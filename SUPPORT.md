@@ -4,7 +4,7 @@ Thanks for testing PPTBridge SK. The fastest way to get a useful answer is to in
 
 ## Before Opening An Issue
 
-1. Install the newest stable macOS release from [GitHub Releases](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/latest).
+1. Install the newest stable macOS release from the [installer bundle](https://srdjankotarlic.github.io/protimer/download/).
 2. Restart OBS normally, not Safe Mode.
 3. Try `Reload Presentation` from the PPTBridge source properties.
 4. If using PowerPoint live mode, confirm Microsoft PowerPoint can open the deck normally.

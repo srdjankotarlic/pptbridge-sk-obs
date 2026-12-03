@@ -1,14 +1,14 @@
 # PPTBridge SK
 
-**A free OBS Studio plugin for PDF and PowerPoint presentations. Show PDF pages directly in OBS on Windows and macOS — no PowerPoint or separate PDF reader needed — with clean audience output and a separate presenter view.**
+**An open-source OBS Studio plugin for PDF and PowerPoint presentations. Show PDF pages directly in OBS on Windows and macOS — no PowerPoint or separate PDF reader needed — with clean audience output and a separate presenter view.**
 
 Built for and used in real live-event production. PPTBridge SK is an independent third-party plugin and is not affiliated with the OBS Project.
 
-[![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.13) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
+[![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
-**[Download macOS Apple Silicon v0.5.13](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip)** | **[Download Windows x64 v0.5.10](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)** | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+**[Get the installers · $1 once](https://srdjankotarlic.github.io/protimer/download/)** | [Already paid? Open downloads](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
-PPTBridge SK stays free, with no paywall. If it helps your production, you can [support development on Patreon (suggested $5)](https://www.patreon.com/posts/coffee-158046733).
+PPTBridge SK installers are included in the same GitHub Sponsors bundle as ProTimer and Kajron Atomic Studio. Pay with a personal GitHub account and accept the repository invitation from that account. The source code remains public.
 
 [![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
@@ -31,13 +31,12 @@ PDF playback displays static pages. Use the original PowerPoint deck for live an
 
 ## Download and Install
 
-Windows x64 and macOS Apple Silicon are stable release platforms. Intel Mac remains a beta track.
+The bundle includes the stable Windows x64 and Apple Silicon Mac builds.
 
 | Platform | Download | Status |
 | --- | --- | --- |
-| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip)** | Stable, locally runtime-tested |
-| Intel Mac | [Download v0.4.4 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip) | Beta |
-| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)** | Stable, runtime-tested PowerPoint and native PDF workflows |
+| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)** | Stable, locally runtime-tested |
+| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)** | Stable, runtime-tested PowerPoint and native PDF workflows |
 
 ### Install on macOS
 
@@ -189,7 +188,7 @@ Use [GitHub Discussions](https://github.com/srdjankotarlic/pptbridge-sk-obs/disc
 
 ### Practical Guides
 
-- [Set up a free OBS PowerPoint plugin with clean slides and presenter view](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html)
+- [Set up an OBS PowerPoint plugin with clean slides and presenter view](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html)
 - [Keep PowerPoint presenter notes out of the OBS audience feed](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html)
 - [Control PowerPoint in OBS with Bitfocus Companion and Stream Deck](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html)
 - [Use PowerPoint in OBS without display capture or a second computer](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html)
@@ -197,9 +196,9 @@ Use [GitHub Discussions](https://github.com/srdjankotarlic/pptbridge-sk-obs/disc
 
 ## Releases
 
-The current stable releases are **[v0.5.13 for Apple Silicon](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.13)** and **[v0.5.10 for Windows x64](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10)**. Choose the ZIP that matches your operating system.
+The current stable releases are **[v0.5.13 for Apple Silicon](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install)** and **[v0.5.10 for Windows x64](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install)**. Choose the ZIP that matches your operating system.
 
-See [CHANGELOG.md](CHANGELOG.md) for release history and [all GitHub releases](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases) for older and beta packages.
+See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
 ## Repository Structure
 
@@ -222,9 +221,9 @@ See [CHANGELOG.md](CHANGELOG.md) for release history and [all GitHub releases](h
 
 ## Support the Project
 
-PPTBridge SK stays free and open source, with no paywall or trial. A [GitHub star](https://github.com/srdjankotarlic/pptbridge-sk-obs), a real-world test report, or sharing it with another AV operator helps the project grow.
+The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjankotarlic/pptbridge-sk-obs), a real-world test report, or sharing it with another AV operator helps the project grow.
 
-**[Support PPTBridge SK development on Patreon - suggested $5](https://www.patreon.com/posts/coffee-158046733)**
+**[Get the official installers through GitHub Sponsors](https://srdjankotarlic.github.io/protimer/download/)**
 
 Support is completely optional and does not unlock a different download or version.
 

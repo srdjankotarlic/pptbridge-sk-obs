@@ -4,15 +4,14 @@ This is the shortest path from download to a working PDF or PowerPoint scene in 
 
 ## 1. Download The Right ZIP
 
+Get the [one-time installer bundle](https://srdjankotarlic.github.io/protimer/download/) and accept the GitHub invitation before opening the installer links below.
+
 | Platform | Download | Status |
 | --- | --- | --- |
-| Windows 10/11 x64 | [Windows v0.5.10 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip) | Stable |
-| Apple Silicon Mac (M-series) | [Apple Silicon v0.5.13 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip) | Stable |
-| Intel Mac | [Intel v0.4.4 ZIP](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip) | Beta |
+| Windows 10/11 x64 | [Windows v0.5.10 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | Stable |
+| Apple Silicon Mac (M-series) | [Apple Silicon v0.5.13 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | Stable |
 
-To check your Mac type, open `Apple menu > About This Mac`. Use the
-platform-specific links above because Windows and macOS currently have separate
-stable release tags.
+To check your Mac type, open `Apple menu > About This Mac`. Choose the ZIP for your platform from the installer release.
 
 ## 2. Install
 

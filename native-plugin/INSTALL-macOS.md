@@ -1,28 +1,10 @@
 # Install PPTBridge SK on macOS
 
-PPTBridge SK ships as separate macOS downloads for Apple Silicon and Intel Macs. Apple Silicon is the stable current package; Intel Mac is a beta package from the previous release until new changes are validated on real Intel hardware.
-
-## Which ZIP Should I Download?
-
-| Your Mac | Download |
-| --- | --- |
-| Apple Silicon M-series Mac | `pptbridge-obs-macos-apple-silicon.zip` |
-| Older Intel Mac | `pptbridge-obs-macos-intel.zip` |
-
-To check, open `Apple menu > About This Mac`. If it says `Chip: Apple M...`, use Apple Silicon. If it says `Processor: Intel`, use Intel.
+The current macOS installer supports Apple Silicon. To check your Mac, open `Apple menu > About This Mac` and look for an Apple M-series chip.
 
 ## Fast Install
 
-1. Download the right ZIP for your Mac:
-
-   Apple Silicon:
-
-   <https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.13/pptbridge-obs-macos-apple-silicon.zip>
-
-   Intel:
-
-   <https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip>
-
+1. Get the [one-time installer bundle](https://srdjankotarlic.github.io/protimer/download/) and accept the GitHub invitation. Choose `pptbridge-obs-macos-apple-silicon.zip` from the [PPTBridge installer release](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win).
 2. Unzip it.
 3. Double-click `1-Install-PPTBridge-SK.command`.
 4. If OBS is open, quit OBS manually and run the installer again.
