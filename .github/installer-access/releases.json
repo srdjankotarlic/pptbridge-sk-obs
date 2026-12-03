@@ -1,0 +1,132 @@
+[
+  {
+    "id": 452945286,
+    "prerelease": false,
+    "tag": "v0.5.13"
+  },
+  {
+    "id": 384238683,
+    "prerelease": false,
+    "tag": "v0.5.12"
+  },
+  {
+    "id": 376393509,
+    "prerelease": false,
+    "tag": "v0.5.11"
+  },
+  {
+    "id": 371451642,
+    "prerelease": false,
+    "tag": "v0.5.10"
+  },
+  {
+    "id": 357572151,
+    "prerelease": false,
+    "tag": "v0.5.9"
+  },
+  {
+    "id": 357419910,
+    "prerelease": true,
+    "tag": "v0.5.8-windows-beta.1"
+  },
+  {
+    "id": 356115803,
+    "prerelease": false,
+    "tag": "v0.5.8"
+  },
+  {
+    "id": 343243779,
+    "prerelease": false,
+    "tag": "v0.5.7"
+  },
+  {
+    "id": 342322268,
+    "prerelease": false,
+    "tag": "v0.5.6"
+  },
+  {
+    "id": 341670894,
+    "prerelease": false,
+    "tag": "v0.5.5"
+  },
+  {
+    "id": 341407326,
+    "prerelease": false,
+    "tag": "v0.5.4"
+  },
+  {
+    "id": 341369254,
+    "prerelease": false,
+    "tag": "v0.5.3"
+  },
+  {
+    "id": 340927636,
+    "prerelease": false,
+    "tag": "v0.5.2"
+  },
+  {
+    "id": 340391807,
+    "prerelease": false,
+    "tag": "v0.5.1"
+  },
+  {
+    "id": 336824379,
+    "prerelease": false,
+    "tag": "v0.5.0"
+  },
+  {
+    "id": 333273253,
+    "prerelease": false,
+    "tag": "v0.4.7"
+  },
+  {
+    "id": 331959701,
+    "prerelease": false,
+    "tag": "v0.4.6"
+  },
+  {
+    "id": 328315086,
+    "prerelease": false,
+    "tag": "v0.4.5"
+  },
+  {
+    "id": 325876607,
+    "prerelease": false,
+    "tag": "v0.4.4"
+  },
+  {
+    "id": 323768843,
+    "prerelease": false,
+    "tag": "v0.4.3"
+  },
+  {
+    "id": 320683006,
+    "prerelease": true,
+    "tag": "v0.5.0-beta.1"
+  },
+  {
+    "id": 320654773,
+    "prerelease": false,
+    "tag": "v0.4.2"
+  },
+  {
+    "id": 320302215,
+    "prerelease": false,
+    "tag": "v0.4.1"
+  },
+  {
+    "id": 320196201,
+    "prerelease": false,
+    "tag": "v0.4.0"
+  },
+  {
+    "id": 320145410,
+    "prerelease": false,
+    "tag": "v0.3.0"
+  },
+  {
+    "id": 320007075,
+    "prerelease": false,
+    "tag": "v0.2.2"
+  }
+]

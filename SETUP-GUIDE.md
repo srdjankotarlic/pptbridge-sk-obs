@@ -39,12 +39,12 @@ Recommended:
 
 ## Install The Plugin
 
-Get the [one-time installer bundle](https://srdjankotarlic.github.io/protimer/download/) and accept the GitHub invitation before opening the installer links below.
+Open the [official download page](https://srdjankotarlic.github.io/protimer/download/) and follow the current access instructions before selecting your build.
 
 ### Windows 10/11 x64
 
 1. Download and extract the
-   [Windows v0.5.10 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)
+   [Windows v0.5.10 ZIP](https://srdjankotarlic.github.io/protimer/download/)
 2. Quit OBS if it is open
 3. Double-click `INSTALL.cmd` and approve the administrator prompt
 4. Open OBS Studio 30 or newer
@@ -54,7 +54,7 @@ Full Windows details: [native-plugin/INSTALL-Windows.md](native-plugin/INSTALL-W
 ### macOS
 
 1. Download and unzip the right ZIP for your Mac:
-   - [Apple Silicon v0.5.13 stable](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)
+   - [Apple Silicon v0.5.13 stable](https://srdjankotarlic.github.io/protimer/download/)
 2. Quit OBS if it is open
 3. Open `START-HERE-macOS.txt`
 4. Double-click `1-Install-PPTBridge-SK.command`

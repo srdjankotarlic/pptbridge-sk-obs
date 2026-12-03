@@ -6,7 +6,7 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
-**[Get the installers · $1 once](https://srdjankotarlic.github.io/protimer/download/)** | [Already paid? Open downloads](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+**[Get the official installers](https://srdjankotarlic.github.io/protimer/download/)** | [Already paid? Open downloads](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 PPTBridge SK installers are included in the same GitHub Sponsors bundle as ProTimer and Kajron Atomic Studio. Pay with a personal GitHub account and accept the repository invitation from that account. The source code remains public.
 
@@ -35,8 +35,8 @@ The bundle includes the stable Windows x64 and Apple Silicon Mac builds.
 
 | Platform | Download | Status |
 | --- | --- | --- |
-| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)** | Stable, locally runtime-tested |
-| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win)** | Stable, runtime-tested PowerPoint and native PDF workflows |
+| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://srdjankotarlic.github.io/protimer/download/)** | Stable, locally runtime-tested |
+| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://srdjankotarlic.github.io/protimer/download/)** | Stable, runtime-tested PowerPoint and native PDF workflows |
 
 ### Install on macOS
 
