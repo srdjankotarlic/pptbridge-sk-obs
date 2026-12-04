@@ -6,7 +6,7 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
-**[Get PPTBridge SK · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)** | [PPTBridge SK downloads](https://github.com/protimer-downloads/pptbridge-installers) | [Earlier purchase downloads](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+**[Get PPTBridge SK · $6 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)** | [PPTBridge SK downloads](https://github.com/protimer-downloads/pptbridge-installers) | [Earlier purchase downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 The official PPTBridge SK installers for Windows x64 and Apple Silicon Mac cost $6 once. Pay with a personal GitHub account. After verification, accept the download invitation with that account. The source code is public.
 

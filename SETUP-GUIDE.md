@@ -19,7 +19,7 @@ Use it when you want:
 - slide control from OBS hotkeys, source buttons, Companion, local OSC, or a show-control surface
 - OBS to open quietly until you choose to start PowerPoint
 
-The current installer bundle supports Windows 10/11 x64 and Apple Silicon macOS.
+The official PPTBridge SK installers support Windows 10/11 x64 and Apple Silicon macOS.
 
 ## Requirements
 
@@ -39,7 +39,7 @@ Recommended:
 
 ## Install The Plugin
 
-The official installers cost **$1 once through December 8, 2026 at 12:28 CET** via GitHub Sponsors. Open the [official download page](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) and follow the current access instructions before selecting your build.
+The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) and follow the current access instructions before selecting your build.
 
 ### Windows 10/11 x64
 

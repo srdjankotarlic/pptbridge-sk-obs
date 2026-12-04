@@ -4,7 +4,7 @@ The current macOS installer supports Apple Silicon. To check your Mac, open `App
 
 ## Fast Install
 
-1. The official installers cost **$1 once through December 8, 2026 at 12:28 CET** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/protimer/download/) and accept the GitHub invitation. Choose `pptbridge-obs-macos-apple-silicon.zip` from the [PPTBridge installer release](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win).
+1. The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) and accept the GitHub invitation. Choose `pptbridge-obs-macos-apple-silicon.zip` from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 2. Unzip it.
 3. Double-click `1-Install-PPTBridge-SK.command`.
 4. If OBS is open, quit OBS manually and run the installer again.

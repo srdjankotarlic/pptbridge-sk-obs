@@ -14,7 +14,7 @@ Za govornika ili operatera postoji odvojeni PPTBridge SK Presenter: trenutna i s
 
 Posebno korisno kada dobiješ gotov PDF za konferenciju ili obuku, prikazuješ agendu i dijagrame ili pripremiš statičnu rezervu prezentacije. Za PowerPoint animacije, ugrađeni audio/video i beleške koristi originalni PowerPoint fajl.
 
-Zvanični Windows i Mac instaleri koštaju 1 USD jednokratno do 8. decembra 2026. u 12.28. Detalji i preuzimanje:
+Zvanični Windows i Mac instaleri koštaju 6 USD jednokratno. Detalji i preuzimanje:
 https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html
 
 Autor: Srdjan Kotarlic
@@ -33,11 +33,11 @@ An optional PPTBridge SK Presenter source gives the speaker or operator the curr
 
 Useful when a conference or training deck arrives as a PDF, when you present agendas and diagrams, or when you prepare a static backup of a presentation. Use the original PowerPoint file for animations, embedded audio/video, and speaker notes.
 
-Get the official Windows and Mac installers for $1 once through December 8, 2026 at 12:28 CET:
+Get the official Windows and Mac installers for $6 once:
 https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html
 
 Created by Srdjan Kotarlic
 
 #OBSStudio #PDF #Presentations #EventProduction #OpenSource
 
-[Get PPTBridge SK](https://srdjankotarlic.github.io/protimer/download/)
+[Get PPTBridge SK](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)

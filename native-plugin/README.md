@@ -4,7 +4,7 @@
 
 This folder contains the native OBS plugin version of PPTBridge SK for **PDF and PowerPoint presentations**. PDFs render directly on Windows and macOS without PowerPoint or a separate PDF reader. Use Slide for clean audience pages and Presenter for current/next preview, timer, and cue guidance. [PDF setup guide](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html).
 
-The official installers cost **$1 once through December 8, 2026 at 12:28 CET** via GitHub Sponsors. Get the official Windows x64 and Apple Silicon builds through the [one-time installer bundle](https://srdjankotarlic.github.io/protimer/download/). After accepting the GitHub invitation, choose the ZIP for your platform from the [PPTBridge installer release](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win).
+The official installers cost **$6 once** via GitHub Sponsors. Get the official Windows x64 and Apple Silicon builds through the [PPTBridge SK purchase](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589). After accepting the GitHub invitation, choose the ZIP for your platform from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 
 It is designed to show up inside OBS as real source types:
 

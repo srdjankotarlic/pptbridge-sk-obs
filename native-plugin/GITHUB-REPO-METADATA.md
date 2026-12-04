@@ -78,4 +78,4 @@ Start with:
 
 `PPTBridge SK is a Windows and macOS OBS plugin for live productions that need clean PowerPoint/PDF output, a separate Presenter view, and reliable hotkey, clicker, Companion, or OSC control.`
 
-[Get PPTBridge SK](https://srdjankotarlic.github.io/protimer/download/)
+[Get PPTBridge SK](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)
