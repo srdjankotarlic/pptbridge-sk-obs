@@ -39,7 +39,7 @@ Recommended:
 
 ## Install The Plugin
 
-Open the [official download page](https://srdjankotarlic.github.io/protimer/download/) and follow the current access instructions before selecting your build.
+The official installers cost **$1 once through December 8, 2026 at 12:28 CET** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/protimer/download/) and follow the current access instructions before selecting your build.
 
 ### Windows 10/11 x64
 

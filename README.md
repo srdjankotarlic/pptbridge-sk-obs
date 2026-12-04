@@ -6,7 +6,7 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
-**[Get PPTBridge SK](https://srdjankotarlic.github.io/protimer/download/)** | [Already paid? Open downloads](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+**[Get PPTBridge SK · $1 once through Dec 8](https://srdjankotarlic.github.io/protimer/download/)** | [Already paid? Open downloads](https://github.com/protimer-downloads/installers/releases/tag/pptbridge-v0.5.13-mac-v0.5.10-win) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 **Through December 8, 2026 at 12:28 CET, the official Windows x64 and Apple Silicon Mac installers cost $1 once.** One GitHub Sponsors payment also includes ProTimer and Kajron Atomic Studio. Use a personal GitHub account, accept the invitation, and choose your installer. The source code is public. The download page reflects the current offer.
 
@@ -223,7 +223,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
 The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjankotarlic/pptbridge-sk-obs), a real-world test report, or sharing it with another AV operator helps the project grow.
 
-**[Get PPTBridge SK through GitHub Sponsors](https://srdjankotarlic.github.io/protimer/download/)**
+**[Get PPTBridge SK through GitHub Sponsors · $1 once through Dec 8](https://srdjankotarlic.github.io/protimer/download/)**
 
 Support is completely optional and does not unlock a different download or version.
 
