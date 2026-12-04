@@ -35,8 +35,8 @@ The bundle includes the stable Windows x64 and Apple Silicon Mac builds.
 
 | Platform | Download | Status |
 | --- | --- | --- |
-| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://srdjankotarlic.github.io/protimer/download/)** | Stable, locally runtime-tested |
-| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://srdjankotarlic.github.io/protimer/download/)** | Stable, runtime-tested PowerPoint and native PDF workflows |
+| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)** | Stable, locally runtime-tested |
+| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)** | Stable, runtime-tested PowerPoint and native PDF workflows |
 
 ### Install on macOS
 
@@ -227,7 +227,7 @@ The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjank
 
 Support is completely optional and does not unlock a different download or version.
 
-For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/download/).
+For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589).
 
 ## License
 
