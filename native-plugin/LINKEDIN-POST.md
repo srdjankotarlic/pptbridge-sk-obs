@@ -27,7 +27,7 @@ The source is public. Get the official installers for $6 once.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 
-Latest release: `https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589`
+Latest release: `https://srdjankotarlic.github.io/pptbridge-sk-obs/`
 
 Built by **Srdjan Kotarlic**
 
@@ -56,7 +56,7 @@ Izvorni kod je javan. Zvanični instaleri koštaju 6 USD jednokratno.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 
-Latest release: `https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589`
+Latest release: `https://srdjankotarlic.github.io/pptbridge-sk-obs/`
 
 Autor: **Srdjan Kotarlic**
 

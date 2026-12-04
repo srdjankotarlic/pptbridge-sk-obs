@@ -122,4 +122,4 @@ PPTBridge SK can be controlled without keyboard focus:
 
 Created by **Srdjan Kotarlic**
 
-[Get PPTBridge SK](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)
+[Get PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/)

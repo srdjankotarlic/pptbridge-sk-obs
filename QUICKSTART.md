@@ -4,12 +4,12 @@ This is the shortest path from download to a working PDF or PowerPoint scene in 
 
 ## 1. Download The Right ZIP
 
-The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) and follow the current access instructions before selecting your build.
+The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and follow the current access instructions before selecting your build.
 
 | Platform | Download | Status |
 | --- | --- | --- |
-| Windows 10/11 x64 | [Windows v0.5.10 ZIP](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) | Stable |
-| Apple Silicon Mac (M-series) | [Apple Silicon v0.5.13 ZIP](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) | Stable |
+| Windows 10/11 x64 | [Windows v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | Stable |
+| Apple Silicon Mac (M-series) | [Apple Silicon v0.5.13 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | Stable |
 
 To check your Mac type, open `Apple menu > About This Mac`. Choose the ZIP for your platform from the installer release.
 

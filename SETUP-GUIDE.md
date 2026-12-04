@@ -39,12 +39,12 @@ Recommended:
 
 ## Install The Plugin
 
-The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589) and follow the current access instructions before selecting your build.
+The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and follow the current access instructions before selecting your build.
 
 ### Windows 10/11 x64
 
 1. Download and extract the
-   [Windows v0.5.10 ZIP](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)
+   [Windows v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/)
 2. Quit OBS if it is open
 3. Double-click `INSTALL.cmd` and approve the administrator prompt
 4. Open OBS Studio 30 or newer
@@ -54,7 +54,7 @@ Full Windows details: [native-plugin/INSTALL-Windows.md](native-plugin/INSTALL-W
 ### macOS
 
 1. Download and unzip the right ZIP for your Mac:
-   - [Apple Silicon v0.5.13 stable](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691589)
+   - [Apple Silicon v0.5.13 stable](https://srdjankotarlic.github.io/pptbridge-sk-obs/)
 2. Quit OBS if it is open
 3. Open `START-HERE-macOS.txt`
 4. Double-click `1-Install-PPTBridge-SK.command`
