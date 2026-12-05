@@ -26,6 +26,6 @@ PDF pages are static: they do not carry PowerPoint animations, click builds, or 
 
 **[Read the complete PDF setup guide](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html)**
 
-Get the official Windows or Mac installer for $6 once. The source code is public. Share your PDF presentation workflow or setup questions here.
+Get the official Windows or Mac installer for $2 once. The source code is public. Share your PDF presentation workflow or setup questions here.
 
 [Get PPTBridge SK](https://srdjankotarlic.github.io/pptbridge-sk-obs/)

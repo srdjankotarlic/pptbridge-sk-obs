@@ -23,7 +23,7 @@ Main things it solves:
 - OBS can open quietly and start PowerPoint only when the operator is ready
 - native OBS workflow instead of fragile window-capture workarounds
 
-The source is public. Get the official installers for $6 once.
+The source is public. Get the official installers for $2 once.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 

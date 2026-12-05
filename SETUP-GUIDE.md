@@ -39,7 +39,7 @@ Recommended:
 
 ## Install The Plugin
 
-The official installers cost **$6 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and follow the current access instructions before selecting your build.
+The official installers cost **$2 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and follow the current access instructions before selecting your build.
 
 ### Windows 10/11 x64
 

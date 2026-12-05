@@ -12,7 +12,7 @@ Turn pages with source buttons, OBS hotkeys, supported clicker keys, or Companio
 
 PDF pages stay static; use the original PowerPoint file for animations, embedded media, and PowerPoint speaker notes.
 
-Official Windows and Mac installers are $6 once:
+Official Windows and Mac installers are $2 once:
 https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html
 
 Created by Srdjan Kotarlic.

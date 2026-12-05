@@ -33,7 +33,7 @@ An optional PPTBridge SK Presenter source gives the speaker or operator the curr
 
 Useful when a conference or training deck arrives as a PDF, when you present agendas and diagrams, or when you prepare a static backup of a presentation. Use the original PowerPoint file for animations, embedded audio/video, and speaker notes.
 
-Get the official Windows and Mac installers for $6 once:
+Get the official Windows and Mac installers for $2 once:
 https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html
 
 Created by Srdjan Kotarlic
