@@ -12,6 +12,12 @@ The official PPTBridge SK installers for Windows x64 and Apple Silicon Mac cost 
 
 [![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
+## Why I charge for the official installers
+
+I started PPTBridge SK as an open-source project and made the first installers available for free. As more people started using it, I spent more of my own time testing Windows and Mac builds, investigating OBS and PowerPoint compatibility, and fixing issues that show up during real productions.
+
+Charging once for the official installers helps me keep doing that work. Your payment supports ongoing testing, fixes, and research into better ways to run PDF and PowerPoint presentations in OBS. The source code remains public.
+
 ## Present PDFs Directly In OBS
 
 **Have a PDF deck? You can use PPTBridge SK without installing PowerPoint.** Open the PDF as a native OBS source, navigate its pages, and keep the desktop and PDF-reader controls out of the audience feed.
