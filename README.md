@@ -235,6 +235,8 @@ The official PPTBridge SK installers cost $2 once through GitHub Sponsors. Downl
 
 For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/).
 
+Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/stagedeck) is a free, open-source desk that plays PowerPoint and PDF fullscreen on projectors, with PowerPoint Presenter View on a separate monitor.
+
 ## License
 
 The repo root contains the original project license. The native plugin under `native-plugin/` is distributed as GPL-2.0-or-later because it links against OBS Studio components. See [LICENSE](LICENSE) and [native-plugin/LICENSE](native-plugin/LICENSE).
