@@ -85,7 +85,7 @@
   "0d62cdb42a": "OSC",
   "251256c303": "Lokales OSC auf <code>{{0}}.1:57130</code>: <code>/pptbridge/next</code>, <code>/previous</code>, <code>/first</code>, <code>/last</code>, <code>/black</code>, <code>/reload</code> – plus Statusrückmeldung.",
   "46d4749c26": "Praxisanleitungen für Präsentationen in OBS",
-  "7622eb1f70": "Beginnen Sie mit dem Problem, das Sie lösen möchten. Jede Anleitung nutzt dieselben getesteten PPTBridge-Funktionen wie die Projektdokumentation. Die Anleitungen sind auf Englisch.",
+  "7622eb1f70": "Beginnen Sie mit dem Problem, das Sie lösen möchten. Jede Anleitung nutzt dieselben getesteten PPTBridge-Funktionen wie die Projektdokumentation.",
   "fd28bb7fb7": "<a href=\"{{0}}\">PowerPoint-Plugin für OBS einrichten</a>",
   "431dbdf13c": "Wie der Workflow mit zwei Quellen funktioniert, was er unterstützt und wie Sie ihn installieren.",
   "0e930652fe": "<a href=\"{{0}}\">Sprechernotizen aus dem Programm heraushalten</a>",

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>So nutzt du ein OBS-PowerPoint-Plugin | PPTBridge SK</title>
+  <meta name="description" content="Nutze ein Open-Source-PowerPoint-Plugin für OBS: saubere Folien und eine separate Referentenansicht mit Notizen, nächster Folie, Timer, Cue-Liste, Clicker, Companion und OSC-Steuerung." />
+  <meta name="author" content="Srdjan Kotarlic" />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/obs-powerpoint-plugin.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="PPTBridge SK" />
+  <meta property="og:title" content="So nutzt du ein OBS-PowerPoint-Plugin" />
+  <meta property="og:description" content="Trenne saubere Folien für das Publikum von Sprechernotizen und der Vorschau der nächsten Folie – direkt in OBS Studio." />
+  <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/obs-powerpoint-plugin.html" />
+<meta property="og:locale" content="de_DE" />
+  <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="So nutzt du ein OBS-PowerPoint-Plugin" />
+  <meta name="twitter:description" content="Saubere PowerPoint-Ausgabe plus separate Referentenansicht als native OBS-Quellen." />
+  <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "So nutzt du ein OBS-PowerPoint-Plugin",
+  "description": "So nutzt du PPTBridge SK für saubere PowerPoint-Ausgabe und eine separate Referentenansicht in OBS Studio.",
+  "datePublished": "2026-09-01",
+  "dateModified": "2026-09-01",
+  "author": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "mainEntityOfPage": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html",
+  "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png"
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <img src="../../assets/favicon.png" alt="" />
+    <a class="brand" href="../../de/">PPTBridge SK</a>
+    <nav><a href="./">Anleitungen</a><a href="../../de/#demo">Demo</a><a href="../../de/#install">Installation</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Deutsch</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../obs-powerpoint-plugin.html">English</a><a hreflang="de" lang="de" href="obs-powerpoint-plugin.html" aria-current="page">Deutsch</a><a hreflang="es" lang="es" href="../es/obs-powerpoint-plugin.html">Español</a><a hreflang="fr" lang="fr" href="../fr/obs-powerpoint-plugin.html">Français</a><a hreflang="it" lang="it" href="../it/obs-powerpoint-plugin.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/obs-powerpoint-plugin.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/obs-powerpoint-plugin.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/obs-powerpoint-plugin.html">한국어</a></div></details><!-- /i18n:switcher -->
+  </div>
+</header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS-PowerPoint-Workflow</div>
+  <h1>Ein Open-Source-PowerPoint-Plugin für OBS mit separater Referentenansicht</h1>
+  <p class="lede">PPTBridge SK bringt einen sauberen Folien-Feed und eine Referenten-/Confidence-Ansicht als zwei native Quellen in OBS. Das Publikum sieht nur das Deck; Redner oder Operator sehen Notizen, nächste Folie, Timer und Cue-Liste.</p>
+  <div class="meta"><span>Open Source</span><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
+
+  <img class="shot" src="../../assets/workflow-overview.png" alt="PPTBridge-SK-Workflow mit sauberer Slide-Quelle für das Programm und separater Presenter-Quelle für den Redner" width="1350" height="1350" />
+
+  <h2>Welches Problem löst es?</h2>
+  <p>Normale PowerPoint-Aufnahme braucht oft eine Vollbild-Bildschirmpräsentation, einen zweiten Bildschirm oder ein sorgfältig gewähltes Fenster. Dabei kann der Desktop sichtbar werden, Sprechernotizen landen auf der falschen Ausgabe und die Foliensteuerung hängt vom Tastaturfokus ab. PPTBridge hält den Präsentations-Workflow in OBS:</p>
+  <ul>
+    <li><strong>PPTBridge SK Slide</strong> ist die saubere Publikumsquelle für Programm, Aufnahme, Stream, Beamer oder Bildmischer.</li>
+    <li><strong>PPTBridge SK Presenter</strong> ist die separate Confidence-Ansicht mit aktueller und nächster Folie, Notizen, Timer und Cues.</li>
+  </ul>
+  <p>Beide Quellen können auf dasselbe Deck zeigen. Du kannst sie wie normale OBS-Quellen zuschneiden, skalieren und platzieren, ohne die PowerPoint-Oberfläche zu zeigen.</p>
+
+  <h2>PPTBridge SK installieren</h2>
+  <div class="cta-row">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK kaufen · einmalig $2</a>
+    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Schon bezahlt? Downloads öffnen</a>
+  </div>
+  <ol>
+    <li>Beende OBS und lade das ZIP für deinen Computer herunter.</li>
+    <li>Entpacke es. Öffne unter macOS <code>START-HERE-macOS.txt</code> und starte <code>1-Install-PPTBridge-SK.command</code>. Unter Windows starte <code>INSTALL.cmd</code>.</li>
+    <li>Öffne OBS im normalen Modus, nicht im abgesicherten Modus.</li>
+    <li>Wähle <strong>Quellen + -&gt; PPTBridge SK Slide</strong> und eine <code>.pptx</code>- oder <code>.pdf</code>-Datei.</li>
+    <li>Füge <strong>PPTBridge SK Presenter</strong> der Szene für den Redner- oder Operator-Bildschirm hinzu und wähle dieselbe Datei.</li>
+  </ol>
+  <div class="callout"><strong>Offizielle Installer:</strong> Die Installer für Windows x64 und Apple-Silicon-Macs kosten einmalig $2 über GitHub Sponsors. Der Quellcode bleibt offen. Es ist ein unabhängiges Drittanbieter-Plugin und nicht mit dem OBS Project verbunden oder von ihm gepflegt.</div>
+
+  <h2>Statische Vorschau oder Live-PowerPoint</h2>
+  <p>Eine PowerPoint-Datei lädt zuerst als statische Vorschau, damit das Deck schnell erscheint. Für Aufbauten, Übergänge, eingebettetes Video und Audio öffne die Quelleneigenschaften und wähle <strong>Start / Restart PowerPoint Live Mode</strong>. Das Plugin steuert die echte Bildschirmpräsentation und hält die saubere Ausgabe an der OBS-Quelle.</p>
+  <p>PDF-Dateien werden direkt in PPTBridge gerendert und brauchen kein Microsoft PowerPoint. Sie eignen sich gut für Decks ohne Animationen oder eingebettete Medien.</p>
+
+  <h2>Folien während der Show steuern</h2>
+  <ul>
+    <li><strong>OBS-Hotkeys:</strong> gezielte Operator-Steuerung, ohne die normalen Pfeiltasten zu belegen.</li>
+    <li><strong>Presenter-Clicker:</strong> Die optionale Bild-auf/Bild-ab-Erfassung leitet eine Bühnenfernbedienung an das Deck in der aktuellen Programmszene, während der Operator in einer anderen Anwendung arbeitet.</li>
+    <li><strong>Bitfocus Companion oder Stream Deck:</strong> Nutze die mitgelieferte Generic-OSC-Vorlage für Navigation und Status.</li>
+    <li><strong>Lokales OSC:</strong> Verbinde QLab, TouchDesigner oder eine eigene Steueroberfläche, mit Feedback zu Foliennummer, Deck-Status, Timer und Cues.</li>
+  </ul>
+
+  <h2>Wann dieser Workflow passt</h2>
+  <ul>
+    <li>Konferenzen, Webinare, Gottesdienst-Streams, Unterricht und Live-Events mit OBS.</li>
+    <li>Ein Redner braucht Notizen und die nächste Folie, während das Programm sauber bleiben muss.</li>
+    <li>Der Operator muss in OBS oder einer anderen Anwendung arbeiten, während ein Bühnen-Clicker die Folien wechselt.</li>
+    <li>Eine Show nutzt Companion, Stream Deck oder OSC zur Präsentationssteuerung.</li>
+  </ul>
+
+  <h2>Vor dem Live-Einsatz</h2>
+  <p>Probe genau dieses Deck auf dem Produktionsrechner, besonders Präsentationen mit eigenen Schriften, Animationen, eingebettetem Video oder Audio. Prüfe, dass die Slide-Quelle in der Programmszene ist, die Presenter-Quelle auf dem richtigen Confidence-Bildschirm liegt und jede Steuerungsart das richtige Deck erreicht.</p>
+  <div class="cta-row"><a class="btn primary" href="../../de/#demo">Die 20-Sekunden-Demo ansehen</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Schnellstart öffnen</a></div>
+  <div class="next"><strong>Ein bestimmter Workflow?</strong> Siehe die Anleitungen zu <a href="powerpoint-presenter-notes-obs.html">Sprechernotizen</a>, <a href="powerpoint-obs-without-display-capture.html">Arbeiten ohne Bildschirmaufnahme</a>, <a href="pdf-slides-presenter-view-obs.html">PDF-Decks</a>oder <a href="companion-stream-deck-powerpoint-obs.html">Companion und Stream Deck</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">Alle PPTBridge-Anleitungen</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Ein Problem melden</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">Eine Einrichtungsfrage stellen</a></div></footer>
+</body>
+</html>

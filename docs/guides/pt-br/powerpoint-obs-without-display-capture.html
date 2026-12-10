@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PowerPoint no OBS sem captura de tela nem segundo computador</title>
+  <meta name="description" content="Use apresentações de PowerPoint e PDF como fontes nativas do OBS sem capturar a área de trabalho, mostrar janelas do PowerPoint nem precisar de um segundo computador de apresentação." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/powerpoint-obs-without-display-capture.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../pt-br/">PPTBridge SK</a><nav><a href="./">Guias</a><a href="../../pt-br/#features">Recursos</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Português (Brasil)</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../powerpoint-obs-without-display-capture.html">English</a><a hreflang="de" lang="de" href="../de/powerpoint-obs-without-display-capture.html">Deutsch</a><a hreflang="es" lang="es" href="../es/powerpoint-obs-without-display-capture.html">Español</a><a hreflang="fr" lang="fr" href="../fr/powerpoint-obs-without-display-capture.html">Français</a><a hreflang="it" lang="it" href="../it/powerpoint-obs-without-display-capture.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="powerpoint-obs-without-display-capture.html" aria-current="page">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/powerpoint-obs-without-display-capture.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/powerpoint-obs-without-display-capture.html">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">Fluxo com um só computador</div>
+  <h1>Usar o PowerPoint no OBS sem captura de tela nem segundo computador</h1>
+  <p class="lede">O PPTBridge transforma a apresentação em uma fonte do OBS. A área de trabalho fica livre para o OBS, um navegador ou software de controle enquanto o público vê só o slide.</p>
+  <div class="meta"><span>Fonte nativa do OBS</span><span>Sem captura da área de trabalho</span><span>Várias apresentações ao mesmo tempo</span></div>
+  <img class="shot" src="../../assets/launch-overview.png" alt="Fontes e controles do PPTBridge no OBS Studio" width="1600" height="900" />
+  <h2>O caminho básico do sinal</h2>
+  <ol><li>Adicione <strong>PPTBridge SK Slide</strong> à cena que vai para o programa.</li><li>Escolha o arquivo da apresentação nas propriedades da fonte.</li><li>Redimensione ou corte a fonte como qualquer outra fonte do OBS.</li><li>Navegue com os atalhos do PPTBridge, a captura do passador, Companion ou OSC.</li></ol>
+  <p>Com um PDF, o PPTBridge renderiza as páginas diretamente. Com um arquivo do PowerPoint, a prévia estática carrega primeiro; inicie o modo ao vivo do PowerPoint quando precisar de animações, vídeo ou áudio incorporados.</p>
+  <h2>Por que é mais seguro que capturar a área de trabalho</h2>
+  <ul><li>Barra de tarefas, mouse, notificações e outros apps não fazem parte da fonte.</li><li>A fonte continua na cena do OBS mesmo quando você trabalha no Chrome ou em outro aplicativo.</li><li>O redimensionamento padrão mantém estável o tamanho de saída no OBS quando a janela do PowerPoint muda.</li><li>Com várias apresentações, o controle segue a fonte PPTBridge na cena de programa atual.</li></ul>
+  <div class="callout"><strong>Uma limitação importante:</strong> O modo ao vivo do PowerPoint continua usando o app de desktop PowerPoint em segundo plano. O PPTBridge o controla e o captura para o OBS; ele não recria o mecanismo de animação do PowerPoint.</div>
+  <h2>Comportamento do teclado e do passador</h2>
+  <p>As setas esquerda/direita normais ficam livres para outras tarefas. Os atalhos padrão com o OBS em foco são <code>2</code> para avançar e <code>1</code> para voltar. Para um passador de palco que funcione mesmo com outro app em foco, ative o Spotlight/Clicker Capture e use o Page Down/Page Up dele.</p>
+  <h2>Checklist do ensaio</h2>
+  <ul><li>Confirme que a apresentação está na cena de programa prevista.</li><li>Teste cada animação, vídeo e cue de áudio no modo ao vivo.</li><li>Redimensione a janela do PowerPoint e confirme que o programa continua estável.</li><li>Deixe outro aplicativo em foco enquanto o passador de palco avança os slides.</li><li>Faça o teste de proteção do último slide.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">Comprar PPTBridge SK · $2 pagamento único</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/SETUP-GUIDE.md">Configuração completa</a></div>
+  <div class="next"><strong>Prefere PDF?</strong> <a href="pdf-slides-presenter-view-obs.html">Configurar slides PDF diretos e uma visão confidence</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">Todos os guias do PPTBridge</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Relatar um problema</a></div></footer>
+</body>
+</html>

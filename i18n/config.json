@@ -17,10 +17,63 @@
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
       "switcherAnchor": "  </div>\n</header>",
       "extraCss": "header.site nav{min-width:0;overflow:hidden;white-space:nowrap}\nheader.site .i18n-lang{flex-shrink:0;margin-left:8px}"
+    },
+    {
+      "id": "guides",
+      "source": "docs/guides/index.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/",
+      "switcherAnchor": "  </div>\n</header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-pdf-slides-presenter-view-obs",
+      "source": "docs/guides/pdf-slides-presenter-view-obs.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-obs-powerpoint-plugin",
+      "source": "docs/guides/obs-powerpoint-plugin.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html",
+      "switcherAnchor": "  </div>\n</header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-powerpoint-obs-without-display-capture",
+      "source": "docs/guides/powerpoint-obs-without-display-capture.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-powerpoint-presenter-notes-obs",
+      "source": "docs/guides/powerpoint-presenter-notes-obs.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+    },
+    {
+      "id": "guide-companion-stream-deck-powerpoint-obs",
+      "source": "docs/guides/companion-stream-deck-powerpoint-obs.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html",
+      "switcherAnchor": "</nav></div></header>",
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
     }
   ],
   "externalLocalized": [
     "https://srdjankotarlic.github.io/protimer/",
-    "https://srdjankotarlic.github.io/protimer/kyron-studio/"
+    "https://srdjankotarlic.github.io/protimer/kyron-studio/",
+    "https://srdjankotarlic.github.io/protimer/free-stage-timer/",
+    "https://srdjankotarlic.github.io/protimer/obs-stage-timer/",
+    "https://srdjankotarlic.github.io/protimer/companion-stage-timer/",
+    "https://srdjankotarlic.github.io/protimer/guides/",
+    "https://srdjankotarlic.github.io/protimer/guides/obs-countdown-timer-phone-remote.html",
+    "https://srdjankotarlic.github.io/protimer/guides/conference-stage-timer-setup.html",
+    "https://srdjankotarlic.github.io/protimer/guides/bitfocus-companion-stage-timer.html",
+    "https://srdjankotarlic.github.io/protimer/guides/warning-colors-overtime-speaker-messages.html"
+  ],
+  "skipUnits": [
+    "/pptbridge/previous /pptbridge/next /pptbridge/first /pptbridge/last /pptbridge/black /pptbridge/reload"
   ]
 }

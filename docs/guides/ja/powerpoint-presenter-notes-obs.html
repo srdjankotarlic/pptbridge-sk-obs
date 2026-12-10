@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>発表者ノートを見せずに OBS で PowerPoint を使う方法</title>
+  <meta name="description" content="PPTBridge の Slide と Presenter のソースを分けて使えば、OBS は観客にクリーンな PowerPoint スライドを送り、発表者はノート、次のスライド、タイマーを確認できます。" />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/powerpoint-presenter-notes-obs.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../ja/">PPTBridge SK</a><nav><a href="./">ガイド</a><a href="../../ja/#install">インストール</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../powerpoint-presenter-notes-obs.html">English</a><a hreflang="de" lang="de" href="../de/powerpoint-presenter-notes-obs.html">Deutsch</a><a hreflang="es" lang="es" href="../es/powerpoint-presenter-notes-obs.html">Español</a><a hreflang="fr" lang="fr" href="../fr/powerpoint-presenter-notes-obs.html">Français</a><a hreflang="it" lang="it" href="../it/powerpoint-presenter-notes-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/powerpoint-presenter-notes-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="powerpoint-presenter-notes-obs.html" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/powerpoint-presenter-notes-obs.html">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS のプレゼンワークフロー</div>
+  <h1>発表者ノートを見せずに OBS で PowerPoint を使う方法</h1>
+  <p class="lede">確実な構成は、同じ資料に対する 2 つの OBS ソースです。プログラム用のクリーンなソースと、発表者用のコンフィデンスビューです。</p>
+  <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
+  <img class="shot" src="../../assets/workflow-overview.png" alt="クリーンな Slide ソースと別の Presenter ソースを使う PPTBridge のワークフロー" width="1350" height="1350" />
+  <h2>通常のキャプチャが面倒になる理由</h2>
+  <p>PowerPoint のデスクトップや発表者ツールをキャプチャすると、カーソル、ウィンドウ枠、通知、発表者ノートが映ることがあります。さらに OBS は、PowerPoint がその時どの画面とウィンドウを使っているかに左右されます。</p>
+  <p>PPTBridge は両方の出力を OBS のネイティブソースとして追加します。意図してプログラムに出さない限り、観客が Presenter ソースを見ることはありません。</p>
+  <h2>2 ソースのワークフローを設定</h2>
+  <ol>
+    <li>PPTBridge をインストールし、OBS を通常モードで再起動します。</li>
+    <li>観客向けシーンで <strong>ソース + -> PPTBridge SK Slide</strong> を選びます。</li>
+    <li><code>.pptx</code> または <code>.pdf</code> の資料を選びます。</li>
+    <li>発表者用モニターの別シーンに <strong>PPTBridge SK Presenter</strong> を追加し、同じファイルを選びます。</li>
+    <li>観客向けシーンをプログラムに送ります。Presenter シーンは OBS の全画面プロジェクターでコンフィデンスモニターに出します。</li>
+  </ol>
+  <div class="callout"><strong>アニメーションと埋め込み動画には：</strong> どちらかのソースのプロパティを開き、 <em>Start / Restart PowerPoint Live Mode</em> を選びます。PowerPoint の静的プレビューと PDF の再生にはライブモードは不要です。</div>
+  <h2>コンフィデンスビューを調整</h2>
+  <p>Presenter ソースでは、現在のスライド、次のスライド、ノート、タイマー、キューリストのどれを強調するかを選べます。まずレイアウトテンプレートを選び、次にプレビューのフィット、ノートの文字サイズ、背景色、任意の背景画像を調整します。これらの変更はクリーンな Slide ソースには影響しません。</p>
+  <h2>本番前チェック</h2>
+  <ul>
+    <li>プログラムシーンにあるのが Presenter ではなく Slide ソースであることを確認します。</li>
+    <li>最後のスライドに移動し、もう一度「次へ」を押します。ライブのスライドショーが表示されたままであることを確認します。</li>
+    <li>本番で使うファイルそのものでノートとアニメーションを確認します。</li>
+    <li>リハーサル後に OBS のシーンコレクションを保存します。</li>
+  </ul>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK を購入 · 買い切り $2</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">クイックスタートを開く</a></div>
+  <div class="next"><strong>次は：</strong> <a href="companion-stream-deck-powerpoint-obs.html">同じ資料を Bitfocus Companion や Stream Deck で操作</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">PPTBridge のガイド一覧</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">問題を報告する</a></div></footer>
+</body>
+</html>

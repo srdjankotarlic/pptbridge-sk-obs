@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>화면 캡처나 두 번째 컴퓨터 없이 OBS에서 PowerPoint 사용</title>
+  <meta name="description" content="바탕화면 캡처, PowerPoint 창 노출, 두 번째 발표용 컴퓨터 없이 PowerPoint와 PDF 자료를 OBS 기본 소스로 쓰세요." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/powerpoint-obs-without-display-capture.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/powerpoint-obs-without-display-capture.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../ko/">PPTBridge SK</a><nav><a href="./">가이드</a><a href="../../ko/#features">기능</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../powerpoint-obs-without-display-capture.html">English</a><a hreflang="de" lang="de" href="../de/powerpoint-obs-without-display-capture.html">Deutsch</a><a hreflang="es" lang="es" href="../es/powerpoint-obs-without-display-capture.html">Español</a><a hreflang="fr" lang="fr" href="../fr/powerpoint-obs-without-display-capture.html">Français</a><a hreflang="it" lang="it" href="../it/powerpoint-obs-without-display-capture.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/powerpoint-obs-without-display-capture.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/powerpoint-obs-without-display-capture.html">日本語</a><a hreflang="ko" lang="ko" href="powerpoint-obs-without-display-capture.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">컴퓨터 한 대 작업 흐름</div>
+  <h1>화면 캡처나 두 번째 컴퓨터 없이 OBS에서 PowerPoint 사용하기</h1>
+  <p class="lede">PPTBridge는 자료를 OBS 소스로 만듭니다. 관객은 슬라이드만 보고, 바탕화면은 OBS, 브라우저, 쇼 컨트롤 소프트웨어를 위해 비워 둘 수 있습니다.</p>
+  <div class="meta"><span>OBS 기본 소스</span><span>바탕화면 캡처 없음</span><span>여러 자료 동시 운용</span></div>
+  <img class="shot" src="../../assets/launch-overview.png" alt="OBS Studio의 PPTBridge 소스와 제어" width="1600" height="900" />
+  <h2>기본 신호 경로</h2>
+  <ol><li>프로그램으로 나가는 장면에 <strong>PPTBridge SK Slide</strong>를 추가합니다.</li><li>소스 속성에서 자료 파일을 고릅니다.</li><li>다른 OBS 소스처럼 크기를 조정하거나 자릅니다.</li><li>PPTBridge 단축키, 클리커 가로채기, Companion, OSC로 이동합니다.</li></ol>
+  <p>PDF라면 PPTBridge가 페이지를 바로 렌더링합니다. PowerPoint 파일이라면 정적 미리보기가 먼저 열리며, 애니메이션이나 내장 비디오·오디오가 필요할 때 PowerPoint 라이브 모드를 시작하세요.</p>
+  <h2>바탕화면 캡처보다 안전한 이유</h2>
+  <ul><li>작업 표시줄, 마우스, 알림, 다른 앱은 소스에 포함되지 않습니다.</li><li>Chrome이나 다른 앱에서 작업해도 소스는 OBS 장면에 그대로 있습니다.</li><li>기본 크기 조정 방식 덕분에 PowerPoint 창이 바뀌어도 OBS 출력 크기는 안정적으로 유지됩니다.</li><li>자료가 여러 개라면 제어는 현재 프로그램 장면의 PPTBridge 소스를 따릅니다.</li></ul>
+  <div class="callout"><strong>중요한 한계:</strong> PowerPoint 라이브 모드는 여전히 백그라운드에서 PowerPoint 데스크톱 앱을 씁니다. PPTBridge는 이를 OBS용으로 제어하고 캡처할 뿐, PowerPoint 애니메이션 엔진을 새로 만들지는 않습니다.</div>
+  <h2>키보드와 클리커 동작</h2>
+  <p>일반 좌우 화살표 키는 다른 작업용으로 비워 둡니다. OBS에 포커스가 있을 때 기본 단축키는 앞으로 <code>2</code>, 뒤로 <code>1</code>입니다. 다른 앱에 포커스가 있어도 작동하는 무대 클리커가 필요하면 Spotlight/Clicker Capture를 켜고 그 Page Down/Page Up을 쓰세요.</p>
+  <h2>리허설 체크리스트</h2>
+  <ul><li>자료가 의도한 프로그램 장면에 있는지 확인합니다.</li><li>라이브 모드에서 모든 애니메이션, 비디오, 오디오 큐를 테스트합니다.</li><li>PowerPoint 창 크기를 바꾸고 프로그램이 안정적인지 확인합니다.</li><li>무대 클리커로 슬라이드를 넘기는 동안 다른 앱에 포커스를 둡니다.</li><li>마지막 슬라이드 보호 테스트를 합니다.</li></ul>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK 구매 · 1회 $2</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/SETUP-GUIDE.md">전체 설정</a></div>
+  <div class="next"><strong>PDF를 쓰시나요?</strong> <a href="pdf-slides-presenter-view-obs.html">PDF 슬라이드 직접 표시와 컨피던스 화면 설정</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 PPTBridge 가이드</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">문제 신고하기</a></div></footer>
+</body>
+</html>

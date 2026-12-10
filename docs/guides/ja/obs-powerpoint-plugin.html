@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OBS 用 PowerPoint プラグインの使い方 | PPTBridge SK</title>
+  <meta name="description" content="OBS 用のオープンソース PowerPoint プラグイン。クリーンなスライドと、ノート、次のスライド、タイマー、キューリスト、クリッカー、Companion、OSC 制御を備えた別の発表者ビュー。" />
+  <meta name="author" content="Srdjan Kotarlic" />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/obs-powerpoint-plugin.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="PPTBridge SK" />
+  <meta property="og:title" content="OBS 用 PowerPoint プラグインの使い方" />
+  <meta property="og:description" content="観客向けのクリーンなスライドを、発表者ノートや次のスライドのプレビューから OBS Studio 内で切り離します。" />
+  <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/obs-powerpoint-plugin.html" />
+<meta property="og:locale" content="ja_JP" />
+  <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OBS 用 PowerPoint プラグインの使い方" />
+  <meta name="twitter:description" content="クリーンな PowerPoint 出力と別の発表者ビューを OBS のネイティブソースとして。" />
+  <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "OBS 用 PowerPoint プラグインの使い方",
+  "description": "OBS Studio で PPTBridge SK を使い、クリーンな PowerPoint 出力と別の発表者ビューを実現する方法。",
+  "datePublished": "2026-09-01",
+  "dateModified": "2026-09-01",
+  "author": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "mainEntityOfPage": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html",
+  "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png"
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <img src="../../assets/favicon.png" alt="" />
+    <a class="brand" href="../../ja/">PPTBridge SK</a>
+    <nav><a href="./">ガイド</a><a href="../../ja/#demo">デモ</a><a href="../../ja/#install">インストール</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../obs-powerpoint-plugin.html">English</a><a hreflang="de" lang="de" href="../de/obs-powerpoint-plugin.html">Deutsch</a><a hreflang="es" lang="es" href="../es/obs-powerpoint-plugin.html">Español</a><a hreflang="fr" lang="fr" href="../fr/obs-powerpoint-plugin.html">Français</a><a hreflang="it" lang="it" href="../it/obs-powerpoint-plugin.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/obs-powerpoint-plugin.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="obs-powerpoint-plugin.html" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/obs-powerpoint-plugin.html">한국어</a></div></details><!-- /i18n:switcher -->
+  </div>
+</header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS の PowerPoint ワークフロー</div>
+  <h1>別の発表者ビューを備えた、OBS 用オープンソース PowerPoint プラグイン</h1>
+  <p class="lede">PPTBridge SK は、クリーンなスライド出力と発表者/コンフィデンスビューを 2 つのネイティブソースとして OBS に追加します。観客には資料だけが見え、発表者やオペレーターにはノート、次のスライド、タイマー、キューリストが見えます。</p>
+  <div class="meta"><span>オープンソース</span><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
+
+  <img class="shot" src="../../assets/workflow-overview.png" alt="プログラム用のクリーンな Slide ソースと、発表者用の別の Presenter ソースを使う PPTBridge SK のワークフロー" width="1350" height="1350" />
+
+  <h2>何を解決するのか</h2>
+  <p>通常の PowerPoint キャプチャでは、全画面のスライドショー、2 台目の画面、慎重なウィンドウ選択が必要になりがちです。その結果、デスクトップが映ったり、発表者ノートが違う出力に出たり、スライド操作がキーボードのフォーカスに左右されたりします。PPTBridge はプレゼンのワークフローを OBS の中にまとめます：</p>
+  <ul>
+    <li><strong>PPTBridge SK Slide</strong> は、プログラム、録画、配信、プロジェクター、スイッチャー向けのクリーンな観客用ソースです。</li>
+    <li><strong>PPTBridge SK Presenter</strong> は、現在と次のスライド、ノート、タイマー、キューを表示する別のコンフィデンスビューです。</li>
+  </ul>
+  <p>両方のソースで同じ資料を指定できます。PowerPoint の画面を見せずに、通常の OBS ソースと同じようにトリミング、拡大縮小、配置ができます。</p>
+
+  <h2>PPTBridge SK をインストール</h2>
+  <div class="cta-row">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK を購入 · 買い切り $2</a>
+    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">支払い済みの方はダウンロードへ</a>
+  </div>
+  <ol>
+    <li>OBS を終了し、お使いの PC 用の ZIP をダウンロードします。</li>
+    <li>展開します。macOS では <code>START-HERE-macOS.txt</code> を開き、<code>1-Install-PPTBridge-SK.command</code> を実行します。Windows では <code>INSTALL.cmd</code> を実行します。</li>
+    <li>OBS をセーフモードではなく通常モードで開きます。</li>
+    <li><strong>ソース + -&gt; PPTBridge SK Slide</strong> を選び、<code>.pptx</code> または <code>.pdf</code> ファイルを選択します。</li>
+    <li>発表者またはオペレーターの画面用シーンに <strong>PPTBridge SK Presenter</strong> を追加し、同じファイルを選びます。</li>
+  </ol>
+  <div class="callout"><strong>公式インストーラー：</strong> Windows x64 と Apple Silicon Mac 用のインストーラーは、GitHub Sponsors 経由で $2 の買い切りです。ソースコードは引き続き公開されています。独立したサードパーティ製プラグインで、OBS Project とは提携しておらず、OBS Project による保守もありません。</div>
+
+  <h2>静的プレビューか PowerPoint ライブか</h2>
+  <p>PowerPoint ファイルは、資料がすぐ表示されるようにまず静的プレビューとして読み込まれます。アニメーション、画面切り替え、埋め込み動画・音声が必要な場合は、ソースのプロパティで <strong>Start / Restart PowerPoint Live Mode</strong> を選びます。プラグインが実際のスライドショーを操作し、クリーンな出力を OBS ソースに保ちます。</p>
+  <p>PDF ファイルは PPTBridge 内で直接レンダリングされ、Microsoft PowerPoint は不要です。アニメーションや埋め込みメディアのない資料に向いています。</p>
+
+  <h2>本番中のスライド操作</h2>
+  <ul>
+    <li><strong>OBS ホットキー：</strong>通常の矢印キーを使わずに、オペレーターが狙いどおりに操作できます。</li>
+    <li><strong>プレゼンター用クリッカー：</strong>任意の Page Up/Page Down 取り込みを使うと、オペレーターが別のアプリで作業していても、ステージのリモコン操作が現在のプログラムシーンの資料に届きます。</li>
+    <li><strong>Bitfocus Companion または Stream Deck：</strong>同梱の Generic OSC テンプレートで、移動とステータス表示を設定します。</li>
+    <li><strong>ローカル OSC：</strong>QLab、TouchDesigner、独自のコントロールサーフェスを接続し、スライド番号、資料の状態、タイマー、キューのフィードバックを受け取れます。</li>
+  </ul>
+
+  <h2>このワークフローが向いている場面</h2>
+  <ul>
+    <li>OBS を使ったカンファレンス、ウェビナー、教会の配信、授業、ライブイベント。</li>
+    <li>プログラムはクリーンなまま、発表者にはノートと次のスライドが必要な場合。</li>
+    <li>ステージのクリッカーでスライドを送りながら、オペレーターが OBS や別のアプリで作業する必要がある場合。</li>
+    <li>Companion、Stream Deck、OSC でプレゼンを操作するイベント。</li>
+  </ul>
+
+  <h2>本番で使う前に</h2>
+  <p>本番で使う PC でその資料をそのままリハーサルしてください。特にカスタムフォント、アニメーション、埋め込み動画・音声を使うプレゼンは要注意です。Slide ソースがプログラムシーンにあること、Presenter ソースが正しいコンフィデンス画面にあること、すべての操作方法が正しい資料に届くことを確認します。</p>
+  <div class="cta-row"><a class="btn primary" href="../../ja/#demo">20 秒のデモを見る</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">クイックスタートを開く</a></div>
+  <div class="next"><strong>特定のワークフローをお探しですか？</strong> 次のガイドもご覧ください： <a href="powerpoint-presenter-notes-obs.html">発表者ノート</a>, <a href="powerpoint-obs-without-display-capture.html">画面キャプチャなしの運用</a>, <a href="pdf-slides-presenter-view-obs.html">PDF 資料</a>または <a href="companion-stream-deck-powerpoint-obs.html">Companion と Stream Deck</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">PPTBridge のガイド一覧</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">問題を報告する</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">セットアップについて質問する</a></div></footer>
+</body>
+</html>
