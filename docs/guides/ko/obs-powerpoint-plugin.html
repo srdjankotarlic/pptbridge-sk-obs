@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OBS용 PowerPoint 플러그인 사용법 | PPTBridge SK</title>
+  <meta name="description" content="OBS용 오픈 소스 PowerPoint 플러그인: 깔끔한 슬라이드와, 노트, 다음 슬라이드, 타이머, 큐 목록, 클리커, Companion, OSC 제어를 갖춘 별도의 발표자 화면." />
+  <meta name="author" content="Srdjan Kotarlic" />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/obs-powerpoint-plugin.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/obs-powerpoint-plugin.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="PPTBridge SK" />
+  <meta property="og:title" content="OBS용 PowerPoint 플러그인 사용법" />
+  <meta property="og:description" content="OBS Studio 안에서 관객용 깔끔한 슬라이드를 발표자 노트와 다음 슬라이드 미리보기에서 분리하세요." />
+  <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/obs-powerpoint-plugin.html" />
+<meta property="og:locale" content="ko_KR" />
+  <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OBS용 PowerPoint 플러그인 사용법" />
+  <meta name="twitter:description" content="깔끔한 PowerPoint 출력과 별도의 발표자 화면을 OBS 기본 소스로." />
+  <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "OBS용 PowerPoint 플러그인 사용법",
+  "description": "OBS Studio에서 PPTBridge SK로 깔끔한 PowerPoint 출력과 별도의 발표자 화면을 쓰는 방법.",
+  "datePublished": "2026-09-01",
+  "dateModified": "2026-09-01",
+  "author": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "mainEntityOfPage": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html",
+  "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png"
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <img src="../../assets/favicon.png" alt="" />
+    <a class="brand" href="../../ko/">PPTBridge SK</a>
+    <nav><a href="./">가이드</a><a href="../../ko/#demo">데모</a><a href="../../ko/#install">설치</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../obs-powerpoint-plugin.html">English</a><a hreflang="de" lang="de" href="../de/obs-powerpoint-plugin.html">Deutsch</a><a hreflang="es" lang="es" href="../es/obs-powerpoint-plugin.html">Español</a><a hreflang="fr" lang="fr" href="../fr/obs-powerpoint-plugin.html">Français</a><a hreflang="it" lang="it" href="../it/obs-powerpoint-plugin.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/obs-powerpoint-plugin.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/obs-powerpoint-plugin.html">日本語</a><a hreflang="ko" lang="ko" href="obs-powerpoint-plugin.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+  </div>
+</header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS PowerPoint 작업 흐름</div>
+  <h1>별도의 발표자 화면을 갖춘 OBS용 오픈 소스 PowerPoint 플러그인</h1>
+  <p class="lede">PPTBridge SK는 깔끔한 슬라이드 출력과 발표자/컨피던스 화면을 두 개의 기본 소스로 OBS에 추가합니다. 관객은 자료만 보고, 발표자나 오퍼레이터는 노트, 다음 슬라이드, 타이머, 큐 목록을 봅니다.</p>
+  <div class="meta"><span>오픈 소스</span><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
+
+  <img class="shot" src="../../assets/workflow-overview.png" alt="프로그램용 깔끔한 Slide 소스와 발표자용 별도 Presenter 소스를 쓰는 PPTBridge SK 작업 흐름" width="1350" height="1350" />
+
+  <h2>어떤 문제를 해결하나요?</h2>
+  <p>일반적인 PowerPoint 캡처는 전체 화면 슬라이드 쇼, 두 번째 화면, 신중한 창 선택이 필요한 경우가 많습니다. 그러면 바탕화면이 드러나거나, 발표자 노트가 엉뚱한 출력으로 나가거나, 슬라이드 제어가 키보드 포커스에 좌우될 수 있습니다. PPTBridge는 발표 작업 흐름을 OBS 안에 둡니다:</p>
+  <ul>
+    <li><strong>PPTBridge SK Slide</strong>는 프로그램, 녹화, 송출, 프로젝터, 스위처를 위한 깔끔한 관객용 소스입니다.</li>
+    <li><strong>PPTBridge SK Presenter</strong>는 현재·다음 슬라이드, 노트, 타이머, 큐를 보여 주는 별도의 컨피던스 화면입니다.</li>
+  </ul>
+  <p>두 소스 모두 같은 자료를 가리킬 수 있습니다. PowerPoint 화면을 보여 주지 않고 일반 OBS 소스처럼 자르고, 크기를 바꾸고, 배치할 수 있습니다.</p>
+
+  <h2>PPTBridge SK 설치</h2>
+  <div class="cta-row">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK 구매 · 1회 $2</a>
+    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">이미 결제하셨나요? 다운로드 열기</a>
+  </div>
+  <ol>
+    <li>OBS를 종료하고 컴퓨터에 맞는 ZIP을 내려받습니다.</li>
+    <li>압축을 풉니다. macOS에서는 <code>START-HERE-macOS.txt</code>를 열고 <code>1-Install-PPTBridge-SK.command</code>를 실행합니다. Windows에서는 <code>INSTALL.cmd</code>를 실행합니다.</li>
+    <li>OBS를 안전 모드가 아닌 일반 모드로 엽니다.</li>
+    <li><strong>소스 + -&gt; PPTBridge SK Slide</strong>를 선택하고 <code>.pptx</code> 또는 <code>.pdf</code> 파일을 고릅니다.</li>
+    <li>발표자나 오퍼레이터 화면용 장면에 <strong>PPTBridge SK Presenter</strong>를 추가하고 같은 파일을 고릅니다.</li>
+  </ol>
+  <div class="callout"><strong>공식 설치 파일:</strong> Windows x64와 Apple Silicon Mac용 설치 파일은 GitHub Sponsors를 통해 $2 일회성 결제입니다. 소스 코드는 계속 공개됩니다. 독립적인 서드파티 플러그인이며 OBS Project와 제휴하지 않았고 OBS Project가 관리하지도 않습니다.</div>
+
+  <h2>정적 미리보기와 PowerPoint 라이브</h2>
+  <p>PowerPoint 파일은 자료가 빨리 나타나도록 먼저 정적 미리보기로 불러옵니다. 애니메이션, 전환, 내장 비디오와 오디오가 필요하면 소스 속성을 열고 <strong>Start / Restart PowerPoint Live Mode</strong>를 고르세요. 플러그인이 실제 슬라이드 쇼를 제어하면서 OBS 소스에는 깔끔한 출력을 유지합니다.</p>
+  <p>PDF 파일은 PPTBridge에서 바로 렌더링되며 Microsoft PowerPoint가 필요 없습니다. 애니메이션이나 내장 미디어가 없는 자료에 잘 맞습니다.</p>
+
+  <h2>행사 중 슬라이드 제어</h2>
+  <ul>
+    <li><strong>OBS 단축키:</strong> 일반 화살표 키를 차지하지 않는 오퍼레이터용 정밀 제어.</li>
+    <li><strong>프레젠터 클리커:</strong> 선택 기능인 Page Up/Page Down 가로채기를 켜면, 오퍼레이터가 다른 앱에서 작업하는 동안에도 무대 리모컨 입력이 현재 프로그램 장면의 자료로 전달됩니다.</li>
+    <li><strong>Bitfocus Companion 또는 Stream Deck:</strong> 포함된 Generic OSC 템플릿으로 이동과 상태 표시를 설정하세요.</li>
+    <li><strong>로컬 OSC:</strong> QLab, TouchDesigner, 직접 만든 제어 장치를 연결하고 슬라이드 번호, 자료 상태, 타이머, 큐 피드백을 받으세요.</li>
+  </ul>
+
+  <h2>이 작업 흐름이 맞는 경우</h2>
+  <ul>
+    <li>OBS를 쓰는 컨퍼런스, 웨비나, 교회 송출, 수업, 라이브 행사.</li>
+    <li>프로그램은 깔끔해야 하지만 발표자에게는 노트와 다음 슬라이드가 필요할 때.</li>
+    <li>무대 클리커로 슬라이드를 넘기는 동안 오퍼레이터가 OBS나 다른 앱에서 작업해야 할 때.</li>
+    <li>Companion, Stream Deck, OSC로 발표를 제어하는 행사.</li>
+  </ul>
+
+  <h2>라이브로 쓰기 전에</h2>
+  <p>실제로 쓸 제작용 컴퓨터에서 바로 그 자료로 리허설하세요. 특히 사용자 글꼴, 애니메이션, 내장 비디오나 오디오가 있는 발표라면 더욱 그렇습니다. Slide 소스가 프로그램 장면에 있는지, Presenter 소스가 올바른 컨피던스 화면에 있는지, 모든 제어 방식이 올바른 자료에 닿는지 확인하세요.</p>
+  <div class="cta-row"><a class="btn primary" href="../../ko/#demo">20초 데모 보기</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">빠른 시작 열기</a></div>
+  <div class="next"><strong>특정 작업 흐름이 필요하신가요?</strong> 다음 가이드도 참고하세요: <a href="powerpoint-presenter-notes-obs.html">발표자 노트</a>, <a href="powerpoint-obs-without-display-capture.html">화면 캡처 없는 작업</a>, <a href="pdf-slides-presenter-view-obs.html">PDF 자료</a>또는 <a href="companion-stream-deck-powerpoint-obs.html">Companion과 Stream Deck</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 PPTBridge 가이드</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">문제 신고하기</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">설정 질문하기</a></div></footer>
+</body>
+</html>

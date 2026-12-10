@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PPTBridge SK ガイド – OBS での PowerPoint・PDF ワークフロー</title>
+  <meta name="description" content="クリーンな PowerPoint・PDF スライド、発表者ノート、Bitfocus Companion、Stream Deck、OBS ネイティブのワークフローに関する PPTBridge SK の実践ガイド。" />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <img src="../../assets/favicon.png" alt="" />
+    <a class="brand" href="../../ja/">PPTBridge SK</a>
+    <nav><a href="../../ja/#install">インストール</a><a href="../../ja/#features">機能</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>日本語</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="./" aria-current="page">日本語</a><a hreflang="ko" lang="ko" href="../ko/">한국어</a></div></details><!-- /i18n:switcher -->
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="eyebrow">実践ガイド</div>
+    <h1>OBS でのよりクリーンなプレゼン運用</h1>
+    <p class="lede">PowerPoint なしで PDF ページを直接表示することも、PowerPoint のライブ資料を使うこともできます。これらのガイドでは、観客向けのクリーンな出力、別の発表者ビュー、OBS からのスライド操作を説明します。</p>
+    <div class="guide-grid">
+      <article class="card"><a href="pdf-slides-presenter-view-obs.html"><h2>PowerPoint なしで OBS に PDF ページを表示</h2><p>Windows や macOS で PDF を直接開き、観客向けのクリーンなページ、現在/次のページのプレビュー、タイマー、キューを使えます。</p></a></article>
+      <article class="card"><a href="obs-powerpoint-plugin.html"><h2>OBS 用 PowerPoint プラグインを設定</h2><p>クリーンなプログラム出力と別の発表者ビューのための 2 つのネイティブソース。</p></a></article>
+      <article class="card"><a href="powerpoint-presenter-notes-obs.html"><h2>発表者ノートを観客向け出力に出さない</h2><p>クリーンな Slide ソースを、発表者用の Presenter ビューから切り離します。</p></a></article>
+      <article class="card"><a href="companion-stream-deck-powerpoint-obs.html"><h2>Companion と Stream Deck で PowerPoint を操作</h2><p>ローカル OSC 制御と、役立つライブステータスのフィードバックを設定します。</p></a></article>
+      <article class="card"><a href="powerpoint-obs-without-display-capture.html"><h2>画面キャプチャなしで PowerPoint を使う</h2><p>デスクトップを映さず、2 台目の PC も不要なネイティブソースのワークフロー。</p></a></article>
+    </div>
+    <div class="callout"><strong>本番の前に：</strong>  <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/companion/PPTBridge-SK-Show-Checklist.md">PPTBridge 本番チェックリスト</a> を使い、本番で使う PC でその資料をそのままリハーサルしてください。</div>
+    <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK を購入 · 買い切り $2</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">セットアップについて質問する</a></div>
+  </div>
+</main>
+<footer><div class="wrap"><a href="../../ja/">PPTBridge SK</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">問題を報告する</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">セットアップについて質問する</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comment utiliser PowerPoint dans OBS sans afficher les notes de l’orateur</title>
+  <meta name="description" content="Utilisez les sources PPTBridge Slide et Presenter séparées pour qu’OBS envoie des diapositives PowerPoint propres au public pendant que l’orateur voit les notes, la diapositive suivante et le minuteur." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/powerpoint-presenter-notes-obs.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/powerpoint-presenter-notes-obs.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../fr/">PPTBridge SK</a><nav><a href="./">Guides</a><a href="../../fr/#install">Installation</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Français</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../powerpoint-presenter-notes-obs.html">English</a><a hreflang="de" lang="de" href="../de/powerpoint-presenter-notes-obs.html">Deutsch</a><a hreflang="es" lang="es" href="../es/powerpoint-presenter-notes-obs.html">Español</a><a hreflang="fr" lang="fr" href="powerpoint-presenter-notes-obs.html" aria-current="page">Français</a><a hreflang="it" lang="it" href="../it/powerpoint-presenter-notes-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/powerpoint-presenter-notes-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/powerpoint-presenter-notes-obs.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/powerpoint-presenter-notes-obs.html">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">Flux de présentation OBS</div>
+  <h1>Comment utiliser PowerPoint dans OBS sans afficher les notes de l’orateur</h1>
+  <p class="lede">La configuration fiable, ce sont deux sources OBS pour le même diaporama : une source propre pour le programme et une vue confidence pour l’orateur.</p>
+  <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
+  <img class="shot" src="../../assets/workflow-overview.png" alt="Flux PPTBridge avec une source Slide propre et une source Presenter séparée" width="1350" height="1350" />
+  <h2>Pourquoi la capture classique devient compliquée</h2>
+  <p>Si vous capturez le bureau PowerPoint ou le mode Présentateur, le curseur, les bords de fenêtre, les notifications ou les notes de l’orateur peuvent apparaître. OBS dépend aussi de l’écran et de la fenêtre que PowerPoint occupe à ce moment-là.</p>
+  <p>PPTBridge ajoute les deux sorties comme sources OBS natives. Le public ne voit jamais la source Presenter, sauf si vous la mettez volontairement au programme.</p>
+  <h2>Configurer le flux à deux sources</h2>
+  <ol>
+    <li>Installez PPTBridge et redémarrez OBS en mode normal.</li>
+    <li>Dans la scène public, choisissez <strong>Sources + -> PPTBridge SK Slide</strong>.</li>
+    <li>Choisissez le diaporama <code>.pptx</code> ou <code>.pdf</code>.</li>
+    <li>Dans une scène séparée pour le moniteur de l’orateur, ajoutez <strong>PPTBridge SK Presenter</strong> et choisissez le même fichier.</li>
+    <li>Envoyez la scène public au programme. Envoyez la scène Presenter sur le moniteur confidence avec le projecteur plein écran d’OBS.</li>
+  </ol>
+  <div class="callout"><strong>Pour les animations et la vidéo intégrée :</strong> ouvrez les propriétés de l’une des deux sources et choisissez <em>Start / Restart PowerPoint Live Mode</em>. L’aperçu PowerPoint statique et la lecture PDF n’ont pas besoin du mode en direct.</div>
+  <h2>Ajuster la vue confidence</h2>
+  <p>La source Presenter peut mettre en avant la diapositive actuelle, la suivante, les notes, le minuteur ou la liste des cues. Choisissez d’abord un modèle de disposition, puis ajustez le cadrage de l’aperçu, la taille des notes, la couleur de fond ou une image de fond facultative. Ces changements n’affectent pas la source Slide propre.</p>
+  <h2>Vérification de production</h2>
+  <ul>
+    <li>Vérifiez que la source Slide, et non Presenter, est dans la scène programme.</li>
+    <li>Allez à la dernière diapositive et appuyez encore une fois sur suivant ; le diaporama en direct doit rester visible.</li>
+    <li>Vérifiez les notes et les animations dans le fichier exact que vous utiliserez.</li>
+    <li>Enregistrez la collection de scènes OBS après la répétition.</li>
+  </ul>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">Acheter PPTBridge SK · $2 une fois</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Ouvrir le démarrage rapide</a></div>
+  <div class="next"><strong>Ensuite :</strong> <a href="companion-stream-deck-powerpoint-obs.html">Contrôlez le même diaporama avec Bitfocus Companion ou Stream Deck</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">Tous les guides PPTBridge</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Signaler un problème</a></div></footer>
+</body>
+</html>

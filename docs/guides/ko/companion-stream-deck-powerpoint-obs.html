@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bitfocus Companion과 Stream Deck으로 OBS의 PowerPoint 제어하기</title>
+  <meta name="description" content="로컬 OSC로 PPTBridge를 Bitfocus Companion이나 Stream Deck에 연결해 PowerPoint 다음, 이전, 처음, 마지막, 블랙, 다시 불러오기, 상태 피드백을 쓰세요." />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/companion-stream-deck-powerpoint-obs.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/companion-stream-deck-powerpoint-obs.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../ko/">PPTBridge SK</a><nav><a href="./">가이드</a><a href="../../ko/#control">제어</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../companion-stream-deck-powerpoint-obs.html">English</a><a hreflang="de" lang="de" href="../de/companion-stream-deck-powerpoint-obs.html">Deutsch</a><a hreflang="es" lang="es" href="../es/companion-stream-deck-powerpoint-obs.html">Español</a><a hreflang="fr" lang="fr" href="../fr/companion-stream-deck-powerpoint-obs.html">Français</a><a hreflang="it" lang="it" href="../it/companion-stream-deck-powerpoint-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/companion-stream-deck-powerpoint-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/companion-stream-deck-powerpoint-obs.html">日本語</a><a hreflang="ko" lang="ko" href="companion-stream-deck-powerpoint-obs.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">쇼 컨트롤</div>
+  <h1>Companion과 Stream Deck으로 OBS의 PowerPoint 제어하기</h1>
+  <p class="lede">PPTBridge에는 로컬 OSC 제어가 들어 있어 슬라이드 명령이 키보드 포커스에 좌우되지 않고, 오퍼레이터가 자료 상태를 볼 수 있습니다.</p>
+  <div class="meta"><span>Bitfocus Companion</span><span>Generic OSC</span><span>로컬 컴퓨터</span></div>
+  <h2>1. PPTBridge OSC 켜기</h2>
+  <ol>
+    <li>OBS를 실행하고 PPTBridge 소스가 있는 장면을 불러옵니다.</li>
+    <li><strong>Tools -> PPTBridge SK: Local OSC Control On/Off</strong>를 엽니다.</li>
+    <li>Companion은 OBS와 같은 컴퓨터에서 실행하세요. 슬라이드 제어가 제작 네트워크에 노출되지 않도록 PPTBridge는 일부러 <code>127.0.0.1</code>에서만 수신합니다.</li>
+  </ol>
+  <h2>2. Generic OSC 연결 추가</h2>
+  <p>Companion에서 <strong>Generic OSC</strong>를 추가하고 다음 값을 쓰세요:</p>
+  <ul><li>대상 호스트: <code>127.0.0.1</code></li><li>대상 포트: <code>57130</code></li><li>프로토콜: UDP</li></ul>
+  <p>인수 없는 메시지를 보내는 버튼을 만드세요:</p>
+  <pre><code>/pptbridge/previous
+/pptbridge/next
+/pptbridge/first
+/pptbridge/last
+/pptbridge/black
+/pptbridge/reload</code></pre>
+  <h2>3. 상태 피드백 추가</h2>
+  <p>PPTBridge는 UDP 포트 <code>57131</code>로 상태를 보냅니다. 현재·전체 슬라이드 수, 현재/다음 제목, 타이머, 자료와 소스 이름, 불러오기/오류 상태, 라이브 상태, 블랙, 큐 목록 체크 상태를 쓸 수 있습니다.</p>
+  <div class="callout"><strong>시작 레이아웃:</strong>  <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/companion/PPTBridge-SK-Companion-OSC-Template.json">Companion OSC 템플릿</a>을 여세요. 연결 방법, 기본 버튼 여섯 개, 현재의 모든 상태 경로가 정리되어 있습니다.</div>
+  <h2>추천 첫 페이지</h2>
+  <ul><li>PREV와 NEXT를 가장 큰 버튼으로.</li><li>FIRST, LAST, BLACK, RELOAD는 오조작을 막은 보조 동작으로.</li><li>버튼 텍스트에 현재 슬라이드와 슬라이드 수 표시.</li><li>라이브, 불러오는 중, 오류 표시는 OBS 속성을 열지 않아도 오퍼레이터가 볼 수 있는 곳에.</li></ul>
+  <h2>행사 당일 전에 테스트</h2>
+  <ol><li>의도한 장면을 OBS 프로그램에 올립니다.</li><li>Companion에서 다음을 누르고 그 자료만 넘어가는지 확인합니다.</li><li>두 번째 프로그램 장면으로 바꿔 테스트를 반복합니다.</li><li>라이브 모드를 끝내거나 잠시 잘못된 경로를 고른 뒤, 상태 페이지에 그 상태가 분명히 보이는지 확인합니다.</li></ol>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/COMPANION-CONTROL.md">Companion/OSC 전체 가이드</a><a class="btn secondary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK 구매 · 1회 $2</a></div>
+  <div class="next"><strong>다음 단계:</strong> <a href="powerpoint-obs-without-display-capture.html">화면 캡처 없는 PowerPoint 작업 흐름 만들기</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 PPTBridge 가이드</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">설정 질문</a></div></footer>
+</body>
+</html>

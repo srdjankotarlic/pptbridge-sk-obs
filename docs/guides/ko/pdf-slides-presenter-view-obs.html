@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PowerPoint 없이 OBS에서 PDF 발표하는 방법 | PPTBridge SK</title>
+  <meta name="description" content="Windows와 macOS에서 PDF 슬라이드를 OBS에 바로 띄우세요. PowerPoint나 PDF 리더 없이 깔끔한 페이지, 현재/다음 페이지 미리보기, 타이머, 페이지 제어를 쓸 수 있습니다." />
+  <meta name="author" content="Srdjan Kotarlic" />
+  <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/pdf-slides-presenter-view-obs.html" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/de/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/es/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/fr/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pt-br/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ja/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/pdf-slides-presenter-view-obs.html">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html">
+  <!-- /i18n:hreflang -->
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+  <link rel="stylesheet" href="../guide.css" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="PPTBridge SK" />
+  <meta property="og:title" content="PowerPoint 없이 OBS에서 PDF 발표하는 방법" />
+  <meta property="og:description" content="PowerPoint나 PDF 리더 없이 OBS에서 PDF를 바로 여세요. 깔끔한 페이지와 함께 현재/다음 페이지 미리보기와 타이머도 선택해 보여 줄 수 있습니다." />
+  <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/ko/pdf-slides-presenter-view-obs.html" />
+<meta property="og:locale" content="ko_KR" />
+  <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PowerPoint 없이 OBS에서 PDF 발표하는 방법" />
+  <meta name="twitter:description" content="PowerPoint 없이 PDF 발표: 관객용 깔끔한 페이지, 현재/다음 페이지 미리보기, 타이머, 페이지 제어." />
+  <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "PowerPoint 없이 OBS에서 PDF 발표하는 방법",
+  "description": "PDF 슬라이드를 OBS에서 바로 열고 관객용 깔끔한 출력과 별도의 발표자 화면을 쓰는 방법.",
+  "datePublished": "2026-08-28",
+  "dateModified": "2026-09-12",
+  "author": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic"
+  },
+  "mainEntityOfPage": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html",
+  "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png"
+}
+</script>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+.site-header .wrap{flex-wrap:wrap}
+.site-header .i18n-lang{margin-left:auto}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../ko/">PPTBridge SK</a><nav><a href="./">가이드</a><a href="../../ko/#install">설치</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../pdf-slides-presenter-view-obs.html">English</a><a hreflang="de" lang="de" href="../de/pdf-slides-presenter-view-obs.html">Deutsch</a><a hreflang="es" lang="es" href="../es/pdf-slides-presenter-view-obs.html">Español</a><a hreflang="fr" lang="fr" href="../fr/pdf-slides-presenter-view-obs.html">Français</a><a hreflang="it" lang="it" href="../it/pdf-slides-presenter-view-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/pdf-slides-presenter-view-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/pdf-slides-presenter-view-obs.html">日本語</a><a hreflang="ko" lang="ko" href="pdf-slides-presenter-view-obs.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+</nav></div></header>
+<main><article class="wrap">
+  <div class="eyebrow">OBS용 오픈 소스 PDF 플러그인 · Windows + macOS</div>
+  <h1>PowerPoint 없이 OBS에서 PDF 발표하는 방법</h1>
+  <p class="lede">슬라이드가 이미 PDF인가요? PPTBridge SK에서 파일을 바로 여세요. 내장 PDF 렌더러가 PowerPoint, 별도 PDF 리더, 화면 캡처 없이 깔끔한 페이지를 OBS로 보냅니다. 원하면 발표자 화면을 추가해, 관객은 발표 자료만 보는 동안 현재 페이지, 다음 페이지, 타이머, 큐 목록을 확인할 수 있습니다.</p>
+  <div class="meta"><span>PDF 직접 렌더링</span><span>현재 + 다음 페이지</span><span>타이머 + 큐 목록</span></div>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">Windows 또는 Mac · $2 일회성 결제</a><a class="btn secondary" href="#setup">OBS에 PDF 설정하기</a></div>
+  <h2>PDF에 PPTBridge를 쓰는 이유</h2>
+  <ul>
+    <li><strong>가지고 있는 파일을 그대로 쓰세요.</strong> 컨퍼런스 슬라이드, 교육 자료, 일정표, 도표를 페이지마다 이미지로 바꾸지 않고 발표할 수 있습니다.</li>
+    <li><strong>관객용 출력을 깔끔하게 유지하세요.</strong> Slide 소스는 리더 도구 모음이나 주변 바탕화면 없이 PDF 페이지만 보여 줍니다.</li>
+    <li><strong>다음에 올 내용을 확인하세요.</strong> 별도의 Presenter 소스로 오퍼레이터나 발표자가 현재/다음 페이지 미리보기, 타이머, 큐 목록을 봅니다.</li>
+    <li><strong>쇼는 OBS에서 구성하세요.</strong> 페이지를 카메라, 그래픽과 합친 뒤 송출, 녹화하거나 장면을 OBS 프로젝터로 보내세요.</li>
+    <li><strong>내 환경에서 페이지를 제어하세요.</strong> 소스 버튼, OBS 단축키, 지원되는 프레젠터 키, Companion/로컬 OSC를 쓸 수 있습니다.</li>
+  </ul>
+  <h2 id="setup" style="scroll-margin-top:80px">1. 깔끔한 PDF 출력 추가</h2>
+  <ol>
+    <li><a href="../../ko/#install">플랫폼에 맞는 PPTBridge SK를 설치</a>하고 OBS를 다시 시작합니다.</li>
+    <li>관객용 장면에서 <strong>소스 + &rarr; PPTBridge SK Slide</strong>를 선택합니다.</li>
+    <li>소스 속성에서 <strong>.pdf</strong> 파일을 고르고 불러올 때까지 기다립니다.</li>
+    <li>소스를 캔버스에 맞춘 뒤 <strong>Next / Previous</strong>로 페이지 순서와 가독성을 확인합니다.</li>
+    <li>보여 줄 때 장면을 프로그램으로 보냅니다.</li>
+  </ol>
+  <div class="callout"><strong>PDF는 PowerPoint 라이브 실행이 필요 없습니다.</strong> 플러그인 안에서 바로 렌더링됩니다. PowerPoint 라이브 창 캡처를 위한 macOS 스테이지 매니저 우회 방법은 이 PDF 작업 흐름에 해당하지 않습니다.</div>
+  <h2>2. 발표자 화면 추가(선택)</h2>
+  <ol>
+    <li>오퍼레이터나 발표자 화면용 별도 장면을 만듭니다.</li>
+    <li><strong>PPTBridge SK Presenter</strong>를 추가하고 같은 PDF 파일을 고릅니다.</li>
+    <li>현재 페이지, 다음 페이지, 타이머, 큐 목록 레이아웃을 고릅니다. 필요하면 미리보기 맞춤, 채우기, 자르기를 조정합니다.</li>
+    <li>깔끔한 Slide 장면은 프로그램에 둔 채, 그 별도 장면을 OBS에서 발표자 화면으로 투사합니다.</li>
+  </ol>
+  <p>Presenter 소스는 선택 사항입니다. 방송이나 녹화에 PDF 페이지만 필요하다면 Slide 소스 하나면 충분합니다.</p>
+  <h2>3. 페이지 넘기는 방법 정하기</h2>
+  <ul>
+    <li><strong>소스 제어:</strong> 다음, 이전, 처음, 마지막 페이지, 블랙.</li>
+    <li><strong>OBS 단축키:</strong> OBS에 포커스가 있을 때 기본값은 앞으로 <strong>2</strong>, 뒤로 <strong>1</strong>입니다. 설정 &gt; 단축키에서 바꿀 수 있습니다.</li>
+    <li><strong>클리커 입력 가로채기(선택):</strong> Page Down / Page Up 같은 지원 프레젠터 키를 쓰려면 <strong>Tools &gt; PPTBridge SK: Spotlight/Clicker Capture On/Off</strong>를 켜세요. macOS에서는 필요한 입력 권한을 요청할 수 있습니다.</li>
+    <li><strong>Companion 또는 Stream Deck:</strong> 키보드 포커스와 상관없이 제어하려면 <a href="companion-stream-deck-powerpoint-obs.html">Companion, OBS WebSocket, 로컬 OSC 가이드</a>를 따르세요.</li>
+  </ul>
+  <p>PDF가 여러 개라면 자료마다 관객용 장면을 하나씩 쓰세요. 공통 제어 명령은 OBS의 현재 프로그램 장면에 있는 PPTBridge 자료로 갑니다.</p>
+  <h2>PDF 페이지와 PowerPoint 기능</h2>
+  <p>PDF는 정적인 슬라이드와 발표 자료의 내보낸 사본으로 좋습니다. 다만 PowerPoint 애니메이션, 클릭할 때마다 나타나는 효과, 내장 오디오/비디오 재생은 유지되지 않습니다. 발표에 이런 기능이 필요하면 원본 PowerPoint 파일과 라이브 모드를 쓰세요.</p>
+  <div class="callout"><strong>발표자 노트 관련:</strong> 일반 PDF에는 PowerPoint 발표자 노트가 표준 형식으로 들어 있지 않습니다. 그래도 현재/다음 페이지 미리보기, 타이머, 큐 목록은 쓸 수 있습니다. 내장 노트가 중요하다면 원본 PowerPoint 파일을 쓰세요.</div>
+  <h2>행사 전 파일 확인</h2>
+  <ul>
+    <li>보호되지 않은 PDF를 쓰세요. Windows 렌더러는 암호로 보호된 파일을 열지 않습니다.</li>
+    <li>모든 페이지를 확인하세요. 특히 작은 글자, 도표, 특이한 페이지 크기를 살피세요.</li>
+    <li>페이지 제어, 블랙, 별도 발표자 화면을 리허설하세요.</li>
+    <li>OBS를 다시 시작해도 찾을 수 있도록 PDF를 고정된 행사 폴더에 두세요.</li>
+  </ul>
+  <p>공개된 <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/MACOS-PPT-PDF-REGRESSION-2026-09-07.md">9월 7일 macOS 회귀 테스트 보고서</a>에는 페이지 이동과 블랙/복원을 포함해 PDF 다섯 개로 한 테스트가 기록되어 있습니다. <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/WINDOWS-TESTING.md">Windows 테스트 가이드</a>는 기본 PDF 테스트를 설명합니다. 그래도 직접 쓸 파일과 제작 환경으로 꼭 리허설하세요.</p>
+  <div class="cta-row"><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK 구매 · 1회 $2</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">빠른 시작</a></div>
+  <div class="next"><strong>PowerPoint 파일을 쓰시나요?</strong> <a href="powerpoint-presenter-notes-obs.html">PowerPoint 발표자 노트 가이드 읽기</a>.</div>
+</article></main>
+<footer><div class="wrap"><a href="./">모든 PPTBridge 가이드</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">설정 질문</a></div></footer>
+</body>
+</html>

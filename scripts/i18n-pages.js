@@ -4,7 +4,7 @@
 // Builds translated copies of English landing pages without touching their
 // English text. English HTML stays the single source: `extract` lists every
 // translatable unit in i18n/<group>/en.json, translators fill
-// i18n/<group>/<lang>.json, and `build` writes docs/.../<lang>/index.html plus
+// i18n/<group>/<lang>.json, and `build` writes a <lang>/ copy beside each page plus
 // hreflang links, a language switcher and sitemap alternates. `check` fails
 // when a translation is missing, stale or the generated files are out of date.
 //
@@ -220,13 +220,19 @@ function collectJsonLd(html) {
 
 // ---------------------------------------------------------------- pages
 
-function langDirUrl(group, lang) {
-  return lang === 'en' ? group.url : `${group.url}${lang}/`;
+// A group's URL is a folder (".../guide/") or a page (".../guides/obs.html");
+// its translations live in a <lang>/ folder beside it.
+function langUrl(url, lang) {
+  if (lang === 'en') return url;
+  const u = new URL(url);
+  const cut = u.pathname.lastIndexOf('/') + 1;
+  return `${u.origin}${u.pathname.slice(0, cut)}${lang}/${u.pathname.slice(cut)}`;
 }
+function langDirUrl(group, lang) { return langUrl(group.url, lang); }
 function langFile(group, lang) {
   if (lang === 'en') return group.source;
-  if (lang === 'sr' && group.manual && group.manual.sr) return group.manual.sr;
-  return path.posix.join(path.posix.dirname(group.source), lang, 'index.html');
+  if (group.manual && group.manual[lang]) return group.manual[lang];
+  return path.posix.join(path.posix.dirname(group.source), lang, path.posix.basename(group.source));
 }
 function groupLangs(group) {
   const langs = ['en', ...Object.keys(group.manual || {}), ...config.languages];
@@ -251,8 +257,11 @@ function hreflangBlock(group, indent) {
 function switcherHtml(group, lang, fromFile) {
   const links = groupLangs(group).map((l) => {
     const target = langFile(group, l);
-    let rel = path.posix.relative(path.posix.dirname(fromFile), path.posix.dirname(target));
-    rel = rel ? `${rel}/` : './';
+    let rel = path.posix.relative(path.posix.dirname(fromFile), target);
+    if (path.posix.basename(rel) === 'index.html') {
+      rel = path.posix.dirname(rel);
+      rel = rel === '.' ? './' : `${rel}/`;
+    }
     const current = l === lang ? ' aria-current="page"' : '';
     return `<a hreflang="${LANGS[l].hreflang}" lang="${LANGS[l].hreflang}" href="${rel}"${current}>${LANGS[l].label}</a>`;
   });
@@ -388,7 +397,7 @@ function rewriteUrl(value, srcDirUrl, targets, lang, attr) {
   const bare = abs.origin + abs.pathname;
   const target = targets.get(bare) || targets.get(bare.replace(/index\.html$/, ''));
   if (attr === 'href' && target && (target.external || (config.languages.includes(lang)))) {
-    const localized = `${target.url}${lang}/${abs.search}${abs.hash}`;
+    const localized = `${langUrl(target.url, lang)}${abs.search}${abs.hash}`;
     if (isAbs || target.external || new URL(target.url).origin !== srcDirUrl.origin) return localized;
     // Same site: keep it relative so local previews work.
     return relPath(srcDirUrl, lang, new URL(localized));
@@ -401,6 +410,7 @@ function relPath(srcDirUrl, lang, to) {
   const from = new URL(`${lang}/`, srcDirUrl).pathname;
   let rel = path.posix.relative(from, to.pathname);
   if (to.pathname.endsWith('/')) rel = rel ? `${rel}/` : './';
+  else if (!rel) rel = path.posix.basename(to.pathname);
   return rel + to.search + to.hash;
 }
 
@@ -484,7 +494,7 @@ if (command === 'extract') {
     const units = sourceUnits(group);
     const en = JSON.stringify(Object.fromEntries(units), null, 2) + '\n';
     if (!fs.existsSync(path.join(root, enFile(group))) || read(enFile(group)) !== en) {
-      problems.push(`${enFile(group)} is stale: English text changed, run npm run i18n:build and update the translations`);
+      problems.push(`${enFile(group)} is stale: English text changed, run node scripts/i18n-pages.js build and update the translations`);
     }
     for (const lang of config.languages) {
       const file = trFile(group, lang);
@@ -498,7 +508,7 @@ if (command === 'extract') {
   }
   if (!problems.length) {
     for (const [file, text] of outputs()) {
-      if (!fs.existsSync(path.join(root, file)) || read(file) !== text) problems.push(`${file} is out of date: run npm run i18n:build`);
+      if (!fs.existsSync(path.join(root, file)) || read(file) !== text) problems.push(`${file} is out of date: run node scripts/i18n-pages.js build`);
     }
   }
   if (problems.length) {

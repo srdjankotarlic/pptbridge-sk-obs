@@ -85,7 +85,7 @@
   "0d62cdb42a": "OSC",
   "251256c303": "OSC local sur <code>{{0}}.1:57130</code> : <code>/pptbridge/next</code>, <code>/previous</code>, <code>/first</code>, <code>/last</code>, <code>/black</code>, <code>/reload</code>, avec retour d’état.",
   "46d4749c26": "Guides pratiques pour présenter dans OBS",
-  "7622eb1f70": "Partez du problème à résoudre. Chaque guide utilise les mêmes commandes PPTBridge testées que la documentation du projet. Les guides sont en anglais.",
+  "7622eb1f70": "Partez du problème à résoudre. Chaque guide utilise les mêmes commandes PPTBridge testées que la documentation du projet.",
   "fd28bb7fb7": "<a href=\"{{0}}\">Configurer le plugin PowerPoint pour OBS</a>",
   "431dbdf13c": "Comment fonctionne le flux à deux sources, ce qu’il prend en charge et comment l’installer.",
   "0e930652fe": "<a href=\"{{0}}\">Garder les notes de l’orateur hors du Programme</a>",
