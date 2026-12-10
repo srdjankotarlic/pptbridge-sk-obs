@@ -128,5 +128,7 @@
   "37d4e0262c": "Demo de PPTBridge SK: vista de presentador y salida limpia de diapositivas",
   "8c5013e26f": "Ver la demo completa de PPTBridge SK",
   "e007bd7a27": "Leer la guía de PDF en OBS",
-  "6ace9c7a7c": "Flujo de PPTBridge SK: fuente Slide para el público y fuente Presenter para el monitor del orador"
+  "6ace9c7a7c": "Flujo de PPTBridge SK: fuente Slide para el público y fuente Presenter para el monitor del orador",
+  "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desarrollador independiente de herramientas para producción en vivo",
+  "e91fa07b0c": "¿No presenta a través de OBS? <a href=\"{{0}}\">StageDeck</a> es un escritorio gratuito y de código abierto que reproduce PowerPoint y PDF a pantalla completa en el proyector, con las notas del orador en un segundo monitor."
 }

@@ -128,5 +128,7 @@
   "37d4e0262c": "PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력",
   "8c5013e26f": "PPTBridge SK 전체 데모 보기",
   "e007bd7a27": "OBS에서 PDF 쓰는 가이드 읽기",
-  "6ace9c7a7c": "PPTBridge SK 워크플로: 관객용 Slide 소스와 발표자 모니터용 Presenter 소스"
+  "6ace9c7a7c": "PPTBridge SK 워크플로: 관객용 Slide 소스와 발표자 모니터용 Presenter 소스",
+  "7ab551270c": "개발자: <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a> (라이브 프로덕션 도구 독립 개발자)",
+  "e91fa07b0c": "OBS 없이 발표하나요? <a href=\"{{0}}\">StageDeck</a>는 PowerPoint와 PDF를 프로젝터에 전체 화면으로 띄우고 발표자 노트는 두 번째 모니터에 보여 주는 무료 오픈 소스 데스크입니다."
 }

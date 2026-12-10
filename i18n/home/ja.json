@@ -128,5 +128,7 @@
   "37d4e0262c": "PPTBridge SK のデモ：発表者ビューとクリーンなスライド出力",
   "8c5013e26f": "PPTBridge SK のデモ全編を見る",
   "e007bd7a27": "OBS で PDF を使うガイドを読む",
-  "6ace9c7a7c": "PPTBridge SK のワークフロー：観客用の Slide ソースと発表者モニター用の Presenter ソース"
+  "6ace9c7a7c": "PPTBridge SK のワークフロー：観客用の Slide ソースと発表者モニター用の Presenter ソース",
+  "7ab551270c": "開発者：<a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>（ライブ制作ツールの個人開発者）",
+  "e91fa07b0c": "OBSを使わずに発表しますか？ <a href=\"{{0}}\">StageDeck</a> は、PowerPointとPDFをプロジェクターに全画面で表示し、発表者ノートを2台目のモニターに出せる無料のオープンソースデスクです。"
 }

@@ -128,5 +128,7 @@
   "37d4e0262c": "Demo von PPTBridge SK: Referentenansicht und saubere Folienausgabe",
   "8c5013e26f": "Die komplette Demo von PPTBridge SK ansehen",
   "e007bd7a27": "Anleitung: PDF in OBS lesen",
-  "6ace9c7a7c": "PPTBridge-SK-Workflow: Slide-Quelle fürs Publikum und Presenter-Quelle für den Referentenmonitor"
+  "6ace9c7a7c": "PPTBridge-SK-Workflow: Slide-Quelle fürs Publikum und Presenter-Quelle für den Referentenmonitor",
+  "7ab551270c": "Von <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, unabhängiger Entwickler von Tools für Live-Produktionen",
+  "e91fa07b0c": "Präsentieren Sie nicht über OBS? <a href=\"{{0}}\">StageDeck</a> ist ein kostenloser Open-Source-Desk, der PowerPoint und PDF im Vollbild auf dem Beamer zeigt, mit Referentennotizen auf einem zweiten Monitor."
 }
