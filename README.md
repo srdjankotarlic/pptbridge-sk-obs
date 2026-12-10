@@ -2,6 +2,8 @@
 
 **Present PDFs and live PowerPoint decks directly in OBS. Send clean slides to your audience while the presenter sees the current slide, what comes next, and the timer. PDFs run on Windows and macOS without PowerPoint or a separate PDF reader.**
 
+By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
+
 Built for and used in real live-event production. PPTBridge SK is an independent third-party plugin and is not affiliated with the OBS Project.
 
 [![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
