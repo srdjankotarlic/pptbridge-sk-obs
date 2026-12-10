@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- Google Search Console verification -->
+<meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0" />
+
+<title>PPTBridge SK | OBS용 오픈 소스 PDF·PowerPoint 플러그인</title>
+<meta name="description" content="Windows와 macOS에서 PowerPoint나 PDF 뷰어 없이 PDF 슬라이드를 OBS에 바로 띄우세요. 깨끗한 출력, 현재·다음 페이지, 타이머, Companion 제어를 지원합니다." />
+<meta name="keywords" content="OBS plugin, OBS Studio plugin, PowerPoint to OBS, PowerPoint in OBS, PDF to OBS, OBS PDF plugin, PDF presentation OBS, PDF viewer OBS, presenter view OBS, confidence monitor OBS, OBS slides, OSC, Companion, Stream Deck, livestream, webinar, conference, broadcast" />
+<meta name="author" content="Srdjan Kotarlic" />
+<link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/" />
+  <!-- i18n:hreflang -->
+  <link rel="alternate" hreflang="en" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">
+  <link rel="alternate" hreflang="de" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/de/">
+  <link rel="alternate" hreflang="es" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/es/">
+  <link rel="alternate" hreflang="fr" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/fr/">
+  <link rel="alternate" hreflang="it" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/pt-br/">
+  <link rel="alternate" hreflang="ja" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ja/">
+  <link rel="alternate" hreflang="ko" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/">
+  <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/">
+  <!-- /i18n:hreflang -->
+<link rel="icon" type="image/png" href="../assets/favicon.png" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PPTBridge SK" />
+<meta property="og:title" content="PPTBridge SK | OBS용 오픈 소스 PDF·PowerPoint 플러그인" />
+<meta property="og:description" content="PDF 페이지를 OBS에 바로. PowerPoint나 PDF 뷰어가 필요 없습니다. 관객용 깨끗한 출력과 현재·다음 페이지, 타이머, 큐. PowerPoint 라이브도 지원합니다." />
+<meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="PPTBridge SK | OBS용 오픈 소스 PDF·PowerPoint 플러그인" />
+<meta name="twitter:description" content="OBS에서 PDF로 바로 발표: 깨끗한 페이지, 현재·다음 페이지 미리보기, 타이머, 큐. PowerPoint나 PDF 뷰어가 필요 없습니다. Windows와 macOS 지원." />
+<meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
+
+<!-- JSON-LD: SoftwareApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PPTBridge SK",
+  "operatingSystem": "macOS, Windows",
+  "applicationCategory": "MultimediaApplication",
+  "description": "OBS Studio용 오픈 소스 플러그인. PDF 프레젠테이션을 OBS에서 바로 진행하고, PowerPoint 라이브 송출도 지원합니다. Windows와 macOS에서 PDF를 띄울 때 PowerPoint나 PDF 뷰어가 필요 없습니다. 관객용 깨끗한 출력, 현재·다음 슬라이드를 보여 주는 발표자용 미리보기, 타이머, 큐, 프레젠터 리모컨·Companion·OSC 제어를 지원합니다.",
+  "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
+  "downloadUrl": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106",
+  "softwareVersion": "0.5.12",
+  "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/LICENSE",
+  "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png",
+  "screenshot": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/workflow-overview.png",
+  "author": {
+    "@type": "Person",
+    "name": "Srdjan Kotarlic",
+    "url": "https://github.com/srdjankotarlic"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "2.00",
+    "priceCurrency": "USD",
+    "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106"
+  },
+  "featureList": [
+    "Windows와 macOS에서 PowerPoint 없이 PDF 페이지를 직접 렌더링",
+    "PDF 뷰어 창을 캡처하지 않는 깨끗한 네이티브 OBS 관객용 소스",
+    "현재·다음 페이지, 타이머, 큐 목록을 보여 주는 별도의 발표자 화면",
+    "OBS에서 PDF 넘기기와 블랙 화면, 프레젠터 리모컨 캡처나 로컬 OSC 선택 가능",
+    "애니메이션, 미디어, 발표자 노트를 지원하는 PowerPoint 라이브 모드"
+  ]
+}
+</script>
+
+<!-- JSON-LD: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "PowerPoint 없이 OBS에서 PDF로 발표할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. PPTBridge SK를 설치하고 PPTBridge SK Slide를 추가한 다음 PDF를 선택하면 됩니다. Windows와 macOS에서 PowerPoint, PDF 뷰어, 화면 캡처 없이 페이지를 직접 렌더링합니다. 같은 PDF로 Presenter를 추가하면 현재·다음 페이지, 타이머, 큐를 볼 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PDF 페이지에 발표자 노트나 애니메이션이 포함되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PDF 재생은 정적인 페이지를 보여 줍니다. 현재·다음 페이지 미리보기, 타이머, 큐는 사용할 수 있지만, 일반적인 PDF 내보내기에는 PowerPoint 발표자 노트가 들어가지 않고 애니메이션이나 삽입된 미디어도 재생되지 않습니다. 이런 기능이 필요하면 원본 PowerPoint 파일을 사용하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공식 설치 파일은 어떻게 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Windows x64용과 Apple Silicon Mac용 설치 파일은 PPTBridge SK 1회 결제 $2로, GitHub Sponsors에서 구매할 수 있습니다. 네이티브 플러그인의 소스 코드는 계속 GPL-2.0-or-later로 공개됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "OBS에 PowerPoint를 추가하려면?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PPTBridge SK 플러그인을 설치한 뒤 OBS의 소스 목록에서 +를 눌러 ‘PPTBridge SK Slide’를 추가하고 .pptx 파일을 선택합니다. PowerPoint 라이브 모드는 소스 속성을 열고 START - Open PowerPoint / Start Live Mode를 누르면 됩니다. PDF는 PowerPoint 없이 바로 렌더링됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "macOS에 OBS 플러그인을 설치하려면?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "macOS Apple Silicon용 ZIP을 내려받아 압축을 풀고 1-Install-PPTBridge-SK.command를 더블클릭합니다. macOS가 차단하면 마우스 오른쪽 버튼을 눌러 ‘열기’를 선택하세요. 그다음 서드파티 플러그인이 로드되도록 OBS를 안전 모드가 아닌 일반 모드로 실행합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PPTBridge SK는 Windows에서도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. Windows 10/11 x64는 v0.5.10부터 안정 버전 플랫폼이며, 작은 ZIP 파일과 INSTALL.cmd 더블클릭 설치를 제공합니다. OBS Studio 30 이상이 필요하고, PowerPoint는 PDF가 아닌 PowerPoint 파일을 쓸 때만 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PowerPoint가 설치되어 있어야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PowerPoint 파일과 PowerPoint 라이브 기능을 쓸 때만 필요합니다. PDF는 PPTBridge가 직접 렌더링하고 제어하므로 Windows와 macOS에서 PowerPoint 없이 작동합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "슬라이드는 어떻게 넘기나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OBS 단축키(기본값 2 = 다음, 1 = 이전), 소스 속성의 버튼, Spotlight/Clicker Capture를 통한 프레젠터 리모컨, Bitfocus Companion / Stream Deck, 또는 127.0.0.1:57130의 로컬 OSC로 제어합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "OSC를 지원하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 도구 > PPTBridge SK: Toggle Local OSC Control을 켜세요. 127.0.0.1:57130에서 수신하며 /pptbridge/next, /previous, /first, /last, /black, /reload를 받고, Companion, QLab, TouchDesigner에 OSC로 상태를 알려 줍니다."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --line:#283041;
+    --text:#e6edf3; --muted:#9aa7b4; --accent:#1f6feb; --accent2:#388bfd; --green:#2ea043;
+    --radius:8px; --maxw:1000px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  }
+  a{color:var(--accent2); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+  header.site{border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(13,17,23,.85); backdrop-filter:blur(8px); z-index:10}
+  header.site .wrap{display:flex; align-items:center; gap:12px; height:60px}
+  header.site img{width:30px; height:30px; border-radius:7px}
+  header.site .name{font-weight:700}
+  header.site nav{margin-left:auto; display:flex; gap:18px; font-size:14px}
+  header.site nav a{color:var(--muted)}
+  .hero{padding:64px 0 40px; text-align:center}
+  .hero h1{font-size:46px; line-height:1.15; margin:0 0 14px; letter-spacing:0}
+  .hero p.sub{font-size:20px; color:var(--muted); max-width:720px; margin:0 auto 28px}
+  .badges{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-bottom:26px; font-size:13px}
+  .badge{background:var(--panel); border:1px solid var(--line); color:var(--muted); padding:4px 11px; border-radius:999px}
+  .cta{display:flex; gap:12px; justify-content:center; flex-wrap:wrap}
+  .btn{display:inline-block; padding:13px 22px; border-radius:8px; font-weight:600; border:1px solid var(--line)}
+  .btn.primary{background:var(--accent); color:#fff; border-color:var(--accent)}
+  .btn.primary:hover{background:var(--accent2); text-decoration:none}
+  .btn.ghost{background:var(--panel); color:var(--text)}
+  .btn.ghost:hover{background:var(--panel2); text-decoration:none}
+  .btn small{display:block; font-weight:400; font-size:12px; color:rgba(255,255,255,.75)}
+  .btn.ghost small{color:var(--muted)}
+  .support-note{color:var(--muted); font-size:14px; margin:14px 0 0}
+  .support-note a{font-weight:600}
+  .shot{margin:42px auto 0; max-width:920px}
+  .shot img,.shot video{width:100%; height:auto; border:1px solid var(--line); border-radius:var(--radius); display:block; background:#000}
+  .shot a{display:block}
+  .demo-note{color:var(--muted); font-size:14px; margin:10px 0 0}
+  section{padding:46px 0; border-top:1px solid var(--line); scroll-margin-top:60px}
+  section h2{font-size:30px; margin:0 0 8px; letter-spacing:0}
+  section p.lead{color:var(--muted); margin:0 0 26px; max-width:760px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:20px}
+  .card h3{margin:0 0 8px; font-size:17px}
+  .card p{margin:0; color:var(--muted); font-size:14.5px}
+  .os{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px}
+  .os .card ol{margin:10px 0 0; padding-left:18px; color:var(--muted); font-size:14.5px}
+  .os .card li{margin:6px 0}
+  .pill{display:inline-block; font-size:12px; padding:2px 9px; border-radius:999px; margin-left:8px}
+  .pill.stable{background:rgba(46,160,67,.15); color:#3fb950; border:1px solid rgba(46,160,67,.4)}
+  .pill.beta{background:rgba(187,128,9,.15); color:#d29922; border:1px solid rgba(187,128,9,.4)}
+  code{background:var(--panel2); border:1px solid var(--line); border-radius:6px; padding:1px 6px; font-size:13px}
+  .faq details{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:0 18px; margin-bottom:10px}
+  .faq summary{cursor:pointer; padding:15px 0; font-weight:600; list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"+ "; color:var(--accent2); font-weight:700}
+  .faq details[open] summary::before{content:"– "}
+  .faq details p{margin:0 0 16px; color:var(--muted)}
+  footer{border-top:1px solid var(--line); padding:34px 0; color:var(--muted); font-size:14px; text-align:center}
+  footer a{color:var(--muted)}
+  @media (max-width:640px){
+    .wrap{width:100%; padding-left:20px; padding-right:20px}
+    header.site .wrap{height:60px; min-width:0}
+    header.site .name{white-space:nowrap}
+    header.site nav{gap:12px; min-width:0}
+    header.site nav a{display:none}
+    header.site nav a:last-child{display:block}
+    .hero{padding-top:44px}
+    .hero h1{font-size:32px; overflow-wrap:anywhere}
+    .hero p.sub{font-size:17px}
+    .cta{flex-direction:column; align-items:stretch}
+    .btn{display:block; width:100%}
+    .shot{max-width:100%}
+    .grid,.os{grid-template-columns:1fr}
+    code{overflow-wrap:anywhere}
+    section h2{font-size:26px}
+  }
+</style>
+<!-- i18n:style -->
+<style>
+.i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
+.i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
+.i18n-lang>summary::-webkit-details-marker{display:none}
+.i18n-lang-menu{position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;border-radius:10px;border:1px solid rgba(127,127,127,.35);background:Canvas;color:CanvasText;box-shadow:0 10px 30px rgba(0,0,0,.25);display:grid}
+.i18n-lang-menu a{padding:7px 10px;border-radius:6px;color:inherit;text-decoration:none}
+.i18n-lang-menu a:hover{background:rgba(127,127,127,.14)}
+.i18n-lang-menu a[aria-current]{font-weight:700}
+.i18n-lang-float{position:absolute;top:12px;right:16px}
+header.site nav{min-width:0;overflow:hidden;white-space:nowrap}
+header.site .i18n-lang{flex-shrink:0;margin-left:8px}
+</style>
+<!-- /i18n:style -->
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <img src="../assets/favicon.png" alt="PPTBridge SK 아이콘" />
+    <span class="name">PPTBridge SK</span>
+    <nav>
+      <a href="#demo">데모</a>
+      <a href="#pdf">PDF</a>
+      <a href="#features">기능</a>
+      <a href="#install">설치</a>
+      <a href="#control">제어</a>
+      <a href="../guides/">가이드</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a>
+    </nav>
+<!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../">English</a><a hreflang="de" lang="de" href="../de/">Deutsch</a><a hreflang="es" lang="es" href="../es/">Español</a><a hreflang="fr" lang="fr" href="../fr/">Français</a><a hreflang="it" lang="it" href="../it/">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/">日本語</a><a hreflang="ko" lang="ko" href="./" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
+  </div>
+</header>
+
+<main>
+<section class="hero" style="border-top:none">
+  <div class="wrap">
+    <h1>PDF와 PowerPoint를 OBS에서 바로 발표하세요</h1>
+    <p class="sub">Windows와 macOS에서 PDF 페이지를 OBS에 바로 띄우세요. PowerPoint나 별도의 PDF 뷰어가 필요 없습니다. 관객에게는 깨끗한 페이지를, 발표자에게는 현재·다음 페이지 미리보기, 타이머, 큐 목록을 따로 보여 줍니다. 애니메이션이 있는 PowerPoint는 내장된 라이브 워크플로를 사용하세요.</p>
+    <div class="badges">
+      <span class="badge">PowerPoint 없이 PDF</span>
+      <span class="badge">오픈 소스</span>
+      <span class="badge">macOS Apple Silicon · 안정 버전</span>
+      <span class="badge">Windows x64 · 안정 버전</span>
+      <span class="badge">OBS Studio 30+</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK 구매 · 1회 $2<small>Windows x64 및 Apple Silicon Mac</small></a>
+      <a class="btn ghost" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">이미 결제하셨나요?<small>PPTBridge 다운로드 열기</small></a>
+    </div>
+    <p class="support-note"><a href="../guides/pdf-slides-presenter-view-obs.html"><strong>PDF로 발표하시나요? 단계별 PDF 가이드 열기 →</strong></a></p>
+    <p class="support-note"><strong>PPTBridge SK 1회 결제 $2.</strong> 구매에는 PPTBridge SK 공식 설치 파일이 포함됩니다. 개인 GitHub 계정으로 결제하고 GitHub 초대를 수락한 뒤 사용하는 시스템용 설치 파일을 내려받으세요. <a href="#why-paid">설치 파일을 유료로 하는 이유</a>.</p>
+    <div class="shot" id="demo">
+      <video controls muted playsinline preload="metadata" poster="../assets/demo-preview.png" aria-label="PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력">
+        <source src="../assets/pptbridge-demo-short.mp4" type="video/mp4" />
+        <a href="../assets/pptbridge-demo-full.mp4">PPTBridge SK 전체 데모 보기</a>.
+      </video>
+      <p class="demo-note">20초 데모: 왼쪽은 발표자 화면, 오른쪽은 깨끗한 프로그램 출력입니다. <a href="../assets/pptbridge-demo-full.mp4">2분 30초 전체 워크플로 보기</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pdf">
+  <div class="wrap">
+    <h2>다른 앱 없이 OBS에서 PDF 페이지를</h2>
+    <p class="lead">컨퍼런스 슬라이드, 교육 자료, 행사 순서, 도표, 예비용 정적 자료까지. PDF를 고르면 페이지가 네이티브 OBS 소스로 표시됩니다. 화면 캡처도, PDF 뷰어 도구 모음도, 페이지를 이미지로 일일이 내보내는 작업도 필요 없습니다.</p>
+    <div class="grid">
+      <div class="card"><h3>1. PDF 열기</h3><p><code>PPTBridge SK Slide</code>를 추가하고 <code>.pdf</code>를 선택해 관객용 장면에 맞춥니다. PDF 페이지는 Windows와 macOS에서 직접 렌더링됩니다.</p></div>
+      <div class="card"><h3>2. 다음 내용 확인</h3><p>같은 PDF로 <code>PPTBridge SK Presenter</code>를 별도 장면에 추가해 리턴 모니터에 현재 페이지, 다음 페이지, 타이머, 큐를 띄웁니다.</p></div>
+      <div class="card"><h3>3. 페이지 제어</h3><p>다음/이전, 처음/끝, 블랙 화면을 사용하세요. 필요하면 프레젠터 리모컨 캡처나 Companion / 로컬 OSC 제어를 더할 수 있습니다.</p></div>
+    </div>
+    <p class="lead" style="margin-top:20px">PDF는 정적인 페이지용 워크플로입니다. 애니메이션, 삽입된 미디어, 발표자 노트에는 원본 PowerPoint 파일을 사용하세요. PDF 렌더링에는 macOS 스테이지 매니저 우회 설정이 필요 없습니다.</p>
+    <a class="btn ghost" href="../guides/pdf-slides-presenter-view-obs.html">OBS에서 PDF 쓰는 가이드 읽기</a>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>주요 기능</h2>
+    <p class="lead">정적인 PDF 페이지와 PowerPoint 라이브 프레젠테이션을 하나의 OBS 워크플로로. 관객용 출력과 발표자 화면을 분리하고, 슬라이드를 카메라와 합성하고, 제작 장비에서 프레젠테이션을 제어하세요.</p>
+    <div class="grid">
+      <div class="card"><h3>깨끗한 슬라이드 출력</h3><p><code>PPTBridge SK Slide</code> 소스는 프로젝터, 방송, 녹화, 스위처를 위한 깨끗한 관객용 화면입니다. 바탕 화면도, 작업 표시줄도 보이지 않습니다.</p></div>
+      <div class="card"><h3>발표자 화면 / 리턴 모니터</h3><p><code>PPTBridge SK Presenter</code>는 현재 페이지나 슬라이드, 다음 미리보기, 타이머, 큐, PowerPoint 발표자 노트(있는 경우)를 보여 줍니다. OBS 안에서 렌더링되므로 어떤 무대 모니터에도 맞게 크기 조절, 자르기, 배치를 할 수 있습니다.</p></div>
+      <div class="card"><h3>PowerPoint 라이브 모드</h3><p>실제 PowerPoint 슬라이드 쇼를 빌드, 애니메이션, 삽입 동영상까지 그대로 제어하며, Windows나 macOS에서 OBS로 깔끔하게 캡처합니다.</p></div>
+      <div class="card"><h3>네이티브 PDF 프레젠테이션</h3><p><code>.pdf</code> 자료를 바로 여세요. PPTBridge가 직접 렌더링하고 제어하므로 PowerPoint나 별도의 PDF 앱이 필요 없습니다.</p></div>
+      <div class="card"><h3>쇼 컨트롤 내장</h3><p>단축키, 프레젠터 리모컨, Bitfocus Companion / Stream Deck, 그리고 QLab이나 TouchDesigner에 상태를 알려 주는 로컬 <strong>OSC</strong>.</p></div>
+      <div class="card"><h3>여러 자료 동시 운용</h3><p>자료마다 장면 하나. 단축키, OSC, 프레젠터 리모컨은 OBS의 현재 프로그램 장면에 있는 자료를 따라가므로, 여러 프레젠테이션을 열어 두어도 서로 꼬이지 않습니다.</p></div>
+    </div>
+    <div class="shot"><img src="../assets/workflow-overview.png" alt="PPTBridge SK 워크플로: 관객용 Slide 소스와 발표자 모니터용 Presenter 소스" width="1350" height="1350" style="max-width:560px;margin:0 auto" /></div>
+  </div>
+</section>
+
+<section id="why-paid">
+  <div class="wrap">
+    <h2>공식 설치 파일을 유료로 하는 이유</h2>
+    <p class="lead">PPTBridge SK는 오픈 소스 프로젝트로 시작했고, 처음 설치 파일은 무료로 배포했습니다. 사용자가 늘면서 Windows와 Mac 빌드 테스트, OBS와 PowerPoint 호환성 조사, 실제 현장에서 생기는 문제 수정에 제 시간을 점점 더 많이 쓰게 되었습니다.</p>
+    <p>공식 설치 파일에 대한 1회 결제는 이 작업을 계속하는 데 도움이 됩니다. 결제 금액은 지속적인 테스트와 수정, 그리고 OBS에서 PDF와 PowerPoint를 더 잘 다루는 방법을 연구하는 데 쓰입니다. 소스 코드는 계속 공개됩니다.</p>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>설치</h2>
+    <p>현재 이용 방법은 <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">공식 다운로드 페이지</a>에서 확인하세요. 유료 제공 기간에는 초대를 수락한 뒤 <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">PPTBridge 설치 파일</a>을 열고 플랫폼을 선택하세요.</p>
+    <p class="lead">먼저 OBS를 종료하세요. 설치 후 서드파티 플러그인이 로드되도록 OBS를 안전 모드가 아닌 일반 모드로 실행하고, 소스의 <code>+</code> 메뉴에서 <code>PPTBridge SK Slide</code> 또는 <code>PPTBridge SK Presenter</code>를 추가합니다.</p>
+    <div class="os">
+      <div class="card">
+        <h3>macOS <span class="pill stable">Apple Silicon · 안정 버전</span></h3>
+        <ol>
+          <li><a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Apple Silicon용 v0.5.13 ZIP</a>을 내려받아 압축을 풉니다.</li>
+          <li><code>START-HERE-macOS.txt</code>를 엽니다.</li>
+          <li><code>1-Install-PPTBridge-SK.command</code>를 더블클릭합니다(차단되면 마우스 오른쪽 버튼 → 열기).</li>
+          <li>플러그인 복사와 OBS 실행이 끝날 때까지 기다립니다.</li>
+          <li><code>PPTBridge SK Slide</code> / <code>PPTBridge SK Presenter</code>를 추가합니다.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Windows <span class="pill stable">x64 · 안정 버전</span></h3>
+        <ol>
+          <li><a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Windows x64용 v0.5.10 ZIP</a>을 내려받습니다.</li>
+          <li>압축을 풉니다.</li>
+          <li><code>INSTALL.cmd</code>를 더블클릭합니다.</li>
+          <li>OBS Studio(30 이상)를 엽니다. PowerPoint는 PowerPoint 파일을 쓸 때만 필요합니다.</li>
+          <li>관객용 출력으로 <code>PPTBridge SK Slide</code>를 추가합니다.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:18px">전체 가이드(영어): <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">빠른 시작</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/SETUP-GUIDE.md">설정 가이드</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/COMPANION-CONTROL.md">Companion / OSC</a></p>
+  </div>
+</section>
+
+<section id="control">
+  <div class="wrap">
+    <h2>어떤 방식으로 쇼를 운영하든 슬라이드를 제어하세요</h2>
+    <p class="lead">PPTBridge는 다른 앱이 활성화되어 있을 때 OBS 단축키를 무시하므로, 다른 곳에서 타이핑해도 슬라이드가 넘어가지 않습니다. 무대용 리모컨으로 다른 앱에서도 슬라이드를 넘기고 싶을 때만 전역 리모컨 캡처를 켜세요.</p>
+    <div class="grid">
+      <div class="card"><h3>OBS 단축키</h3><p>기본값 <code>2</code> = 다음, <code>1</code> = 이전. OBS가 활성화되어 있을 때 작동합니다.</p></div>
+      <div class="card"><h3>프레젠터 리모컨</h3><p>Spotlight/Clicker Capture가 <code>PageDown</code>/<code>PageUp</code>을 연결하므로 Chrome이나 OBS를 쓰는 동안에도 리모컨이 작동합니다.</p></div>
+      <div class="card"><h3>Companion / Stream Deck</h3><p>키보드 포커스와 상관없이 컨트롤 서피스로 슬라이드를 제어합니다.</p></div>
+      <div class="card"><h3>OSC</h3><p><code>127.0.0.1:57130</code>의 로컬 OSC: <code>/pptbridge/next</code>, <code>/previous</code>, <code>/first</code>, <code>/last</code>, <code>/black</code>, <code>/reload</code>, 상태 피드백 포함.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap">
+    <h2>OBS 프레젠테이션 실전 가이드</h2>
+    <p class="lead">해결하려는 문제부터 시작하세요. 모든 가이드는 프로젝트 문서에 나온 검증된 PPTBridge 제어 방식을 사용합니다. 가이드는 영어로 되어 있습니다.</p>
+    <div class="grid">
+      <div class="card"><h3><a href="../guides/obs-powerpoint-plugin.html">OBS용 PowerPoint 플러그인 설정</a></h3><p>두 소스를 쓰는 워크플로가 어떻게 작동하는지, 무엇을 지원하는지, 어떻게 설치하는지 알아보세요.</p></div>
+      <div class="card"><h3><a href="../guides/powerpoint-presenter-notes-obs.html">발표자 노트가 프로그램에 나오지 않게 하기</a></h3><p>관객용 깨끗한 Slide 소스와 발표자용 Presenter 화면을 분리합니다.</p></div>
+      <div class="card"><h3><a href="../guides/companion-stream-deck-powerpoint-obs.html">Companion과 Stream Deck으로 제어</a></h3><p>페이지 넘기기와 자료의 실시간 상태를 담은 로컬 OSC 제어 페이지를 만듭니다.</p></div>
+      <div class="card"><h3><a href="../guides/powerpoint-obs-without-display-capture.html">화면 캡처 없이 PowerPoint 사용</a></h3><p>바탕 화면을 노출하지 않고 컴퓨터를 다른 제작 작업에도 쓸 수 있습니다.</p></div>
+      <div class="card"><h3><a href="../guides/pdf-slides-presenter-view-obs.html">PowerPoint 없이 PDF로 발표</a></h3><p>Windows나 macOS에서 PDF 페이지를 직접 열고 제어하며, 발표자 화면을 따로 띄웁니다.</p></div>
+    </div>
+    <p class="lead" style="margin-top:18px"><a href="../guides/">모든 가이드 보기</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/companion/PPTBridge-SK-Show-Checklist.md">본방송 체크리스트 열기</a></p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <h2>자주 묻는 질문</h2>
+    <details><summary>PowerPoint 없이 OBS에서 PDF로 발표할 수 있나요?</summary><p>네. PPTBridge SK를 설치하고 PPTBridge SK Slide를 추가한 다음 PDF를 선택하면 됩니다. Windows와 macOS에서 PowerPoint, PDF 뷰어, 화면 캡처 없이 페이지를 직접 렌더링합니다. 같은 PDF로 Presenter를 추가하면 현재·다음 페이지, 타이머, 큐를 볼 수 있습니다. <a href="../guides/pdf-slides-presenter-view-obs.html">PDF 가이드 보기</a>.</p></details>
+    <details><summary>PDF 페이지에 발표자 노트나 애니메이션이 포함되나요?</summary><p>PDF 재생은 정적인 페이지를 보여 줍니다. 현재·다음 페이지 미리보기, 타이머, 큐는 사용할 수 있지만, 일반적인 PDF 내보내기에는 PowerPoint 발표자 노트가 들어가지 않고 애니메이션이나 삽입된 미디어도 재생되지 않습니다. 이런 기능이 필요하면 원본 PowerPoint 파일을 사용하세요.</p></details>
+    <details open><summary>공식 설치 파일은 어떻게 받나요?</summary><p>Windows x64용 또는 Apple Silicon Mac용 설치 파일은 <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">PPTBridge SK 구매</a>(1회 결제 $2)로 받을 수 있습니다. 네이티브 플러그인의 소스 코드는 계속 GPL-2.0-or-later로 공개됩니다.</p></details>
+    <details><summary>OBS에 PowerPoint를 추가하려면?</summary><p>플러그인을 설치하고 <code>PPTBridge SK Slide</code> 소스를 추가한 뒤 <code>.pptx</code>를 선택합니다. 애니메이션과 동영상이 있는 라이브 모드는 소스 속성을 열고 <em>START - Open PowerPoint / Start Live Mode</em>를 누르세요. PDF는 PowerPoint 없이 바로 렌더링됩니다.</p></details>
+    <details><summary>macOS에 OBS 플러그인을 설치하려면?</summary><p>Apple Silicon용 ZIP을 내려받아 압축을 풀고 <code>1-Install-PPTBridge-SK.command</code>를 더블클릭합니다. macOS가 차단하면 마우스 오른쪽 버튼 → 열기. 그다음 서드파티 플러그인이 로드되도록 OBS를 일반 모드로 실행합니다.</p></details>
+    <details><summary>Windows에서도 되나요?</summary><p>네. Windows 10/11 x64는 v0.5.10부터 안정 버전 플랫폼이며, 작은 ZIP 파일과 <code>INSTALL.cmd</code> 더블클릭 설치를 제공합니다. OBS Studio 30 이상이 필요하고, PowerPoint는 PowerPoint 파일을 쓸 때만 필요합니다.</p></details>
+    <details><summary>PowerPoint가 설치되어 있어야 하나요?</summary><p>PowerPoint 파일과 PowerPoint 라이브 기능을 쓸 때만 필요합니다. PDF는 Windows와 macOS에서 PowerPoint 없이 작동합니다.</p></details>
+    <details><summary>OSC와 Companion을 지원하나요?</summary><p>네. <em>도구 &gt; PPTBridge SK: Toggle Local OSC Control</em>을 켜세요. <code>127.0.0.1:57130</code>에서 수신하며 next/previous/first/last/black/reload를 받고, Companion, QLab, TouchDesigner에 OSC로 상태를 알려 줍니다.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>OBS용 PPTBridge SK — 실제 라이브 제작 현장을 위해 <a href="https://github.com/srdjankotarlic">Srdjan Kotarlic</a>이 만들었습니다.<br /> <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub 소스 코드</a> · <a href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=692106">설치 파일 받기</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">문제 신고</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

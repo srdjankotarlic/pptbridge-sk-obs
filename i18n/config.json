@@ -1,0 +1,26 @@
+{
+  "languages": [
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pt-br",
+    "ja",
+    "ko"
+  ],
+  "sitemap": "docs/sitemap.xml",
+  "lastmod": "2026-12-10",
+  "groups": [
+    {
+      "id": "home",
+      "source": "docs/index.html",
+      "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
+      "switcherAnchor": "  </div>\n</header>",
+      "extraCss": "header.site nav{min-width:0;overflow:hidden;white-space:nowrap}\nheader.site .i18n-lang{flex-shrink:0;margin-left:8px}"
+    }
+  ],
+  "externalLocalized": [
+    "https://srdjankotarlic.github.io/protimer/",
+    "https://srdjankotarlic.github.io/protimer/kyron-studio/"
+  ]
+}
