@@ -23,7 +23,7 @@ Main things it solves:
 - OBS can open quietly and start PowerPoint only when the operator is ready
 - native OBS workflow instead of fragile window-capture workarounds
 
-The source is public. Get the official installers for $2 once.
+The source is public. Get the official installers for $5 once.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 
@@ -52,7 +52,7 @@ Cilj mi je bio da napravim praktičan workflow:
 
 Najvažnije mi je što sada radi kao pravi OBS plugin, a ne kao improvizacija preko window capture ili sličnih workaround-a.
 
-Izvorni kod je javan. Zvanični instaleri koštaju 6 USD jednokratno.
+Izvorni kod je javan. Zvanični instaleri koštaju 5 USD jednokratno.
 
 GitHub: `https://github.com/srdjankotarlic/pptbridge-sk-obs`
 
