@@ -8,7 +8,7 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
-**[Buy PPTBridge SK on itch.io · $2 minimum](https://srdjankotarlic.itch.io/pptbridge-sk)** | [GitHub purchase · $2](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | [PPTBridge SK downloads](https://github.com/protimer-downloads/pptbridge-installers) | [Earlier purchase downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+**[Buy PPTBridge SK on itch.io · $5 minimum](https://srdjankotarlic.itch.io/pptbridge-sk)** | [GitHub purchase · $5](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | [PPTBridge SK downloads](https://github.com/protimer-downloads/pptbridge-installers) | [Earlier purchase downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 Choose one store for the Windows x64 and Apple Silicon Mac installers. On itch.io you can pay without a GitHub account and get a download link by email. If you bought through GitHub, accept the invitation with your purchasing account after verification. The source code is public.
 
@@ -231,7 +231,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
 The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjankotarlic/pptbridge-sk-obs), a real-world test report, or sharing it with another AV operator helps the project grow.
 
-**[Buy PPTBridge SK on itch.io · $2 minimum](https://srdjankotarlic.itch.io/pptbridge-sk)** | [GitHub purchase · $2](https://srdjankotarlic.github.io/pptbridge-sk-obs/)
+**[Buy PPTBridge SK on itch.io · $5 minimum](https://srdjankotarlic.itch.io/pptbridge-sk)** | [GitHub purchase · $5](https://srdjankotarlic.github.io/pptbridge-sk-obs/)
 
 Buy only once. For an itch.io purchase, use the download link in your receipt. For GitHub Sponsors, accept your invitation after payment verification.
 
