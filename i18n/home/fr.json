@@ -23,7 +23,6 @@
   "7813ba961d": "Avec les raccourcis OBS (par défaut 2 = suivante, 1 = précédente), les boutons des propriétés de la source, une télécommande de présentation via Spotlight/Clicker Capture, Bitfocus Companion / Stream Deck ou l’OSC local sur {{0}}.1:57130.",
   "79d6e5ac41": "OSC est-il pris en charge ?",
   "830f570bbf": "Oui. Activez Outils > PPTBridge SK: Toggle Local OSC Control. Le plugin écoute sur {{0}}.1:57130 et accepte /pptbridge/next, /previous, /first, /last, /black et /reload, avec retour d’état OSC pour Companion, QLab ou TouchDesigner.",
-  "a5d9df2c25": "PPTBridge SK | Plugin open source PDF et PowerPoint pour OBS",
   "93d9bafedc": "Présentez des diapositives PDF directement dans OBS sous Windows et macOS, sans PowerPoint ni lecteur PDF. Sortie propre, page actuelle et suivante, minuteur et pilotage par Companion.",
   "29088b504c": "Des pages PDF directement dans OBS, sans PowerPoint ni lecteur PDF. Sortie propre pour le public, page actuelle et suivante, minuteur et cues. PowerPoint en direct également pris en charge.",
   "6ed8c96fd3": "Présentez des PDF directement dans OBS : pages propres, aperçu de la page actuelle et suivante, minuteur et cues. Sans PowerPoint ni lecteur PDF. Pour Windows et macOS.",
@@ -130,5 +129,8 @@
   "e007bd7a27": "Lire le guide PDF dans OBS",
   "6ace9c7a7c": "Flux PPTBridge SK : source Slide pour le public et source Presenter pour l’écran de l’orateur",
   "7ab551270c": "Par <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, développeur indépendant d’outils pour la production live",
-  "e91fa07b0c": "Vous ne présentez pas via OBS ? <a href=\"{{0}}\">StageDeck</a> est un pupitre gratuit et open source qui affiche PowerPoint et PDF en plein écran sur le projecteur, avec les notes de l’orateur sur un second écran."
+  "f3015b8930": "PPTBridge SK | Plugin PowerPoint et PDF pour OBS avec mode présentateur",
+  "5f2cf963d5": "<a href=\"{{0}}\">Diffusion d’église avec PowerPoint</a>",
+  "8e5cd221c7": "Chants et diapositives du sermon dans le flux OBS, notes pour le pasteur, sans abonnement à un logiciel de louange.",
+  "ae57f0db7e": "Vous ne présentez pas via OBS ? <a href=\"{{0}}\">StageDeck</a> est un pupitre open source à {{1}} (paiement unique) qui affiche PowerPoint et PDF en plein écran sur le projecteur, avec les notes de l’orateur sur un second écran."
 }

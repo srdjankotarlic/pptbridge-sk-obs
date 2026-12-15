@@ -23,7 +23,6 @@
   "7813ba961d": "Mit OBS-Hotkeys (standardmäßig 2 = weiter, 1 = zurück), den Schaltflächen in den Quelleigenschaften, einem Presenter über Spotlight/Clicker Capture, Bitfocus Companion / Stream Deck oder lokalem OSC auf {{0}}.1:57130.",
   "79d6e5ac41": "Wird OSC unterstützt?",
   "830f570bbf": "Ja. Aktivieren Sie Werkzeuge > PPTBridge SK: Toggle Local OSC Control. Das Plugin lauscht auf {{0}}.1:57130 und akzeptiert /pptbridge/next, /previous, /first, /last, /black und /reload, mit OSC-Statusrückmeldung für Companion, QLab oder TouchDesigner.",
-  "a5d9df2c25": "PPTBridge SK | Open-Source-Plugin für PDF &amp; PowerPoint in OBS",
   "93d9bafedc": "PDF-Folien direkt in OBS präsentieren, unter Windows und macOS, ohne PowerPoint oder PDF-Reader. Saubere Ausgabe, aktuelle und nächste Seite, Timer und Steuerung per Companion.",
   "29088b504c": "PDF-Seiten direkt in OBS – ohne PowerPoint oder PDF-Reader. Saubere Ausgabe fürs Publikum plus aktuelle und nächste Seite, Timer und Cues. Live-PowerPoint wird ebenfalls unterstützt.",
   "6ed8c96fd3": "PDFs direkt in OBS präsentieren: saubere Seiten, Vorschau auf aktuelle und nächste Seite, Timer und Cues. Ohne PowerPoint oder PDF-Reader. Für Windows und macOS.",
@@ -130,5 +129,8 @@
   "e007bd7a27": "Anleitung: PDF in OBS lesen",
   "6ace9c7a7c": "PPTBridge-SK-Workflow: Slide-Quelle fürs Publikum und Presenter-Quelle für den Referentenmonitor",
   "7ab551270c": "Von <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, unabhängiger Entwickler von Tools für Live-Produktionen",
-  "e91fa07b0c": "Präsentieren Sie nicht über OBS? <a href=\"{{0}}\">StageDeck</a> ist ein kostenloser Open-Source-Desk, der PowerPoint und PDF im Vollbild auf dem Beamer zeigt, mit Referentennotizen auf einem zweiten Monitor."
+  "f3015b8930": "PPTBridge SK | OBS-Plugin für PowerPoint &amp; PDF mit Referentenansicht",
+  "5f2cf963d5": "<a href=\"{{0}}\">Kirchen-Livestream mit PowerPoint</a>",
+  "8e5cd221c7": "Lieder und Predigtfolien im OBS-Stream, Notizen für den Pastor, ohne Abo für Worship-Software.",
+  "ae57f0db7e": "Präsentieren Sie nicht über OBS? <a href=\"{{0}}\">StageDeck</a> ist ein Open-Source-Desk für einmalig {{1}}, der PowerPoint und PDF im Vollbild auf dem Beamer zeigt, mit Referentennotizen auf einem zweiten Monitor."
 }

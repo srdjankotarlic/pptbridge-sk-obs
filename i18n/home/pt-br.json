@@ -23,7 +23,6 @@
   "7813ba961d": "Com os atalhos do OBS (por padrão 2 = próximo, 1 = anterior), os botões nas propriedades da fonte, um passador de slides via Spotlight/Clicker Capture, Bitfocus Companion / Stream Deck ou OSC local em {{0}}.1:57130.",
   "79d6e5ac41": "Tem suporte a OSC?",
   "830f570bbf": "Sim. Ative Ferramentas > PPTBridge SK: Toggle Local OSC Control. Ele escuta em {{0}}.1:57130 e aceita /pptbridge/next, /previous, /first, /last, /black e /reload, com retorno de status OSC para Companion, QLab ou TouchDesigner.",
-  "a5d9df2c25": "PPTBridge SK | Plugin de código aberto de PDF e PowerPoint para OBS",
   "93d9bafedc": "Apresente slides em PDF direto no OBS no Windows e no macOS, sem PowerPoint nem leitor de PDF. Saída limpa, página atual e próxima, timer e controle pelo Companion.",
   "29088b504c": "Páginas PDF direto no OBS, sem PowerPoint nem leitor de PDF. Saída limpa para o público, página atual e próxima, timer e deixas. Também funciona com PowerPoint ao vivo.",
   "6ed8c96fd3": "Apresente PDFs direto no OBS: páginas limpas, prévia da atual e da próxima, timer e deixas. Sem PowerPoint nem leitor de PDF. Para Windows e macOS.",
@@ -130,5 +129,8 @@
   "e007bd7a27": "Ler o guia de PDF no OBS",
   "6ace9c7a7c": "Fluxo do PPTBridge SK: fonte Slide para o público e fonte Presenter para o monitor do orador",
   "7ab551270c": "Por <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, desenvolvedor independente de ferramentas para produção ao vivo",
-  "e91fa07b0c": "Não apresenta pelo OBS? <a href=\"{{0}}\">StageDeck</a> é uma mesa gratuita e de código aberto que exibe PowerPoint e PDF em tela cheia no projetor, com as notas do apresentador em um segundo monitor."
+  "f3015b8930": "PPTBridge SK | Plugin de PowerPoint e PDF para OBS com modo apresentador",
+  "5f2cf963d5": "<a href=\"{{0}}\">Transmissão da igreja com PowerPoint</a>",
+  "8e5cd221c7": "Músicas e slides do sermão na transmissão do OBS, notas para o pastor, sem assinatura de software de louvor.",
+  "ae57f0db7e": "Não apresenta pelo OBS? <a href=\"{{0}}\">StageDeck</a> é uma mesa de código aberto por {{1}} (pagamento único) que exibe PowerPoint e PDF em tela cheia no projetor, com as notas do apresentador em um segundo monitor."
 }

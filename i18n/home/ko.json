@@ -23,7 +23,6 @@
   "7813ba961d": "OBS 단축키(기본값 2 = 다음, 1 = 이전), 소스 속성의 버튼, Spotlight/Clicker Capture를 통한 프레젠터 리모컨, Bitfocus Companion / Stream Deck, 또는 {{0}}.1:57130의 로컬 OSC로 제어합니다.",
   "79d6e5ac41": "OSC를 지원하나요?",
   "830f570bbf": "네. 도구 > PPTBridge SK: Toggle Local OSC Control을 켜세요. {{0}}.1:57130에서 수신하며 /pptbridge/next, /previous, /first, /last, /black, /reload를 받고, Companion, QLab, TouchDesigner에 OSC로 상태를 알려 줍니다.",
-  "a5d9df2c25": "PPTBridge SK | OBS용 오픈 소스 PDF·PowerPoint 플러그인",
   "93d9bafedc": "Windows와 macOS에서 PowerPoint나 PDF 뷰어 없이 PDF 슬라이드를 OBS에 바로 띄우세요. 깨끗한 출력, 현재·다음 페이지, 타이머, Companion 제어를 지원합니다.",
   "29088b504c": "PDF 페이지를 OBS에 바로. PowerPoint나 PDF 뷰어가 필요 없습니다. 관객용 깨끗한 출력과 현재·다음 페이지, 타이머, 큐. PowerPoint 라이브도 지원합니다.",
   "6ed8c96fd3": "OBS에서 PDF로 바로 발표: 깨끗한 페이지, 현재·다음 페이지 미리보기, 타이머, 큐. PowerPoint나 PDF 뷰어가 필요 없습니다. Windows와 macOS 지원.",
@@ -130,5 +129,8 @@
   "e007bd7a27": "OBS에서 PDF 쓰는 가이드 읽기",
   "6ace9c7a7c": "PPTBridge SK 워크플로: 관객용 Slide 소스와 발표자 모니터용 Presenter 소스",
   "7ab551270c": "개발자: <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a> (라이브 프로덕션 도구 독립 개발자)",
-  "e91fa07b0c": "OBS 없이 발표하나요? <a href=\"{{0}}\">StageDeck</a>는 PowerPoint와 PDF를 프로젝터에 전체 화면으로 띄우고 발표자 노트는 두 번째 모니터에 보여 주는 무료 오픈 소스 데스크입니다."
+  "f3015b8930": "PPTBridge SK | 발표자 보기를 지원하는 OBS용 PowerPoint·PDF 플러그인",
+  "5f2cf963d5": "<a href=\"{{0}}\">PowerPoint로 교회 라이브 방송</a>",
+  "8e5cd221c7": "찬양 가사와 설교 슬라이드를 OBS 방송에, 목사님 노트는 별도 화면에. 예배 소프트웨어 구독이 필요 없습니다.",
+  "ae57f0db7e": "OBS로 발표하지 않나요? <a href=\"{{0}}\">StageDeck</a>는 PowerPoint와 PDF를 프로젝터에 전체 화면으로 띄우고 발표자 노트는 두 번째 모니터에 보여 주는 {{1}} 일회 구매 오픈 소스 데스크입니다."
 }

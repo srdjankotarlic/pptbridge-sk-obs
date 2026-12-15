@@ -237,7 +237,7 @@ Buy only once. For an itch.io purchase, use the download link in your receipt. F
 
 For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/).
 
-Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/stagedeck) is a free, open-source desk that plays PowerPoint and PDF fullscreen on projectors, with PowerPoint Presenter View on a separate monitor.
+Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/stagedeck) is a $2, open-source desk that plays PowerPoint and PDF fullscreen on projectors, with PowerPoint Presenter View on a separate monitor.
 
 ## License
 
