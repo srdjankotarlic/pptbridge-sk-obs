@@ -143,10 +143,16 @@ For Stream Deck or Bitfocus Companion control without keyboard focus:
 REQUIREMENTS
 
 - macOS 12 or newer
-- OBS Studio 30 or newer
+- OBS Studio matching your CPU. Intel v0.5.13 is checked with OBS 32.0.2 and
+  33.0.1; OBS 33 itself requires macOS 13 or newer.
 - Microsoft PowerPoint for PPTX live mode
 
 PDF decks can be used without PowerPoint.
+
+Intel v0.5.13 uses the same plugin sources as Apple Silicon v0.5.13.
+The older Intel v0.4.4 beta is superseded. These packages are ad-hoc signed,
+not Developer ID signed or notarized. See the Intel QA notes in the project
+repository for tested environments and remaining live PowerPoint checks.
 
 IF IT DOES NOT SHOW UP
 

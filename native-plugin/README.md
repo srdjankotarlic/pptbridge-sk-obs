@@ -30,7 +30,7 @@ This native version is built around a practical conference workflow:
 ## Platform Status
 
 - macOS Apple Silicon: stable public release path, tested and packaged
-- macOS Intel: v0.4.4 beta download, awaiting more real Intel Mac feedback
+- macOS Intel: v0.5.13 from the same Mac sources; see [Intel QA coverage](../qa/INTEL-MACOS-V0513-QA.md)
 - Windows: stable runtime-tested binary package with `INSTALL.cmd` for OBS 30+ on Windows 10/11 x64
 
 ## Quick Platform Guide
@@ -52,7 +52,7 @@ This native version is built around a practical conference workflow:
 - `v0.4.7` = Apple Silicon stable release with faster presenter preparation after live start and final-slide live-mode protection
 - `v0.4.6` = previous Apple Silicon stable release with live PowerPoint control stability, timeout-safe process handling, and cleaner release packaging
 - `v0.4.5` = previous Apple Silicon stable release with conservative presenter stability, clearer live controls, and updated docs
-- `v0.4.4` = previous macOS stable release with clean public ZIP packages and easy install; current Intel beta
+- `v0.4.4` = historical macOS release; its old Intel beta is superseded by v0.5.13
 - `v0.4.3` = previous macOS stable release with out-of-the-box Spotlight/Clicker Capture keys, multi-deck live routing, locked PowerPoint resize behavior, manual/automatic PowerPoint lifecycle controls, and Companion/OSC control
 - `v0.4.2` = previous macOS stable release with Spotlight/Clicker Capture, multi-deck live routing, locked PowerPoint resize behavior, manual/automatic PowerPoint lifecycle controls, and Companion/OSC control
 - `v0.4.1` = previous macOS stable release with manual/automatic PowerPoint lifecycle controls and Companion/OSC control
