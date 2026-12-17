@@ -40,9 +40,17 @@ from pathlib import Path
 objects = [b'<< /Type /Catalog /Pages 2 0 R >>',
            b'<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>']
 for index, (width, height, angle) in enumerate(((640, 360, 0), (360, 640, 0), (640, 360, 90))):
-    stream = f'{index / 3} 0.4 0.8 rg 10 10 {width - 20} {height - 20} re f'.encode()
-    objects.append(f'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {width} {height}] /Rotate {angle} /Contents {4 + index * 2} 0 R >>'.encode())
+    drawing = [f'1 1 1 rg 0 0 {width} {height} re f']
+    for y in range(8):
+        for x in range(12):
+            red = ((x * 17 + y * 13 + index * 29) % 101) / 100
+            green = ((x * 7 + y * 23 + index * 11) % 101) / 100
+            drawing.append(f'{red} {green} 0.65 rg {15 + x * (width - 30) / 12} {15 + y * (height - 75) / 8} {(width - 45) / 12} {(height - 90) / 8} re f')
+    drawing.append(f'0 0 0 rg BT /F1 22 Tf 20 {height - 35} Td (PPTBridge Intel QA page {index + 1}) Tj ET')
+    stream = '\n'.join(drawing).encode()
+    objects.append(f'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {width} {height}] /Rotate {angle} /Resources << /Font << /F1 9 0 R >> >> /Contents {4 + index * 2} 0 R >>'.encode())
     objects.append(f'<< /Length {len(stream)} >>\nstream\n'.encode() + stream + b'\nendstream')
+objects.append(b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>')
 data = bytearray(b'%PDF-1.4\n')
 offsets = [0]
 for i, obj in enumerate(objects, 1):

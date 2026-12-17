@@ -3,10 +3,10 @@ name: Intel macOS QA
 on:
   workflow_dispatch:
   pull_request:
-    paths: ['native-plugin/**', 'qa/intel-macos-smoke.sh', '.github/workflows/macos-intel-qa.yml']
+    paths: ['native-plugin/**', 'qa/intel-*.sh', 'qa/macos-installer-smoke.py', '.github/workflows/macos-intel-qa.yml']
   push:
     branches: [main, fix/intel-macos-release]
-    paths: ['native-plugin/**', 'qa/intel-macos-smoke.sh', '.github/workflows/macos-intel-qa.yml']
+    paths: ['native-plugin/**', 'qa/intel-*.sh', 'qa/macos-installer-smoke.py', '.github/workflows/macos-intel-qa.yml']
 
 permissions:
   contents: read
