@@ -132,5 +132,6 @@
   "f3015b8930": "PPTBridge SK | Plugin de PowerPoint e PDF para OBS com modo apresentador",
   "5f2cf963d5": "<a href=\"{{0}}\">Transmissão da igreja com PowerPoint</a>",
   "8e5cd221c7": "Músicas e slides do sermão na transmissão do OBS, notas para o pastor, sem assinatura de software de louvor.",
-  "ae57f0db7e": "Não apresenta pelo OBS? <a href=\"{{0}}\">StageDeck</a> é uma mesa de código aberto por {{1}} (pagamento único) que exibe PowerPoint e PDF em tela cheia no projetor, com as notas do apresentador em um segundo monitor."
+  "ae57f0db7e": "Não apresenta pelo OBS? <a href=\"{{0}}\">StageDeck</a> é uma mesa de código aberto por {{1}} (pagamento único) que exibe PowerPoint e PDF em tela cheia no projetor, com as notas do apresentador em um segundo monitor.",
+  "73ae57ec07": "Mac Intel? Escolha <code>pptbridge-obs-macos-intel.zip</code> na mesma página de instaladores. Intel {{1}} oferece os recursos atuais do Mac e é compilado para macOS 12+. Leia os <a href=\"{{0}}\">requisitos e a cobertura dos testes Intel</a> antes de instalar."
 }

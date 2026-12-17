@@ -1,10 +1,10 @@
 # Install PPTBridge SK on macOS
 
-The current macOS installer supports Apple Silicon. To check your Mac, open `Apple menu > About This Mac` and look for an Apple M-series chip.
+Separate installers are available for Apple Silicon and Intel Macs. Open `Apple menu > About This Mac`. An Apple M-series chip needs the Apple Silicon ZIP; an Intel processor needs the Intel ZIP.
 
 ## Fast Install
 
-1. The official installers cost **$2 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and accept the GitHub invitation. Choose `pptbridge-obs-macos-apple-silicon.zip` from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
+1. The official installers cost **$2 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and accept the GitHub invitation. Choose `pptbridge-obs-macos-apple-silicon.zip` or `pptbridge-obs-macos-intel.zip` for your processor from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 2. Unzip it.
 3. Double-click `1-Install-PPTBridge-SK.command`.
 4. If OBS is open, quit OBS manually and run the installer again.
@@ -16,6 +16,8 @@ The current macOS installer supports Apple Silicon. To check your Mac, open `App
    - `PPTBridge SK Presenter`
 
 If macOS blocks the command the first time, right-click it and choose `Open`.
+
+The current Intel v0.5.14 binary targets macOS 12.0 and is checked with Intel OBS 32.0.2 and 33.0.1. OBS 33 requires macOS 13 or newer. The old Intel v0.4.4 package required macOS 26 despite its incorrect README; use v0.5.13 instead. The packages are ad-hoc signed and not notarized. See [Intel QA coverage](../qa/INTEL-MACOS-V0514-QA.md).
 
 Turn off Stage Manager in `System Settings > Desktop & Dock` for live
 animation and video while using other apps. With Stage Manager enabled,

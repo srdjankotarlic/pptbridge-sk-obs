@@ -30,6 +30,13 @@ if [ ! -d "$BUNDLE_PATH" ]; then
   exit 1
 fi
 
+EXPECTED_ARCH="${PPTBRIDGE_EXPECT_ARCH:-arm64}"
+if [ "$RELEASE_SUFFIX" = "macOS-Intel" ]; then
+  EXPECTED_ARCH="x86_64"
+fi
+python3 "$SCRIPT_DIR/verify-macos-bundle.py" "$BUNDLE_PATH" "$EXPECTED_ARCH" "$VERSION"
+MINIMUM_MACOS="$(/usr/libexec/PlistBuddy -c 'Print :LSMinimumSystemVersion' "$BUNDLE_PATH/Contents/Info.plist")"
+
 mkdir -p "$PROJECT_DIR/release"
 rm -rf "$RELEASE_DIR"
 mkdir -p "$RELEASE_DIR"
@@ -39,6 +46,7 @@ mkdir -p "$RELEASE_DIR/scripts"
 cp -R "$BUNDLE_PATH" "$RELEASE_DIR/pptbridge-obs.plugin"
 cp "$PROJECT_DIR/PPTBridge-Install.command" "$RELEASE_DIR/$INSTALLER_NAME"
 cp "$PROJECT_DIR/START-HERE-macOS.txt" "$RELEASE_DIR/START-HERE-macOS.txt"
+sed -i '' "s/macOS 12 or newer/macOS $MINIMUM_MACOS or newer/" "$RELEASE_DIR/START-HERE-macOS.txt"
 cp "$PROJECT_DIR/COMPANION-CONTROL.md" "$RELEASE_DIR/COMPANION-CONTROL.md"
 cp "$PROJECT_DIR/companion/PPTBridge-SK-Companion-OSC-Template.json" "$RELEASE_DIR/companion/PPTBridge-SK-Companion-OSC-Template.json"
 cp "$PROJECT_DIR/scripts/send-osc.sh" "$RELEASE_DIR/scripts/send-osc.sh"
@@ -141,11 +149,14 @@ loading/error state, timer, live state, and cue checked state to
 
 ## Requirements
 
-- macOS 12 or newer
-- OBS Studio 30 or newer
+- macOS $MINIMUM_MACOS or newer (OBS may require a newer macOS)
+- OBS Studio matching the package architecture; Intel v0.5.14 is checked with OBS 32.0.2 and 33.0.1
 - Microsoft PowerPoint for live .pptx mode
 
 PDF decks work without PowerPoint.
+Intel v0.5.14 retains the Apple Silicon v0.5.13 feature set and adds malformed-PDF validation.
+See the repository's Intel QA report for the tested environments and remaining hardware checks.
+The bundle is ad-hoc signed, not Developer ID signed or notarized.
 
 ## Support
 

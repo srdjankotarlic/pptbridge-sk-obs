@@ -39,11 +39,12 @@ PDF playback displays static pages. Use the original PowerPoint deck for live an
 
 ## Download and Install
 
-The PPTBridge SK purchase includes the stable Windows x64 and Apple Silicon Mac builds.
+The PPTBridge SK purchase includes Windows x64, Apple Silicon Mac and Intel Mac packages.
 
 | Platform | Download | Status |
 | --- | --- | --- |
 | Apple Silicon Mac | **[Download v0.5.13 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/)** | Stable, locally runtime-tested |
+| Intel Mac | **[Get v0.5.14 Intel ZIP](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1)** | Current shared Mac code; [Intel test coverage and requirements](qa/INTEL-MACOS-V0514-QA.md) |
 | Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/)** | Stable, runtime-tested PowerPoint and native PDF workflows |
 
 ### Install on macOS
@@ -162,14 +163,16 @@ Live animation and embedded video remain in `PPTBridge SK Slide`; Presenter stay
 
 ## Requirements
 
-| Requirement | Apple Silicon stable | Intel Mac beta | Windows stable |
+| Requirement | Apple Silicon stable | Intel Mac v0.5.14 | Windows stable |
 | --- | --- | --- | --- |
 | OS | macOS 12+ | macOS 12+ | Windows 10/11 x64 |
-| OBS Studio | 30+ | 30+ | 30+ |
+| OBS Studio | 30+ | Intel OBS 32.0.2 or 33.0.1 tested | 30+ |
 | PowerPoint | Required for live `.pptx` | Required for live `.pptx` | Required for PowerPoint files; not for PDF |
 | PDF decks | Supported without PowerPoint | Supported without PowerPoint | Supported without PowerPoint |
 
 The Apple Silicon v0.5.13 build was tested on an M1 Pro with OBS Studio 33.0.1, desktop PowerPoint, PDF and PPTX decks, live embedded video and audio, Presenter, OSC, cache recovery and fresh ZIP installation. See the [v0.5.13 QA notes](qa/V0513-PLATFORM-QA.md).
+
+Intel v0.5.14 replaces the older v0.4.4 beta and retains the Apple Silicon v0.5.13 feature set and adds malformed-PDF validation. The Intel binary targets macOS 12.0; OBS 33 itself requires macOS 13+. Read the [Intel QA notes](qa/INTEL-MACOS-V0514-QA.md) for the checks performed and the remaining live PowerPoint hardware checks. Sign in with the GitHub account that accepted the installer invitation to download the private ZIP.
 
 The Windows stable build is runtime-tested on Windows 11 x64 with OBS Studio 32.1.2 using native PDF decks plus desktop PowerPoint 2010 for animations, notes, embedded video/audio, Spotlight-style `PageDown`/`PageUp` clicker input, OSC, nested Program/Preview isolation, multiple simultaneous and same-named decks, legacy `.ppt`, real event decks, repeated Start/Stop cycles, a media-heavy 8 GB deck, PDF concurrency, cache recovery, and installer rollback. The Windows DLL and installer are not code-signed yet, so Windows may ask for confirmation. Rehearse every event deck on the production PC before show day.
 

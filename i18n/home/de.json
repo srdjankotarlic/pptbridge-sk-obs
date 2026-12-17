@@ -132,5 +132,6 @@
   "f3015b8930": "PPTBridge SK | OBS-Plugin für PowerPoint &amp; PDF mit Referentenansicht",
   "5f2cf963d5": "<a href=\"{{0}}\">Kirchen-Livestream mit PowerPoint</a>",
   "8e5cd221c7": "Lieder und Predigtfolien im OBS-Stream, Notizen für den Pastor, ohne Abo für Worship-Software.",
-  "ae57f0db7e": "Präsentieren Sie nicht über OBS? <a href=\"{{0}}\">StageDeck</a> ist ein Open-Source-Desk für einmalig {{1}}, der PowerPoint und PDF im Vollbild auf dem Beamer zeigt, mit Referentennotizen auf einem zweiten Monitor."
+  "ae57f0db7e": "Präsentieren Sie nicht über OBS? <a href=\"{{0}}\">StageDeck</a> ist ein Open-Source-Desk für einmalig {{1}}, der PowerPoint und PDF im Vollbild auf dem Beamer zeigt, mit Referentennotizen auf einem zweiten Monitor.",
+  "73ae57ec07": "Intel-Mac? Wähle <code>pptbridge-obs-macos-intel.zip</code> auf derselben Installationsseite. Intel {{1}} bietet den aktuellen Mac-Funktionsumfang und ist für macOS 12+ gebaut. Lies vor der Installation die <a href=\"{{0}}\">Intel-Anforderungen und den Testumfang</a>."
 }

@@ -9,7 +9,7 @@ if(APPLE)
   list(APPEND PPTBRIDGE_LANGUAGES OBJCXX)
 endif()
 
-project(pptbridge-obs-native VERSION 0.5.13 LANGUAGES ${PPTBRIDGE_LANGUAGES})
+project(pptbridge-obs-native VERSION 0.5.14 LANGUAGES ${PPTBRIDGE_LANGUAGES})
 
 if(WIN32)
   # C++/WinRT needs standard coroutines with current Visual Studio SDKs.
@@ -118,6 +118,9 @@ if(APPLE)
     BUNDLE TRUE
     BUNDLE_EXTENSION "plugin"
     MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/cmake/Info.plist.in"
+    # Resolve OBS from the running host, not the machine used to build the ZIP.
+    BUILD_WITH_INSTALL_RPATH TRUE
+    INSTALL_RPATH "@executable_path/../Frameworks"
     LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bundle"
     RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bundle"
   )
