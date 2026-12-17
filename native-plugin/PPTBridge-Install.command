@@ -65,6 +65,22 @@ case " $PLUGIN_ARCHES " in
     ;;
 esac
 
+MINIMUM_MACOS="$(/usr/libexec/PlistBuddy -c 'Print :LSMinimumSystemVersion' "$BUNDLE_PATH/Contents/Info.plist" 2>/dev/null || true)"
+CURRENT_MACOS="$(sw_vers -productVersion)"
+if [ -z "$MINIMUM_MACOS" ] || ! awk -v current="$CURRENT_MACOS" -v minimum="$MINIMUM_MACOS" 'BEGIN {
+  split(current, a, "."); split(minimum, b, ".");
+  for (i = 1; i <= 3; i++) {
+    if (a[i] + 0 > b[i] + 0) exit 0;
+    if (a[i] + 0 < b[i] + 0) exit 1;
+  }
+  exit 0;
+}'; then
+  echo "This package requires macOS ${MINIMUM_MACOS:-with valid version metadata} or newer."
+  echo "This Mac is running macOS $CURRENT_MACOS. The existing plugin has not been changed."
+  pause_if_interactive
+  exit 1
+fi
+
 if pgrep -x "OBS" >/dev/null 2>&1; then
   echo "OBS is currently running."
   echo ""
