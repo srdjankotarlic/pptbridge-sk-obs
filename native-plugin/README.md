@@ -59,7 +59,7 @@ This native version is built around a practical conference workflow:
 - `v0.4.0` = previous macOS stable release with Companion/OSC control
 - `v0.3.0` = previous macOS stable release with presenter customization
 - `v0.2.2` = previous macOS stable release
-- If someone asks "which one should I install?", the answer is: M-series Mac users install the Apple Silicon v0.5.13 ZIP; Windows 10/11 x64 users install the Windows v0.5.10 ZIP; older Intel Mac users can test the Intel beta ZIP.
+- M-series Mac users install the Apple Silicon v0.5.13 ZIP; Intel Mac users install the Intel v0.5.14 ZIP; Windows 10/11 x64 users install the Windows v0.5.10 ZIP. Check each platform's requirements before installing.
 
 ## What Problem It Solves
 

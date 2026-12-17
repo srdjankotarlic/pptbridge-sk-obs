@@ -5,11 +5,15 @@ on:
   pull_request:
     paths: ['native-plugin/**', 'qa/intel-*.sh', 'qa/macos-installer-smoke.py', '.github/workflows/macos-intel-qa.yml']
   push:
-    branches: [main, fix/intel-macos-release]
+    branches: [main]
     paths: ['native-plugin/**', 'qa/intel-*.sh', 'qa/macos-installer-smoke.py', '.github/workflows/macos-intel-qa.yml']
 
 permissions:
   contents: read
+
+concurrency:
+  group: intel-macos-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
   intel:
