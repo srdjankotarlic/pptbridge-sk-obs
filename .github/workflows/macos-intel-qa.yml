@@ -52,6 +52,8 @@ jobs:
           PPTBRIDGE_BUNDLE_PATH: ${{ github.workspace }}/native-plugin/build-intel/bundle/pptbridge-obs.plugin
         run: |
           bash native-plugin/scripts/make-release.sh
+          version=$(sed -n 's/^project(.* VERSION \([0-9.][0-9.]*\).*/\1/p' native-plugin/CMakeLists.txt)
+          python3 qa/macos-installer-smoke.py "native-plugin/release/PPTBridge-SK-for-OBS-v$version-macOS-Intel" "$OBS_APP_DIR"
           cd native-plugin/release
           shasum -a 256 --check pptbridge-obs-macos-intel.zip.sha256
           unzip -t pptbridge-obs-macos-intel.zip
