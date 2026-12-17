@@ -60,3 +60,6 @@ jobs:
       - name: Print test diagnostics
         if: failure()
         run: find native-plugin/build-intel/qa -name '*.log' -exec tail -n 35 {} \;
+      - name: Render and navigate PDF in full Intel OBS
+        timeout-minutes: 4
+        run: bash qa/intel-obs-runtime.sh
