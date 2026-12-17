@@ -118,6 +118,9 @@ if(APPLE)
     BUNDLE TRUE
     BUNDLE_EXTENSION "plugin"
     MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/cmake/Info.plist.in"
+    # Resolve OBS from the running host, not the machine used to build the ZIP.
+    BUILD_WITH_INSTALL_RPATH TRUE
+    INSTALL_RPATH "@executable_path/../Frameworks"
     LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bundle"
     RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bundle"
   )

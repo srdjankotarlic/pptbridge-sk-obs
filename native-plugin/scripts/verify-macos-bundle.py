@@ -29,6 +29,9 @@ def main():
         match = re.search(r'cmd LC_VERSION_MIN_MACOSX\b.*?\bversion ([\d.]+)', commands, re.S)
     if not match or version(match[1]) != version(info['LSMinimumSystemVersion']):
         raise ValueError('Mach-O minimum macOS does not match Info.plist')
+    rpaths = re.findall(r'cmd LC_RPATH\b.*?\bpath (.*?) \(offset', commands, re.S)
+    if rpaths != ['@executable_path/../Frameworks']:
+        raise ValueError(f'Expected host-relative OBS search path, found {rpaths}')
     for locale in ('en-US', 'en-GB'):
         if not (bundle / f'Contents/Resources/locale/{locale}.ini').stat().st_size:
             raise ValueError(f'Missing locale {locale}')

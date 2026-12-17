@@ -20,6 +20,8 @@ the same `native-plugin/src` code as Apple Silicon v0.5.13.
 The old Intel v0.4.4 binary actually targeted macOS 26.0 despite advertising
 macOS 12. The new release checks the executable against the plist before
 packaging and rejects an incorrect CPU, version or minimum-system declaration.
+The release also uses a host-relative framework search path rather than an
+absolute path to the build machine's temporary OBS installation.
 
 ## Native Intel checks
 
@@ -40,8 +42,10 @@ also passed fresh installation, reinstall, rejection and rollback checks.
 | Installer | Fresh install, reinstall, wrong CPU, old OS, invalid signature, activation rollback and concurrent activation |
 | Package | x86_64 only, matching version/minimum OS, complete locales, signature, ZIP integrity and SHA-256 |
 
-The workflow also contains a full OBS screenshot/navigation check. Its final
-result is recorded in the workflow run before publishing the replacement ZIP.
+The [full native OBS run](https://github.com/srdjankotarlic/pptbridge-sk-obs/actions/runs/50131239549)
+passed with both OBS 32.0.2 and 33.0.1. It launched each full Intel OBS app,
+rendered three distinct PDF pages, rendered the separate Presenter layout,
+and verified that an extra Next command leaves the final PDF page on air.
 
 ## Additional local x86_64 checks
 
