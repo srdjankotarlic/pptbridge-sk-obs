@@ -150,11 +150,11 @@ loading/error state, timer, live state, and cue checked state to
 ## Requirements
 
 - macOS $MINIMUM_MACOS or newer (OBS may require a newer macOS)
-- OBS Studio matching the package architecture; Intel v0.5.13 is checked with OBS 32.0.2 and 33.0.1
+- OBS Studio matching the package architecture; Intel v0.5.14 is checked with OBS 32.0.2 and 33.0.1
 - Microsoft PowerPoint for live .pptx mode
 
 PDF decks work without PowerPoint.
-Intel and Apple Silicon v0.5.13 use the same plugin source and feature set.
+Intel v0.5.14 retains the Apple Silicon v0.5.13 feature set and adds malformed-PDF validation.
 See the repository's Intel QA report for the tested environments and remaining hardware checks.
 The bundle is ad-hoc signed, not Developer ID signed or notarized.
 

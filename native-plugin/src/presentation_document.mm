@@ -838,6 +838,18 @@ bool ValidatePresentationInput(const std::string &path, std::string &out_error)
   }
 
   if (extension == ".pdf") {
+    // Do not send obvious non-PDF/empty files into PDFKit. Some macOS parser
+    // versions can crash instead of returning nil for these inputs (including
+    // x86_64 execution under Rosetta). Readers allow a header in the first KB.
+    std::ifstream input(path, std::ios::binary);
+    std::array<char, 1024> header{};
+    input.read(header.data(), header.size());
+    const std::string prefix(header.data(), static_cast<std::size_t>(input.gcount()));
+    if (prefix.find("%PDF-") == std::string::npos) {
+      out_error = "The selected .pdf file could not be opened by PDFKit. "
+                  "The file has no valid PDF header.";
+      return false;
+    }
     return true;
   }
 

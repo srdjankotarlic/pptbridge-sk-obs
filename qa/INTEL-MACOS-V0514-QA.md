@@ -1,7 +1,7 @@
-# Intel Mac v0.5.13 validation
+# Intel Mac v0.5.14 validation
 
-Checked December 17, 2026. This package replaces Intel v0.4.4 and uses exactly
-the same `native-plugin/src` code as Apple Silicon v0.5.13.
+Checked December 17, 2026. This package replaces Intel v0.4.4 and retains the
+Apple Silicon v0.5.13 feature set, plus an early check for empty/non-PDF files.
 
 ## Requirements and build
 
@@ -65,6 +65,11 @@ not native Intel PowerPoint or screen-capture validation.
   and legacy-cache migration passed.
 - The OBS-32-built package also loaded and registered both sources with
   OBS 33.0.1's Intel libraries under Rosetta.
+
+An additional malformed-file regression found a CoreGraphics/PDFKit crash under
+Rosetta when a plain text file was named `.pdf`. v0.5.14 rejects files without
+a PDF header before calling that parser, including empty files. Valid PDFs
+with a header in the first 1024 bytes remain eligible for normal PDFKit loading.
 
 ## Remaining production checks
 
