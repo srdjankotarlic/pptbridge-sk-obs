@@ -28,7 +28,6 @@
   "c40ec45a85": "Presenta PDF e PowerPoint direttamente in OBS",
   "428bfd8cc2": "Presenta pagine PDF direttamente in OBS su Windows e macOS, senza PowerPoint né un lettore PDF separato. Il pubblico vede pagine pulite, il relatore ha la propria anteprima della pagina corrente e successiva, timer e lista dei cue. Per le presentazioni PowerPoint animate, usa il flusso dal vivo integrato.",
   "7ab551270c": "Di <a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>, sviluppatore indipendente di strumenti per la produzione live",
-  "f131ef9863": "<strong>itch.io · Sconto del 30% fino al 5 gennaio 2027.</strong> <a href=\"{{0}}\">Acquista i programmi di installazione</a> · <a href=\"{{1}}\">Tutti gli otto prodotti · {{2}}</a>.",
   "6df373ed77": "<a href=\"{{0}}\">Verifica le note in OBS · 20 s →</a>",
   "63ca2f695c": "<a href=\"{{0}}\"><strong>Devi presentare un PDF? Apri la guida PDF passo passo →</strong></a>",
   "2fbd849648": "<strong>{{1}} una tantum per PPTBridge SK.</strong> Dopo il pagamento trovi il download su itch.io e ricevi il link via email. <a href=\"{{0}}\">Perché gli installer sono a pagamento</a>.",
@@ -112,14 +111,7 @@
   "cbadd70699": "Supporta OSC e Companion?",
   "80b903cb20": "Sì. Attiva <em>Strumenti &gt; PPTBridge SK: Toggle Local OSC Control</em>. Il plugin è in ascolto su <code>{{0}}.1:57130</code> e accetta next/previous/first/last/black/reload, con feedback di stato OSC per Companion, QLab o TouchDesigner.",
   "39047fa738": "PPTBridge SK per OBS, creato da <a href=\"{{0}}\">Srdjan Kotarlic</a> per vere produzioni dal vivo.<br /> <a href=\"{{1}}\">Codice sorgente su GitHub</a> · <a href=\"{{2}}\">Ottieni gli installer</a> · <a href=\"{{3}}\">Segnala un problema</a>",
-  "ae57f0db7e": "Non presenti tramite OBS? <a href=\"{{0}}\">StageDeck</a> è una postazione open source da {{1}} (pagamento unico) che riproduce PowerPoint e PDF a schermo intero sul proiettore, con le note del relatore su un secondo monitor.",
-  "0b41c09d9e": "Strumenti di produzione",
-  "4a070324f5": "SK / Tutti gli strumenti",
   "8fb228f796": "PPTBridge SK",
-  "5da2066ab4": "StageDeck",
-  "f784b91979": "PrompterDeck",
-  "db4b17b8d3": "ProTimer",
-  "99dc0197e9": "Acquista PPTBridge SK ↗",
   "dad50258b4": "Icona di PPTBridge SK",
   "e52c854d56": "Demo",
   "d613d88cb2": "PDF",
@@ -139,5 +131,6 @@
   "37d4e0262c": "Demo di PPTBridge SK: vista relatore e uscita slide pulita",
   "8c5013e26f": "Guarda la demo completa di PPTBridge SK",
   "e007bd7a27": "Leggi la guida PDF in OBS",
-  "6ace9c7a7c": "Flusso di PPTBridge SK: fonte Slide per il pubblico e fonte Presenter per il monitor del relatore"
+  "6ace9c7a7c": "Flusso di PPTBridge SK: fonte Slide per il pubblico e fonte Presenter per il monitor del relatore",
+  "fa3f69b6af": "<strong>itch.io · Sconto del 30% fino al 5 gennaio 2027.</strong> <a href=\"{{0}}\">Acquista i programmi di installazione</a>."
 }

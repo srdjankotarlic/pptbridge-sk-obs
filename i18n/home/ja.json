@@ -28,7 +28,6 @@
   "c40ec45a85": "PDF と PowerPoint を OBS で直接プレゼン",
   "428bfd8cc2": "Windows と macOS で、PDF のページを OBS に直接表示。PowerPoint も別の PDF リーダーも必要ありません。観客にはクリーンなページを、発表者には現在と次のページのプレビュー、タイマー、キューリストを別に表示します。アニメーション付きの PowerPoint には、内蔵のライブワークフローを使えます。",
   "7ab551270c": "開発者：<a href=\"{{0}}\" rel=\"author\">Srdjan Kotarlic</a>（ライブ制作ツールの個人開発者）",
-  "f131ef9863": "<strong>itch.io · 2027年1月5日まで30%オフ.</strong> <a href=\"{{0}}\">インストーラーを購入</a> · <a href=\"{{1}}\">全8製品 · {{2}}</a>.",
   "6df373ed77": "<a href=\"{{0}}\">OBS でノートの表示を確認 · 20 s →</a>",
   "63ca2f695c": "<a href=\"{{0}}\"><strong>PDF をプレゼンしますか？ PDF のステップバイステップガイドを開く →</strong></a>",
   "2fbd849648": "<strong>PPTBridge SK は買い切り {{1}}。</strong> 購入後、itch.io のダウンロードページとメールのリンクから入手できます。 <a href=\"{{0}}\">インストーラーを有料にしている理由</a>。",
@@ -112,14 +111,7 @@
   "cbadd70699": "OSC と Companion に対応していますか？",
   "80b903cb20": "はい。<em>ツール &gt; PPTBridge SK: Toggle Local OSC Control</em> を有効にします。<code>{{0}}.1:57130</code> で待ち受け、next/previous/first/last/black/reload を受け付け、Companion、QLab、TouchDesigner 向けに OSC でステータスを返します。",
   "39047fa738": "PPTBridge SK for OBS — 実際のライブ制作のために <a href=\"{{0}}\">Srdjan Kotarlic</a> が開発。<br /> <a href=\"{{1}}\">GitHub のソースコード</a> · <a href=\"{{2}}\">インストーラーを入手</a> · <a href=\"{{3}}\">問題を報告</a>",
-  "ae57f0db7e": "OBS を使わずに発表しますか？ <a href=\"{{0}}\">StageDeck</a> は、PowerPointとPDFをプロジェクターに全画面で表示し、発表者ノートを2台目のモニターに出せる買い切り{{1}}のオープンソースデスクです。",
-  "0b41c09d9e": "制作ツール",
-  "4a070324f5": "SK / 全ツール",
   "8fb228f796": "PPTBridge SK",
-  "5da2066ab4": "StageDeck",
-  "f784b91979": "PrompterDeck",
-  "db4b17b8d3": "ProTimer",
-  "99dc0197e9": "PPTBridge SK 購入 ↗",
   "dad50258b4": "PPTBridge SK のアイコン",
   "e52c854d56": "デモ",
   "d613d88cb2": "PDF",
@@ -139,5 +131,6 @@
   "37d4e0262c": "PPTBridge SK のデモ：発表者ビューとクリーンなスライド出力",
   "8c5013e26f": "PPTBridge SK のデモ全編を見る",
   "e007bd7a27": "OBS で PDF を使うガイドを読む",
-  "6ace9c7a7c": "PPTBridge SK のワークフロー：観客用の Slide ソースと発表者モニター用の Presenter ソース"
+  "6ace9c7a7c": "PPTBridge SK のワークフロー：観客用の Slide ソースと発表者モニター用の Presenter ソース",
+  "fa3f69b6af": "<strong>itch.io · 2027年1月5日まで30%オフ.</strong> <a href=\"{{0}}\">インストーラーを購入</a>."
 }
