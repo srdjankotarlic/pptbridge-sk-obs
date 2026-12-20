@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Church Live Stream with PowerPoint in OBS: Songs, Sermon Slides and Pastor Notes</title>
-  <meta name="description" content="Put song lyrics and sermon slides from PowerPoint or PDF into your church live stream in OBS, keep the pastor's notes on a stage monitor, and skip a worship software subscription. PPTBridge SK, $2 once." />
+  <meta name="description" content="Put song lyrics and sermon slides from PowerPoint or PDF into your church live stream in OBS, keep the pastor's notes on a stage monitor, and skip a worship software subscription. See how to set up PPTBridge SK." />
   <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/church-livestream-powerpoint-obs.html" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="stylesheet" href="guide.css" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Church live stream with PowerPoint in OBS","description":"Song lyrics and sermon slides from PowerPoint or PDF in OBS, with the pastor's notes on a stage monitor.","url":"https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/church-livestream-powerpoint-obs.html","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Person","name":"Srdjan Kotarlic","url":"https://srdjankotarlic.github.io/"},"about":{"@type":"SoftwareApplication","name":"PPTBridge SK","url":"https://srdjankotarlic.github.io/pptbridge-sk-obs/","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10/11 x64, macOS Apple Silicon","offers":{"@type":"Offer","price":"2.00","priceCurrency":"USD"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need ProPresenter to show slides in a church live stream?","acceptedAnswer":{"@type":"Answer","text":"No, if your songs and sermon slides are already in PowerPoint or PDF. PPTBridge SK adds them to OBS as clean sources. You need dedicated worship software only for a lyrics library, Bible verse search, CCLI reporting or video layers."}},{"@type":"Question","name":"How much does PPTBridge SK cost?","acceptedAnswer":{"@type":"Answer","text":"$2 once for the official Windows x64 and Apple Silicon Mac installers. There is no subscription."}},{"@type":"Question","name":"Can the pastor see notes without the stream showing them?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Slide source goes to the stream. The Presenter source, with current and next slide, notes and timer, goes to a stage monitor through an OBS fullscreen projector."}},{"@type":"Question","name":"Do I need PowerPoint?","acceptedAnswer":{"@type":"Answer","text":"Only for PowerPoint files and their animations. PDFs render directly in OBS on Windows and macOS."}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Church live stream with PowerPoint in OBS","description":"Song lyrics and sermon slides from PowerPoint or PDF in OBS, with the pastor's notes on a stage monitor.","url":"https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/church-livestream-powerpoint-obs.html","inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Person","name":"Srdjan Kotarlic","url":"https://srdjankotarlic.github.io/"},"about":{"@type":"SoftwareApplication","name":"PPTBridge SK","url":"https://srdjankotarlic.github.io/pptbridge-sk-obs/","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10/11 x64, macOS Apple Silicon","offers":{"@type":"Offer","price":"2.00","priceCurrency":"USD"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need ProPresenter to show slides in a church live stream?","acceptedAnswer":{"@type":"Answer","text":"No, if your songs and sermon slides are already in PowerPoint or PDF. PPTBridge SK adds them to OBS as clean sources. You need dedicated worship software only for a lyrics library, Bible verse search, CCLI reporting or video layers."}},{"@type":"Question","name":"How much does PPTBridge SK cost?","acceptedAnswer":{"@type":"Answer","text":"The regular price is $2 for both the Windows x64 and Apple Silicon Mac installers. There is no subscription."}},{"@type":"Question","name":"Can the pastor see notes without the stream showing them?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Slide source goes to the stream. The Presenter source, with current and next slide, notes and timer, goes to a stage monitor through an OBS fullscreen projector."}},{"@type":"Question","name":"Do I need PowerPoint?","acceptedAnswer":{"@type":"Answer","text":"Only for PowerPoint files and their animations. PDFs render directly in OBS on Windows and macOS."}}]}]}</script>
 </head>
 <body>
 <header class="site-header"><div class="wrap"><img src="../assets/favicon.png" alt="" /><a class="brand" href="../">PPTBridge SK</a><nav><a href="./">Guides</a><a href="../#install">Install</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav></div></header>
@@ -16,31 +16,31 @@
   <div class="eyebrow">Church live stream</div>
   <h1>Church live stream with PowerPoint in OBS: songs, sermon slides and the pastor's notes</h1>
   <p class="lede">Many churches already build songs and sermon slides in PowerPoint and stream the service with OBS. You do not need a worship software subscription to bring those slides into the stream. You need clean slides for the stream and private notes for the pastor.</p>
-  <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span><span>$2 once</span></div>
+  <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
+  <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Try the free two-slide notes check</a> with your current OBS setup. Record both slides and check the playback for speaker notes.</p>
   <img class="shot" src="../assets/workflow-overview.png" alt="PPTBridge workflow with a clean Slide source for the stream and a separate Presenter source for the pastor" width="1350" height="1350" />
   <h2>The setup</h2>
   <ol>
-    <li>Build the service in PowerPoint or export it to PDF: songs, sermon, announcements. Put the pastor's notes in the notes field.</li>
+    <li>Use the original PPTX in desktop PowerPoint to keep the pastor’s notes. Use a PDF for static pages without notes.</li>
     <li>Install PPTBridge SK and open OBS.</li>
     <li>In the stream scene add <strong>PPTBridge SK Slide</strong> and select the deck. Place it full screen or as a lower third over the camera.</li>
     <li>In a separate scene add <strong>PPTBridge SK Presenter</strong> with the same deck. Open it on the stage monitor with OBS <em>Fullscreen Projector</em>.</li>
     <li>Advance with OBS hotkeys, a clicker, a Stream Deck or Bitfocus Companion.</li>
   </ol>
   <div class="callout"><strong>Song lyrics over the camera:</strong> make the lyric slides with a transparent or black background and use a Luma Key or Color Key filter on the Slide source. The congregation at home sees the words over the worship team.</div>
-  <h2>What this replaces, and what it does not</h2>
-  <p>PPTBridge SK replaces display capture, the PowerPoint window and the risk of showing notes on the stream. It does not replace a worship app's lyrics library, Bible verse search, CCLI reporting or media layers. If your team needs those, ProPresenter, EasyWorship, FreeShow or OpenLP are the right tools. If your team works in PowerPoint, PPTBridge is enough for the stream.</p>
-  <h2>Also running the projector in the room?</h2>
-  <p><a href="https://srdjankotarlic.github.io/stagedeck/guides/church-presentation-software-powerpoint.html">StageDeck</a>, by the same developer, plays every deck of the service on the projector with Presenter View on the stage monitor and one GO per deck, for $3 once. See also the <a href="https://srdjankotarlic.github.io/stagedeck/guides/propresenter-alternative-powerpoint.html">StageDeck and ProPresenter comparison</a>.</p>
+  <h2>What if the church uses a projector too?</h2>
+  <p>In OBS, open a full-screen projector for the clean Slide source on the audience display. Keep the Presenter source on the speaker’s screen. Record a slide change and check the room and recording separately.</p>
+  <p>PPTBridge SK works with prepared slides. If your team needs a lyrics library, Bible verse search or CCLI reporting, keep using dedicated worship software for those tasks.</p>
   <h2>Before Sunday</h2>
   <ul>
     <li>Rehearse the full order: songs, sermon, announcements, and check that the Slide source, not Presenter, is in the stream scene.</li>
     <li>Check fonts and embedded video on the streaming computer, not on the computer where the slides were made.</li>
     <li>Keep a PDF export of each deck as a backup.</li>
   </ul>
-  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk">Buy PPTBridge SK · $2 once</a><a class="btn secondary" href="https://srdjankotarlic.itch.io/pptbridge-sk">Buy with itch.io · $2</a></div>
+  <div class="cta-row"><a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_church_livestream_powerpoint_obs">Buy PPTBridge SK on itch.io</a></div>
   <h2>Questions</h2>
   <p><strong>Do I need ProPresenter for slides in the stream?</strong> No, if your songs and sermon slides are already in PowerPoint or PDF.</p>
-  <p><strong>How much does it cost?</strong> $2 once for the Windows x64 and Apple Silicon Mac installers. No subscription.</p>
+  <p><strong>How much does it cost?</strong> The regular price is $2 for both the Windows x64 and Apple Silicon Mac installers. No subscription.</p>
   <p><strong>Do I need PowerPoint?</strong> Only for PowerPoint files and their animations. PDFs render directly in OBS.</p>
   <div class="next"><strong>Next:</strong> <a href="powerpoint-presenter-notes-obs.html">Keep presenter notes out of the audience feed</a>.</div>
 </article></main>

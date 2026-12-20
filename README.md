@@ -8,9 +8,11 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
-**[Buy PPTBridge SK on itch.io · $2 minimum](https://srdjankotarlic.itch.io/pptbridge-sk)** | [GitHub purchase · $2](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | [PPTBridge SK downloads](https://github.com/protimer-downloads/pptbridge-installers) | [Earlier purchase downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1) | [5-minute quickstart](QUICKSTART.md) | [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+[Try the free two-slide speaker notes check](https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/) with your current OBS setup. Record both slides and play the recording back to check what the audience sees.
 
-Choose one store for the Windows x64 and Apple Silicon Mac installers. On itch.io you can pay without a GitHub account and get a download link by email. If you bought through GitHub, accept the invitation with your purchasing account after verification. The source code is public.
+**[Buy PPTBridge SK installers on itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)** · Windows x64 and Apple Silicon Mac · Regular price $2 once
+
+The source code is public. PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 [![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
@@ -39,13 +41,16 @@ PDF playback displays static pages. Use the original PowerPoint deck for live an
 
 ## Download and Install
 
-The PPTBridge SK purchase includes Windows x64, Apple Silicon Mac and Intel Mac packages.
+Use the download link in your itch.io receipt to get the ZIP for your computer.
 
-| Platform | Download | Status |
+| Platform | Installer | Status |
 | --- | --- | --- |
-| Apple Silicon Mac | **[Download v0.5.13 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/)** | Stable, locally runtime-tested |
-| Intel Mac | **[Get v0.5.14 Intel ZIP](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1)** | Current shared Mac code; [Intel test coverage and requirements](qa/INTEL-MACOS-V0514-QA.md) |
-| Windows 10/11 x64 | **[Download v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/)** | Stable, runtime-tested PowerPoint and native PDF workflows |
+| Apple Silicon Mac | v0.5.13 ZIP | Stable, locally runtime-tested |
+| Windows 10/11 x64 | v0.5.10 ZIP | Stable, runtime-tested PowerPoint and native PDF workflows |
+
+**Intel Mac owners** should check the [Intel test coverage and requirements](qa/INTEL-MACOS-V0514-QA.md). The itch.io file list does not include an Intel installer.
+
+Already bought through GitHub? Sign in with the account that accepted the invitation and open your [previous downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 
 ### Install on macOS
 
@@ -233,10 +238,6 @@ See [CHANGELOG.md](CHANGELOG.md) for the release history.
 ## Support the Project
 
 The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjankotarlic/pptbridge-sk-obs), a real-world test report, or sharing it with another AV operator helps the project grow.
-
-**[Buy PPTBridge SK on itch.io · $2 minimum](https://srdjankotarlic.itch.io/pptbridge-sk)** | [GitHub purchase · $2](https://srdjankotarlic.github.io/pptbridge-sk-obs/)
-
-Buy only once. For an itch.io purchase, use the download link in your receipt. For GitHub Sponsors, accept your invitation after payment verification.
 
 For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/).
 

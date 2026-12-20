@@ -81,6 +81,7 @@
   <p class="lede">PPTBridge SK は、クリーンなスライド出力と発表者/コンフィデンスビューを 2 つのネイティブソースとして OBS に追加します。観客には資料だけが見え、発表者やオペレーターにはノート、次のスライド、タイマー、キューリストが見えます。</p>
   <div class="meta"><span>オープンソース</span><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
 
+  <p>今の OBS の設定で発表者ノートが映り込まないか、<a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">2 枚のスライドで無料チェック</a>をお試しください。スライドを 2 枚とも録画し、再生して発表者ノートが映っていないか確認します。</p>
   <img class="shot" src="../../assets/workflow-overview.png" alt="プログラム用のクリーンな Slide ソースと、発表者用の別の Presenter ソースを使う PPTBridge SK のワークフロー" width="1350" height="1350" />
 
   <h2>何を解決するのか</h2>
@@ -93,8 +94,8 @@
 
   <h2>PPTBridge SK をインストール</h2>
   <div class="cta-row">
-    <a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk">PPTBridge SK を購入 · 買い切り $2</a>
-    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">支払い済みの方はダウンロードへ</a>
+    <a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io で PPTBridge SK を購入</a>
+    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">以前 GitHub で購入した方へ</a>
   </div>
   <ol>
     <li>OBS を終了し、お使いの PC 用の ZIP をダウンロードします。</li>
@@ -103,7 +104,7 @@
     <li><strong>ソース + -&gt; PPTBridge SK Slide</strong> を選び、<code>.pptx</code> または <code>.pdf</code> ファイルを選択します。</li>
     <li>発表者またはオペレーターの画面用シーンに <strong>PPTBridge SK Presenter</strong> を追加し、同じファイルを選びます。</li>
   </ol>
-  <div class="callout"><strong>公式インストーラー：</strong> Windows x64 と Apple Silicon Mac 用のインストーラーは、itch.io 経由で $2 の買い切りです。ソースコードは引き続き公開されています。独立したサードパーティ製プラグインで、OBS Project とは提携しておらず、OBS Project による保守もありません。</div>
+  <div class="callout"><strong>公式インストーラー：</strong> Windows x64 版と Apple シリコン搭載 Mac 版は、itch.io の購入確認メールにあるリンクからダウンロードできます。ソースコードは引き続き公開しています。このサードパーティ製プラグインは OBS プロジェクトとは独立して開発・保守されています。</div>
 
   <h2>静的プレビューか PowerPoint ライブか</h2>
   <p>PowerPoint ファイルは、資料がすぐ表示されるようにまず静的プレビューとして読み込まれます。アニメーション、画面切り替え、埋め込み動画・音声が必要な場合は、ソースのプロパティで <strong>Start / Restart PowerPoint Live Mode</strong> を選びます。プラグインが実際のスライドショーを操作し、クリーンな出力を OBS ソースに保ちます。</p>
