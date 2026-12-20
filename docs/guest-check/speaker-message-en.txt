@@ -1,0 +1,13 @@
+Could we try this short check before your talk?
+
+Use your usual camera layout and the same slide feed the audience will see. Open this three-page PDF and start a short test recording.
+
+https://srdjankotarlic.github.io/pptbridge-sk-obs/guest-check/slide-check-en.pdf
+
+Please ask a colleague to check the remote feed on a phone with their microphone muted. If you're rehearsing alone, watch the recording on your phone afterwards.
+
+1. Which corner codes can the viewer see?
+2. What's the smallest room code they can read without zooming in?
+3. With captions turned on, can they still read the sentence at the bottom?
+
+Change one thing and check again with your busiest real slide. If there's a problem, please tell us which corner, row or line disappeared. There's no need to send a recording.

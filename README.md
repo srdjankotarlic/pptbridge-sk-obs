@@ -26,6 +26,8 @@ Charging once for the official installers helps me keep doing that work. Your pa
 
 ## Present PDFs Directly In OBS
 
+[Send your speaker a three-page camera and caption check](docs/guest-check/) in English or German. A remote viewer can test the room codes on a phone before the talk.
+
 **Have a PDF deck? You can use PPTBridge SK without installing PowerPoint.** Open the PDF as a native OBS source, navigate its pages, and keep the desktop and PDF-reader controls out of the audience feed.
 
 - **Clean pages for the audience:** use `PPTBridge SK Slide` in your stream, recording, or projector scene. No display capture, PDF-reader window, or manual export of every page to an image is needed.
