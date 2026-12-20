@@ -8,7 +8,7 @@
 <meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0" />
 
 <title>PPTBridge SK | 발표자 보기를 지원하는 OBS용 PowerPoint·PDF 플러그인</title>
-<meta name="description" content="Windows와 macOS에서 PowerPoint나 PDF 뷰어 없이 PDF 슬라이드를 OBS에 바로 띄우세요. 깨끗한 출력, 현재·다음 페이지, 타이머, Companion 제어를 지원합니다." />
+<meta name="description" content="슬라이드를 OBS로 보내고 발표자 노트는 별도 화면에 표시하세요. 리허설 방법과 Windows 및 Mac 시스템 요구 사항, 설치 방법을 확인하세요." />
 <meta name="keywords" content="OBS plugin, OBS Studio plugin, PowerPoint to OBS, PowerPoint in OBS, PDF to OBS, OBS PDF plugin, PDF presentation OBS, PDF viewer OBS, presenter view OBS, confidence monitor OBS, OBS slides, OSC, Companion, Stream Deck, livestream, webinar, conference, broadcast" />
 <meta name="author" content="Srdjan Kotarlic" />
 <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/" />
@@ -29,7 +29,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="PPTBridge SK" />
 <meta property="og:title" content="PPTBridge SK | 발표자 보기를 지원하는 OBS용 PowerPoint·PDF 플러그인" />
-<meta property="og:description" content="PDF 페이지를 OBS에 바로. PowerPoint나 PDF 뷰어가 필요 없습니다. 관객용 깨끗한 출력과 현재·다음 페이지, 타이머, 큐. PowerPoint 라이브도 지원합니다." />
+<meta property="og:description" content="슬라이드를 OBS로 보내고 발표자 노트는 별도 화면에 표시하세요. 리허설 방법과 Windows 및 Mac 시스템 요구 사항, 설치 방법을 확인하세요." />
 <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
@@ -39,7 +39,7 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="PPTBridge SK | 발표자 보기를 지원하는 OBS용 PowerPoint·PDF 플러그인" />
-<meta name="twitter:description" content="OBS에서 PDF로 바로 발표: 깨끗한 페이지, 현재·다음 페이지 미리보기, 타이머, 큐. PowerPoint나 PDF 뷰어가 필요 없습니다. Windows와 macOS 지원." />
+<meta name="twitter:description" content="슬라이드를 OBS로 보내고 발표자 노트는 별도 화면에 표시하세요. 리허설 방법과 Windows 및 Mac 시스템 요구 사항, 설치 방법을 확인하세요." />
 <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
 
 <!-- JSON-LD: SoftwareApplication -->
@@ -241,7 +241,7 @@
     section h2{font-size:26px}
   }
 </style>
-<!-- i18n:style -->
+<style>#skdesk{background:#10232b;color:white;font:600 14px/1.4 system-ui;display:flex;align-items:center;justify-content:center;gap:9px 22px;flex-wrap:wrap;padding:12px 14px}#skdesk a{color:white;text-decoration:none}#skdesk a:hover{text-decoration:underline}#skdesk a:first-child,#skdesk a[aria-current]{color:#84f5c8}#skdesk a:last-child{color:#10232b;background:#84f5c8;padding:6px 12px;border-radius:8px}@media(max-width:650px){#skdesk{font-size:12px;gap:9px 13px}#skdesk a[aria-current]{display:none}}</style><!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
 .i18n-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;border:1px solid rgba(127,127,127,.35);color:inherit;background:rgba(127,127,127,.08)}
@@ -256,7 +256,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 </style>
 <!-- /i18n:style -->
 </head>
-<body>
+<body><div id="skdesk" role="navigation" aria-label="제작 도구"><a href="https://srdjankotarlic.github.io/">SK / 모든 도구</a><a href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/" aria-current="page">PPTBridge SK</a><a href="https://srdjankotarlic.github.io/stagedeck/">StageDeck</a><a href="https://srdjankotarlic.github.io/prompterdeck/">PrompterDeck</a><a href="https://srdjankotarlic.github.io/protimer/ko/">ProTimer</a><a href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=official_site&amp;utm_medium=referral&amp;utm_campaign=pptbridge-sk">PPTBridge SK 구매 ↗</a></div>
 
 <header class="site">
   <div class="wrap">
@@ -289,10 +289,14 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
       <span class="badge">Windows x64 · 안정 버전</span>
       <span class="badge">OBS Studio 30+</span>
     </div>
+    <p id="winter-sale-2026" class="support-note"><strong>itch.io · 2027년 1월 5일까지 30% 할인.</strong> <a href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=pptbridge_sk_obs&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026">설치 파일 구매</a> · <a href="https://itch.io/s/242110/winter-sale-2026-live-production-tools-games?utm_source=pptbridge_sk_obs&amp;utm_medium=referral&amp;utm_campaign=winter_sale_2026">전체 제품 8개 · $12</a>.</p>
+    <script>if (Date.now() >= Date.parse("2027-01-05T18:00:00Z")) document.getElementById("winter-sale-2026").hidden = true;</script>
     <div class="cta">
-      <a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk">PPTBridge SK 구매 · 1회 $2<small>Windows x64 및 Apple Silicon Mac</small></a>
-      <a class="btn ghost" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">이미 결제하셨나요?<small>PPTBridge 다운로드 열기</small></a>
+      <a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk">PPTBridge SK 구매 · itch.io<small>Windows x64 및 Apple Silicon Mac</small></a>
+
+      <a class="btn ghost" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">기존 GitHub 구매자이신가요?<small>PPTBridge 다운로드 열기</small></a>
     </div>
+    <p class="support-note"><a href="/#demo">OBS 노트 노출 확인 · 20 s →</a></p>
     <p class="support-note"><a href="../guides/ko/pdf-slides-presenter-view-obs.html"><strong>PDF로 발표하시나요? 단계별 PDF 가이드 열기 →</strong></a></p>
     <p class="support-note"><strong>PPTBridge SK 1회 결제 $2.</strong> 구매 후 itch.io 다운로드 페이지와 이메일 링크에서 받을 수 있습니다. <a href="#why-paid">설치 파일을 유료로 하는 이유</a>.</p>
     <div class="shot" id="demo">
