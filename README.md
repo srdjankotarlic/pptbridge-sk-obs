@@ -12,7 +12,7 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [Try the free two-slide speaker notes check](https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/) with your current OBS setup. Record both slides and play the recording back to check what the audience sees.
 
-**[Buy PPTBridge SK installers on itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)** · Windows x64 and Apple Silicon Mac · Regular price $2 once
+Official installers for Windows x64 and Apple silicon Mac · **[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583)** · or [itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)
 
 The source code is public. PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/pptbridge-demo-short.mp4)
 
@@ -45,7 +45,8 @@ PDF playback displays static pages. Use the original PowerPoint deck for live an
 
 ## Download and Install
 
-Use the download link in your itch.io receipt to get the ZIP for your computer.
+1. **[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583)** — use a personal GitHub account. Accept the private repository invitation, then [open your downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/latest).
+2. **[itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=install)** — no GitHub account needed. Use the download link in your receipt.
 
 | Platform | Installer | Status |
 | --- | --- | --- |
@@ -54,7 +55,7 @@ Use the download link in your itch.io receipt to get the ZIP for your computer.
 
 **Intel Mac owners** should check the [Intel test coverage and requirements](qa/INTEL-MACOS-V0514-QA.md). The itch.io file list does not include an Intel installer.
 
-Already bought through GitHub? Sign in with the account that accepted the invitation and open your [previous downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
+Already bought through GitHub? Sign in with the account that accepted the invitation and open [your downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 
 ### Install on macOS
 
@@ -245,7 +246,7 @@ The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjank
 
 For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/).
 
-Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/stagedeck) plays PowerPoint and PDF fullscreen on projectors, with PowerPoint Presenter View on a separate monitor. The source is open. [Get the official installers on itch.io](https://srdjankotarlic.itch.io/stagedeck?utm_source=github&utm_medium=referral&utm_campaign=stagedeck&utm_content=pptbridge_readme) to run up to 3 presentations per event free or up to 32 with StageDeck Pro ($19.95 once).
+For a projector setup without OBS, [StageDeck](https://github.com/srdjankotarlic/stagedeck) plays PowerPoint decks and PDFs full screen with a separate Presenter View. Free supports three files per event. Pro supports 32.
 
 ## License
 
