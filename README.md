@@ -14,9 +14,9 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 **[Buy PPTBridge SK installers on itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)** · Windows x64 and Apple Silicon Mac · Regular price $2 once
 
-The source code is public. PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+The source code is public. PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/pptbridge-demo-short.mp4)
 
-[![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+[![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/pptbridge-demo-short.mp4)
 
 ## Why I charge for the official installers
 
@@ -249,7 +249,7 @@ Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/staged
 
 ## License
 
-The repo root contains the original project license. The native plugin under `native-plugin/` is distributed as GPL-2.0-or-later because it links against OBS Studio components. See [LICENSE](LICENSE) and [native-plugin/LICENSE](native-plugin/LICENSE).
+The original project is covered by the MIT license in the repository root. The native plugin under `native-plugin/` is distributed as GPL-2.0-or-later because it links against OBS Studio components. See [LICENSE](LICENSE) and [native-plugin/LICENSE](native-plugin/LICENSE).
 
 ## Credits
 
