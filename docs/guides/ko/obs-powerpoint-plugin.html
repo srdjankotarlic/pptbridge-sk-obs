@@ -20,6 +20,7 @@
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
+  <link rel="stylesheet" href="../../checkout.css" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="PPTBridge SK" />
   <meta property="og:title" content="OBS용 PowerPoint 플러그인 사용법" />
@@ -93,11 +94,12 @@
   <p>두 소스 모두 같은 자료를 가리킬 수 있습니다. PowerPoint 화면을 보여 주지 않고 일반 OBS 소스처럼 자르고, 크기를 바꾸고, 배치할 수 있습니다.</p>
 
   <h2>PPTBridge SK 설치</h2>
-  <div class="cta-row">
-    <a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io에서 PPTBridge SK 구매</a>
-    <a class="btn secondary" href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=guides_obs_powerpoint_plugin_2">itch.io 구매 파일 다시 다운로드</a>
-    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">이전 GitHub 구매 내역</a>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 일시불<small>개인 GitHub 계정을 사용하세요. 비공개 저장소 초대가 도착하기까지 시간이 걸릴 수 있습니다.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io<small>결제 후 즉시 다운로드</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>영수증의 링크에서 다운로드</small></a>
   </div>
+  <p>GitHub 초대를 수락한 후 <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/latest">다운로드 페이지를 여세요</a>. itch.io 또는 Gumroad에서 구매했다면 영수증의 링크를 사용하세요. <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=guides_obs_powerpoint_plugin_2">itch.io 구매 내역 복구</a></p>
   <ol>
     <li>OBS를 종료하고 컴퓨터에 맞는 ZIP을 내려받습니다.</li>
     <li>압축을 풉니다. macOS에서는 <code>START-HERE-macOS.txt</code>를 열고 <code>1-Install-PPTBridge-SK.command</code>를 실행합니다. Windows에서는 <code>INSTALL.cmd</code>를 실행합니다.</li>
@@ -105,7 +107,7 @@
     <li><strong>소스 + -&gt; PPTBridge SK Slide</strong>를 선택하고 <code>.pptx</code> 또는 <code>.pdf</code> 파일을 고릅니다.</li>
     <li>발표자나 오퍼레이터 화면용 장면에 <strong>PPTBridge SK Presenter</strong>를 추가하고 같은 파일을 고릅니다.</li>
   </ol>
-  <div class="callout"><strong>공식 설치 파일:</strong> Windows x64용과 Apple Silicon Mac용 설치 파일은 itch.io 영수증의 링크에서 다운로드하세요. 소스 코드는 계속 공개됩니다. 이 타사 플러그인은 OBS 프로젝트와 독립적으로 개발 및 유지 관리됩니다.</div>
+  <div class="callout"><strong>공식 설치 파일:</strong> 한 번 결제하면 Windows x64용과 Apple Silicon Mac용 설치 파일을 모두 받을 수 있습니다. 소스 코드는 계속 공개됩니다. 이 타사 플러그인은 OBS 프로젝트와 독립적으로 개발 및 유지 관리됩니다.</div>
 
   <h2>정적 미리보기와 PowerPoint 라이브</h2>
   <p>PowerPoint 파일은 자료가 빨리 나타나도록 먼저 정적 미리보기로 불러옵니다. 애니메이션, 전환, 내장 비디오와 오디오가 필요하면 소스 속성을 열고 <strong>Start / Restart PowerPoint Live Mode</strong>를 고르세요. 플러그인이 실제 슬라이드 쇼를 제어하면서 OBS 소스에는 깔끔한 출력을 유지합니다.</p>

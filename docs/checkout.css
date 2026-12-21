@@ -1,0 +1,22 @@
+.checkout {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+  gap: 12px;
+  margin: 20px 0 14px;
+  scroll-margin-top: 90px;
+  text-align: center;
+}
+.checkout .btn { padding: 14px; line-height: 1.4; overflow-wrap: anywhere; }
+.checkout .btn.primary { background: #185bc2; border-color: #185bc2; }
+.checkout .btn.primary:hover { background: #1b64d4; }
+.checkout .btn small, .checkout .btn p {
+  display: block;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 5px 0 0;
+}
+.checkout .btn [hidden] { display: none; }
+@media (max-width: 740px) {
+  .checkout { grid-template-columns: 1fr; }
+}

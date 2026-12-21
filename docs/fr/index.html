@@ -52,7 +52,7 @@
   "applicationCategory": "MultimediaApplication",
   "description": "Plugin open source pour OBS Studio : présentations PDF directement dans OBS et PowerPoint en direct. Les PDF ne nécessitent ni PowerPoint ni lecteur PDF sous Windows et macOS. Sortie propre pour le public, aperçu séparé de la diapositive actuelle et suivante, minuteur, cues et pilotage par télécommande de présentation, Companion ou OSC.",
   "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
-  "downloadUrl": "https://srdjankotarlic.itch.io/pptbridge-sk",
+  "downloadUrl": "https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers",
   "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE",
   "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png",
   "screenshot": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/workflow-overview.png",
@@ -66,7 +66,7 @@
     "@type": "Offer",
     "price": "2.00",
     "priceCurrency": "USD",
-    "url": "https://srdjankotarlic.itch.io/pptbridge-sk"
+    "url": "https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583"
   },
   "featureList": [
     "Rendu direct des pages PDF sous Windows et macOS, sans PowerPoint",
@@ -105,7 +105,7 @@
       "name": "Comment obtenir les installateurs officiels ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Un achat sur itch.io inclut les programmes d’installation pour Windows x64 et Mac avec puce Apple. Le lien de téléchargement figure sur votre reçu. Le projet d’origine est sous licence MIT et le plugin natif OBS sous GPL-2.0-or-later."
+        "text": "Un seul paiement couvre Windows x64 et les Mac avec puce Apple. Avec GitHub Sponsors, acceptez l’invitation au dépôt privé avec votre compte personnel. Sur itch.io, le téléchargement est immédiat après paiement. Sur Gumroad, utilisez le lien sur votre reçu."
       }
     },
     {
@@ -187,7 +187,6 @@
   .hero p.sub{font-size:20px; color:var(--muted); max-width:720px; margin:0 auto 28px}
   .badges{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-bottom:26px; font-size:13px}
   .badge{background:var(--panel); border:1px solid var(--line); color:var(--muted); padding:4px 11px; border-radius:999px}
-  .cta{display:flex; gap:12px; justify-content:center; flex-wrap:wrap}
   .btn{display:inline-block; padding:13px 22px; border-radius:8px; font-weight:600; border:1px solid var(--line)}
   .btn.primary{background:var(--accent); color:#fff; border-color:var(--accent)}
   .btn.primary:hover{background:var(--accent2); text-decoration:none}
@@ -233,7 +232,6 @@
     .hero{padding-top:44px}
     .hero h1{font-size:32px; overflow-wrap:anywhere}
     .hero p.sub{font-size:17px}
-    .cta{flex-direction:column; align-items:stretch}
     .btn{display:block; width:100%}
     .shot{max-width:100%}
     .grid,.os{grid-template-columns:1fr}
@@ -241,6 +239,7 @@
     section h2{font-size:26px}
   }
 </style>
+<link rel="stylesheet" href="../checkout.css" />
 <style>.sk-author{max-width:64ch;margin:2.2rem auto;padding:1.2rem 0;border-top:1px solid currentColor;text-align:left;font:inherit}
 .sk-author h2{margin:0 0 .45rem;letter-spacing:-.025em;font:700 1.15rem/1.3 system-ui;color:inherit}
 .sk-author p{margin:0;font-size:1rem;line-height:1.55}.sk-author a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
@@ -294,20 +293,24 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
       <span class="badge">OBS Studio 30+</span>
     </div>
     <p class="support-note"><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Faites le test gratuit avec deux diapositives</a> pour vérifier que vos notes restent privées avec votre configuration actuelle d’OBS.</p>
-    <p id="winter-sale-2026" class="support-note" hidden><strong>Économisez 30 % sur itch.io jusqu’au 5 janvier 2027 inclus.</strong></p>
-    <div class="cta">
-      <a id="buy-installers" class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=home">Acheter PPTBridge SK sur itch.io<small>Windows x64 et Mac Apple Silicon uniquement (pas d’installeur pour Mac Intel)</small></a>
+    <div class="checkout" id="buy-installers">
+      <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · paiement unique de $2<small>Utilisez un compte GitHub personnel. L’invitation au dépôt privé peut prendre un peu de temps.</small></a>
+      <a class="btn ghost" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=home">itch.io<small>Téléchargement immédiat après paiement</small>
+        <p id="winter-sale-2026" hidden><strong>Économisez 30 % sur itch.io jusqu’au 5 janvier 2027 inclus.</strong></p>
+      </a>
+      <a class="btn ghost" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Téléchargement via le lien sur votre reçu</small></a>
     </div>
     <script>
       if (Date.now() < Date.parse("2027-01-05T18:00:00Z")) {
         document.getElementById("winter-sale-2026").hidden = false;
-        const purchaseLink = document.getElementById("buy-installers");
+        const purchaseLink = document.getElementById("buy-itch");
         const saleUrl = new URL(purchaseLink.href);
         saleUrl.searchParams.set("utm_campaign", "winter_sale_2026");
         purchaseLink.href = saleUrl.href;
       }
     </script>
-    <p class="support-note">Le tarif habituel est de $2 pour les deux programmes d’installation. Conservez le reçu contenant le lien de téléchargement. <a href="#why-paid">Pourquoi les programmes d’installation sont-ils payants ?</a></p>
+    <div class="support-note">Windows x64 et Mac Apple Silicon uniquement (pas d’installeur pour Mac Intel)</div>
+    <p class="support-note"><a href="#why-paid">Pourquoi les programmes d’installation sont-ils payants ?</a></p>
     <p class="support-note"><a href="../guides/fr/pdf-slides-presenter-view-obs.html">Configurer un PDF dans OBS</a> · <a href="#install">Déjà acheté ?</a></p>
     <div class="shot" id="demo">
       <video controls muted playsinline preload="metadata" poster="../assets/demo-preview.png" aria-label="Démo de PPTBridge SK : vue présentateur et sortie de diapositives propre">
@@ -360,7 +363,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 <section id="install">
   <div class="wrap">
     <h2>Installation</h2>
-    <p>Utilisez le lien de téléchargement figurant sur votre reçu itch.io. <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=index_2">Retrouver un achat sur itch.io</a> · <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Achats antérieurs sur GitHub</a></p>
+    <p>Après avoir accepté l’invitation GitHub, <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/latest">accédez à vos téléchargements</a>. Pour itch.io ou Gumroad, utilisez le lien sur votre reçu. <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=index_2">Retrouver un achat sur itch.io</a></p>
     <p class="lead">Quittez d’abord OBS. Après l’installation, lancez OBS en mode normal (pas en mode sans échec) pour que les plugins tiers se chargent, puis ajoutez <code>PPTBridge SK Slide</code> ou <code>PPTBridge SK Presenter</code> depuis le menu <code>+</code> des Sources.</p>
     <div class="os">
       <div class="card">
@@ -372,7 +375,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
           <li>Laissez-le copier le plugin et ouvrir OBS.</li>
           <li>Ajoutez <code>PPTBridge SK Slide</code> / <code>PPTBridge SK Presenter</code>.</li>
         </ol>
-        <p>La liste des fichiers sur itch.io ne contient aucun programme d’installation pour les Mac Intel. Consultez la <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md">configuration requise et les tests effectués sur Mac Intel</a>.</p>
+        <p>Il n’existe pas d’installeur pour les Mac Intel. Consultez la <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md">configuration requise et les tests effectués sur Mac Intel</a>.</p>
       </div>
       <div class="card">
         <h3>Windows <span class="pill stable">x64 · stable</span></h3>
@@ -424,7 +427,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <details><summary>Puis-je présenter un PDF dans OBS sans PowerPoint ?</summary><p>Oui. Installez PPTBridge SK, ajoutez PPTBridge SK Slide et sélectionnez votre PDF. Les pages sont rendues directement sous Windows et macOS, sans PowerPoint, sans lecteur PDF et sans capture d’écran. Ajoutez Presenter avec le même PDF pour afficher la page actuelle et suivante, le minuteur et les cues. <a href="../guides/fr/pdf-slides-presenter-view-obs.html">Suivre le guide PDF</a>.</p></details>
     <details><summary>Les pages PDF contiennent-elles les notes de l’orateur ou les animations ?</summary><p>La lecture PDF affiche des pages statiques. L’aperçu de la page actuelle et suivante, le minuteur et les cues sont disponibles, mais un export PDF classique ne contient pas les notes de l’orateur PowerPoint et ne reproduit ni les animations ni les médias intégrés. Pour cela, utilisez le fichier PowerPoint d’origine.</p></details>
     <details open><summary>Quelle licence couvre le plugin OBS ?</summary><p>Le projet d’origine est régi par la <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/LICENSE">licence MIT à la racine du dépôt</a>. Le plugin natif OBS du dossier <code>native-plugin/</code> est distribué sous licence <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE">GPL-2.0-or-later</a>. Vous achetez les programmes d’installation prêts à l’emploi.</p></details>
-    <details open><summary>Comment obtenir les installateurs officiels ?</summary><p>Un achat sur itch.io inclut les programmes d’installation pour Windows x64 et Mac avec puce Apple. Le lien de téléchargement figure sur votre reçu. Le projet d’origine est sous licence MIT et le plugin natif OBS sous GPL-2.0-or-later.</p></details>
+    <details open><summary>Comment obtenir les installateurs officiels ?</summary><p>Un seul paiement couvre Windows x64 et les Mac avec puce Apple. Avec GitHub Sponsors, acceptez l’invitation au dépôt privé avec votre compte personnel. Sur itch.io, le téléchargement est immédiat après paiement. Sur Gumroad, utilisez le lien sur votre reçu.</p></details>
     <details><summary>Comment ajouter PowerPoint à OBS ?</summary><p>Installez le plugin, ajoutez une source <code>PPTBridge SK Slide</code> et choisissez votre <code>.pptx</code>. Pour le mode en direct avec animations et vidéo, ouvrez les propriétés de la source et cliquez sur <em>START - Open PowerPoint / Start Live Mode</em>. Les présentations PDF sont rendues directement sans PowerPoint.</p></details>
     <details><summary>Comment installer un plugin OBS sur macOS ?</summary><p>Téléchargez le ZIP pour Apple Silicon, décompressez-le et double-cliquez sur <code>1-Install-PPTBridge-SK.command</code>. Si macOS le bloque : clic droit → Ouvrir. Lancez ensuite OBS en mode normal pour que les plugins tiers se chargent.</p></details>
     <details><summary>Fonctionne-t-il sous Windows ?</summary><p>Oui. Windows 10/11 x64 est une plateforme stable depuis la v0.5.10, avec un petit ZIP et une installation par double-clic sur <code>INSTALL.cmd</code>. OBS Studio 30 ou plus récent est requis ; PowerPoint uniquement pour les fichiers PowerPoint.</p></details>

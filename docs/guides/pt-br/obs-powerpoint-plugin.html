@@ -20,6 +20,7 @@
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
+  <link rel="stylesheet" href="../../checkout.css" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="PPTBridge SK" />
   <meta property="og:title" content="Como usar um plugin de PowerPoint para OBS" />
@@ -93,11 +94,12 @@
   <p>As duas fontes podem apontar para a mesma apresentação. Você pode cortá-las, redimensioná-las e posicioná-las como qualquer fonte do OBS, sem mostrar a interface do PowerPoint.</p>
 
   <h2>Instalar o PPTBridge SK</h2>
-  <div class="cta-row">
-    <a class="btn primary" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">Comprar PPTBridge SK no itch.io</a>
-    <a class="btn secondary" href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=guides_obs_powerpoint_plugin_2">Recuperar uma compra no itch.io</a>
-    <a class="btn secondary" href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Compras anteriores no GitHub</a>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · pagamento único de $2<small>Use uma conta pessoal do GitHub. O convite para o repositório privado pode demorar um pouco para chegar.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io<small>Download imediato após o pagamento</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Baixe pelo link no recibo</small></a>
   </div>
+  <p>Depois de aceitar o convite do GitHub, <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/latest">acesse seus downloads</a>. Para itch.io ou Gumroad, use o link no recibo. <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=guides_obs_powerpoint_plugin_2">Recuperar uma compra no itch.io</a></p>
   <ol>
     <li>Feche o OBS e baixe o ZIP para o seu computador.</li>
     <li>Descompacte. No macOS, abra <code>START-HERE-macOS.txt</code> e execute <code>1-Install-PPTBridge-SK.command</code>. No Windows, execute <code>INSTALL.cmd</code>.</li>
@@ -105,7 +107,7 @@
     <li>Escolha <strong>Fontes + -&gt; PPTBridge SK Slide</strong> e selecione um arquivo <code>.pptx</code> ou <code>.pdf</code>.</li>
     <li>Adicione <strong>PPTBridge SK Presenter</strong> à cena da tela do apresentador ou do operador e escolha o mesmo arquivo.</li>
   </ol>
-  <div class="callout"><strong>Instaladores oficiais:</strong> Use o link para download no recibo do itch.io para Windows x64 e Mac com Apple Silicon. O código continua aberto. O desenvolvimento e a manutenção deste plugin de terceiros são independentes do projeto OBS.</div>
+  <div class="callout"><strong>Instaladores oficiais:</strong> Um único pagamento inclui os instaladores para Windows x64 e Mac com Apple Silicon. O código continua aberto. O desenvolvimento e a manutenção deste plugin de terceiros são independentes do projeto OBS.</div>
 
   <h2>Prévia estática ou PowerPoint ao vivo</h2>
   <p>Um arquivo do PowerPoint carrega primeiro como prévia estática para a apresentação aparecer rápido. Para animações, transições, vídeo e áudio incorporados, abra as propriedades da fonte e escolha <strong>Start / Restart PowerPoint Live Mode</strong>. O plugin controla a apresentação real e mantém a saída limpa na fonte do OBS.</p>
