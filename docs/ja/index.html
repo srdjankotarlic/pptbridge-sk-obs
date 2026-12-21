@@ -7,8 +7,8 @@
 <!-- Google Search Console verification -->
 <meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0" />
 
-<title>PPTBridge SK | 発表者ビュー付き OBS 用 PowerPoint・PDF プラグイン</title>
-<meta name="description" content="スライドを OBS に送り、発表者ノートは別画面に表示。リハーサル方法、動作条件、Windows と Mac へのインストール手順を紹介します。" />
+<title>OBS Studio 用 PowerPoint・PDF プラグイン | PPTBridge SK</title>
+<meta name="description" content="PowerPoint や PDF のスライドを OBS に表示し、発表者のノートは別の画面に残せます。20 秒のデモと Windows・Mac の動作環境をご覧ください。" />
 <meta name="keywords" content="OBS plugin, OBS Studio plugin, PowerPoint to OBS, PowerPoint in OBS, PDF to OBS, OBS PDF plugin, PDF presentation OBS, PDF viewer OBS, presenter view OBS, confidence monitor OBS, OBS slides, OSC, Companion, Stream Deck, livestream, webinar, conference, broadcast" />
 <meta name="author" content="Srdjan Kotarlic" />
 <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/ja/" />
@@ -28,8 +28,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="PPTBridge SK" />
-<meta property="og:title" content="PPTBridge SK | 発表者ビュー付き OBS 用 PowerPoint・PDF プラグイン" />
-<meta property="og:description" content="スライドを OBS に送り、発表者ノートは別画面に表示。リハーサル方法、動作条件、Windows と Mac へのインストール手順を紹介します。" />
+<meta property="og:title" content="OBS Studio 用 PowerPoint・PDF プラグイン | PPTBridge SK" />
+<meta property="og:description" content="PowerPoint や PDF のスライドを OBS に表示し、発表者のノートは別の画面に残せます。20 秒のデモと Windows・Mac の動作環境をご覧ください。" />
 <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/ja/" />
 <meta property="og:locale" content="ja_JP" />
 <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
@@ -38,8 +38,8 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="PPTBridge SK | 発表者ビュー付き OBS 用 PowerPoint・PDF プラグイン" />
-<meta name="twitter:description" content="スライドを OBS に送り、発表者ノートは別画面に表示。リハーサル方法、動作条件、Windows と Mac へのインストール手順を紹介します。" />
+<meta name="twitter:title" content="OBS Studio 用 PowerPoint・PDF プラグイン | PPTBridge SK" />
+<meta name="twitter:description" content="PowerPoint や PDF のスライドを OBS に表示し、発表者のノートは別の画面に残せます。20 秒のデモと Windows・Mac の動作環境をご覧ください。" />
 <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
 
 <!-- JSON-LD: SoftwareApplication -->
@@ -53,12 +53,13 @@
   "description": "OBS Studio 用のオープンソースプラグイン。PDF を OBS で直接プレゼンでき、PowerPoint のライブ表示にも対応します。Windows と macOS では、PDF の表示に PowerPoint も PDF リーダーも不要です。観客向けのクリーンな出力、現在と次のスライドを表示する発表者用プレビュー、タイマー、キュー、プレゼンリモコン・Companion・OSC での操作に対応。",
   "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
   "downloadUrl": "https://srdjankotarlic.itch.io/pptbridge-sk",
-  "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/LICENSE",
+  "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE",
   "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png",
   "screenshot": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/workflow-overview.png",
   "author": {
     "@type": "Person",
     "name": "Srdjan Kotarlic",
+    "jobTitle": "Live Event Director",
     "url": "https://github.com/srdjankotarlic"
   },
   "offers": {
@@ -104,7 +105,7 @@
       "name": "公式インストーラーはどうやって入手できますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "itch.io で一度購入すると、Windows x64 用と Apple シリコン搭載 Mac 用の両方のインストーラーを入手できます。購入確認メールのリンクからダウンロードしてください。ネイティブプラグインのソースコードは引き続き GPL-2.0-or-later で公開しています。"
+        "text": "itch.io で一度購入すると、Windows x64 版と Apple シリコン搭載 Mac 版の両方のインストーラーを入手できます。領収書のリンクからダウンロードしてください。元のプロジェクトには MIT ライセンスが、OBS 用ネイティブプラグインには GPL-2.0-or-later が適用されます。"
       }
     },
     {
@@ -240,6 +241,10 @@
     section h2{font-size:26px}
   }
 </style>
+<style>.sk-author{max-width:64ch;margin:2.2rem auto;padding:1.2rem 0;border-top:1px solid currentColor;text-align:left;font:inherit}
+.sk-author h2{margin:0 0 .45rem;letter-spacing:-.025em;font:700 1.15rem/1.3 system-ui;color:inherit}
+.sk-author p{margin:0;font-size:1rem;line-height:1.55}.sk-author a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:740px){.sk-author{max-width:calc(100vw - 48px)}}#demo{scroll-margin-top:100px}</style>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -280,7 +285,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
   <div class="wrap">
     <h1>PDF と PowerPoint を OBS で直接プレゼン</h1>
     <p class="sub">OBS にスライドを表示しながら、発表者は別の画面でノートと次のスライドを確認できます。PPTX ファイルにはデスクトップ版 PowerPoint が必要です。PDF は Office がなくても表示できます。</p>
-    <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">開発者：<a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>（ライブ制作ツールの個人開発者）</p>
+    <p class="byline" style="margin:10px 0 0;font-size:15px"><a href="../assets/pptbridge-demo-short.mp4">OBS のデモを見る（20 秒、MP4）</a></p>
     <div class="badges">
       <span class="badge">PowerPoint なしで PDF</span>
       <span class="badge">オープンソース</span>
@@ -307,9 +312,9 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <div class="shot" id="demo">
       <video controls muted playsinline preload="metadata" poster="../assets/demo-preview.png" aria-label="PPTBridge SK のデモ：発表者ビューとクリーンなスライド出力">
         <source src="../assets/pptbridge-demo-short.mp4" type="video/mp4" />
-        <a href="../assets/pptbridge-demo-full.mp4">PPTBridge SK のデモ全編を見る</a>.
+        <a href="../assets/pptbridge-demo-short.mp4">PPTBridge SK のショートデモを見る</a>.
       </video>
-      <p class="demo-note">20 秒のデモ：左が発表者ビュー、右がクリーンなプログラム出力です。<a href="../assets/pptbridge-demo-full.mp4">2 分半のワークフロー全体を見る</a>。</p>
+      <p class="demo-note"><a href="../assets/pptbridge-demo-short.mp4">20 秒の動画を開く</a> · 左が発表者ツール、右が視聴者に届く映像です。<a href="../assets/pptbridge-demo-full.mp4">一連の操作を動画で見る（2 分 30 秒）</a>。</p>
     </div>
   </div>
 </section>
@@ -355,7 +360,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 <section id="install">
   <div class="wrap">
     <h2>インストール</h2>
-    <p>itch.io の購入確認メールにあるダウンロードリンクをご利用ください。<a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=ja_index_2">itch.io の購入情報を復元</a> · <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">以前 GitHub で購入した方へ</a></p>
+    <p>itch.io の購入確認メールにあるダウンロードリンクをご利用ください。<a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=index_2">itch.io の購入情報を復元</a> · <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">以前 GitHub で購入した方へ</a></p>
     <p class="lead">まず OBS を終了してください。インストール後、サードパーティ製プラグインが読み込まれるよう OBS を通常モード（セーフモードではなく）で起動し、ソースの <code>+</code> メニューから <code>PPTBridge SK Slide</code> または <code>PPTBridge SK Presenter</code> を追加します。</p>
     <div class="os">
       <div class="card">
@@ -418,7 +423,8 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <h2>よくある質問</h2>
     <details><summary>PowerPoint なしで OBS で PDF をプレゼンできますか？</summary><p>はい。PPTBridge SK をインストールし、PPTBridge SK Slide を追加して PDF を選ぶだけです。Windows と macOS で、PowerPoint、PDF リーダー、画面キャプチャなしにページを直接レンダリングします。同じ PDF で Presenter を追加すると、現在と次のページ、タイマー、キューを表示できます。<a href="../guides/ja/pdf-slides-presenter-view-obs.html">PDF ガイドを見る</a>。</p></details>
     <details><summary>PDF のページに発表者ノートやアニメーションは含まれますか？</summary><p>PDF の再生では静止したページを表示します。現在と次のページのプレビュー、タイマー、キューは使えますが、通常の PDF 書き出しには PowerPoint の発表者ノートが含まれず、アニメーションや埋め込みメディアも再生されません。これらが必要な場合は元の PowerPoint ファイルを使ってください。</p></details>
-    <details open><summary>公式インストーラーはどうやって入手できますか？</summary><p>itch.io で一度購入すると、Windows x64 用と Apple シリコン搭載 Mac 用の両方のインストーラーを入手できます。購入確認メールのリンクからダウンロードしてください。ネイティブプラグインのソースコードは引き続き GPL-2.0-or-later で公開しています。</p></details>
+    <details open><summary>OBS プラグインにはどのライセンスが適用されますか？</summary><p>元のプロジェクトには<a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/LICENSE">リポジトリ直下の MIT ライセンス</a>が適用されます。<code>native-plugin/</code> にある OBS 用ネイティブプラグインは <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE">GPL-2.0-or-later</a> で配布しています。購入の対象はパッケージ化されたインストーラーです。</p></details>
+    <details open><summary>公式インストーラーはどうやって入手できますか？</summary><p>itch.io で一度購入すると、Windows x64 版と Apple シリコン搭載 Mac 版の両方のインストーラーを入手できます。領収書のリンクからダウンロードしてください。元のプロジェクトには MIT ライセンスが、OBS 用ネイティブプラグインには GPL-2.0-or-later が適用されます。</p></details>
     <details><summary>OBS に PowerPoint を追加するには？</summary><p>プラグインをインストールし、<code>PPTBridge SK Slide</code> ソースを追加して <code>.pptx</code> を選びます。アニメーションや動画を使うライブモードでは、ソースのプロパティを開いて <em>START - Open PowerPoint / Start Live Mode</em> をクリックします。PDF は PowerPoint なしで直接表示されます。</p></details>
     <details><summary>macOS に OBS プラグインをインストールするには？</summary><p>Apple Silicon 用の ZIP をダウンロードして展開し、<code>1-Install-PPTBridge-SK.command</code> をダブルクリックします。macOS にブロックされた場合は右クリック →「開く」。その後、サードパーティ製プラグインが読み込まれるよう OBS を通常モードで起動します。</p></details>
     <details><summary>Windows で動きますか？</summary><p>はい。Windows 10/11 x64 は v0.5.10 から安定版プラットフォームで、小さな ZIP と、<code>INSTALL.cmd</code> をダブルクリックするだけのインストーラーで導入できます。OBS Studio 30 以降が必要です。PowerPoint は PowerPoint ファイルを使う場合のみ必要です。</p></details>
@@ -426,6 +432,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <details><summary>OSC と Companion に対応していますか？</summary><p>はい。<em>ツール &gt; PPTBridge SK: Toggle Local OSC Control</em> を有効にします。<code>127.0.0.1:57130</code> で待ち受け、next/previous/first/last/black/reload を受け付け、Companion、QLab、TouchDesigner 向けに OSC でステータスを返します。</p></details>
   </div>
 </section>
+<section class="sk-author" aria-label="開発者について"><h2>ライブイベントのディレクターが開発</h2><p>ライブイベントのディレクター兼開発者の <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a> です。発表者のノートは演台のモニターに残し、OBS ではスライドだけを視聴者に届けられるよう、PPTBridge SK を作りました。</p></section>
 </main>
 
 <footer>

@@ -7,8 +7,8 @@
 <!-- Google Search Console verification -->
 <meta name="google-site-verification" content="8XQrjWTrPu_H5qRAX91drrvps-Gkw1Ywux-kTV5GHx0" />
 
-<title>PPTBridge SK | OBS-Plugin für PowerPoint &amp; PDF mit Referentenansicht</title>
-<meta name="description" content="Folien in OBS zeigen und Notizen auf einem separaten Monitor behalten. Probetest, Systemanforderungen und Installation für Windows und Mac." />
+<title>PowerPoint- und PDF-Plugin für OBS Studio | PPTBridge SK</title>
+<meta name="description" content="Zeige Folien aus PowerPoint oder PDF in OBS und behalte deine Notizen auf einem eigenen Bildschirm. Sieh dir die 20-Sekunden-Demo und die Anforderungen für Windows und Mac an." />
 <meta name="keywords" content="OBS plugin, OBS Studio plugin, PowerPoint to OBS, PowerPoint in OBS, PDF to OBS, OBS PDF plugin, PDF presentation OBS, PDF viewer OBS, presenter view OBS, confidence monitor OBS, OBS slides, OSC, Companion, Stream Deck, livestream, webinar, conference, broadcast" />
 <meta name="author" content="Srdjan Kotarlic" />
 <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/de/" />
@@ -28,8 +28,8 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="PPTBridge SK" />
-<meta property="og:title" content="PPTBridge SK | OBS-Plugin für PowerPoint &amp; PDF mit Referentenansicht" />
-<meta property="og:description" content="Folien in OBS zeigen und Notizen auf einem separaten Monitor behalten. Probetest, Systemanforderungen und Installation für Windows und Mac." />
+<meta property="og:title" content="PowerPoint- und PDF-Plugin für OBS Studio | PPTBridge SK" />
+<meta property="og:description" content="Zeige Folien aus PowerPoint oder PDF in OBS und behalte deine Notizen auf einem eigenen Bildschirm. Sieh dir die 20-Sekunden-Demo und die Anforderungen für Windows und Mac an." />
 <meta property="og:url" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/de/" />
 <meta property="og:locale" content="de_DE" />
 <meta property="og:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
@@ -38,8 +38,8 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="PPTBridge SK | OBS-Plugin für PowerPoint &amp; PDF mit Referentenansicht" />
-<meta name="twitter:description" content="Folien in OBS zeigen und Notizen auf einem separaten Monitor behalten. Probetest, Systemanforderungen und Installation für Windows und Mac." />
+<meta name="twitter:title" content="PowerPoint- und PDF-Plugin für OBS Studio | PPTBridge SK" />
+<meta name="twitter:description" content="Zeige Folien aus PowerPoint oder PDF in OBS und behalte deine Notizen auf einem eigenen Bildschirm. Sieh dir die 20-Sekunden-Demo und die Anforderungen für Windows und Mac an." />
 <meta name="twitter:image" content="https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png" />
 
 <!-- JSON-LD: SoftwareApplication -->
@@ -53,12 +53,13 @@
   "description": "Open-Source-Plugin für OBS Studio: PDF-Präsentationen direkt in OBS und Live-PowerPoint. Für PDFs brauchen Sie unter Windows und macOS weder PowerPoint noch einen PDF-Reader. Saubere Ausgabe fürs Publikum, getrennte Vorschau mit aktueller und nächster Folie, Timer, Cues sowie Steuerung per Presenter, Companion oder OSC.",
   "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
   "downloadUrl": "https://srdjankotarlic.itch.io/pptbridge-sk",
-  "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/LICENSE",
+  "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE",
   "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png",
   "screenshot": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/workflow-overview.png",
   "author": {
     "@type": "Person",
     "name": "Srdjan Kotarlic",
+    "jobTitle": "Live Event Director",
     "url": "https://github.com/srdjankotarlic"
   },
   "offers": {
@@ -104,7 +105,7 @@
       "name": "Wie erhalte ich die offiziellen Installer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mit einem Kauf auf itch.io erhalten Sie die Installer für Windows x64 und Macs mit Apple Silicon. Den Downloadlink finden Sie in Ihrer Kaufbestätigung. Der Quellcode des nativen Plugins bleibt unter GPL-2.0-or-later verfügbar."
+        "text": "Ein Kauf auf itch.io umfasst die Installationsdateien für Windows x64 und Macs mit Apple Silicon. Den Downloadlink findest du im Kaufbeleg. Für das ursprüngliche Projekt gilt die MIT-Lizenz, für das native OBS-Plugin GPL-2.0-or-later."
       }
     },
     {
@@ -240,6 +241,10 @@
     section h2{font-size:26px}
   }
 </style>
+<style>.sk-author{max-width:64ch;margin:2.2rem auto;padding:1.2rem 0;border-top:1px solid currentColor;text-align:left;font:inherit}
+.sk-author h2{margin:0 0 .45rem;letter-spacing:-.025em;font:700 1.15rem/1.3 system-ui;color:inherit}
+.sk-author p{margin:0;font-size:1rem;line-height:1.55}.sk-author a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:740px){.sk-author{max-width:calc(100vw - 48px)}}#demo{scroll-margin-top:100px}</style>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -280,7 +285,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
   <div class="wrap">
     <h1>PDFs und PowerPoint direkt in OBS präsentieren</h1>
     <p class="sub">Zeigen Sie die Folien in OBS. Der Vortragende sieht die Notizen und die nächste Folie auf einem separaten Bildschirm. Für PPTX-Dateien benötigen Sie die Desktopversion von PowerPoint. PDFs lassen sich ohne Office anzeigen.</p>
-    <p class="byline" style="margin:10px 0 0;font-size:15px;opacity:.85">Von <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a>, unabhängiger Entwickler von Tools für Live-Produktionen</p>
+    <p class="byline" style="margin:10px 0 0;font-size:15px"><a href="../assets/pptbridge-demo-short.mp4">20-Sekunden-Demo für OBS ansehen (MP4)</a></p>
     <div class="badges">
       <span class="badge">PDFs ohne PowerPoint</span>
       <span class="badge">Open Source</span>
@@ -307,9 +312,9 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <div class="shot" id="demo">
       <video controls muted playsinline preload="metadata" poster="../assets/demo-preview.png" aria-label="Demo von PPTBridge SK: Referentenansicht und saubere Folienausgabe">
         <source src="../assets/pptbridge-demo-short.mp4" type="video/mp4" />
-        <a href="../assets/pptbridge-demo-full.mp4">Die komplette Demo von PPTBridge SK ansehen</a>.
+        <a href="../assets/pptbridge-demo-short.mp4">Kurze Demo von PPTBridge SK ansehen</a>.
       </video>
-      <p class="demo-note">20-Sekunden-Demo: links die Referentenansicht, rechts die saubere Programmausgabe. <a href="../assets/pptbridge-demo-full.mp4">Den kompletten 2,5-minütigen Ablauf ansehen</a>.</p>
+      <p class="demo-note"><a href="../assets/pptbridge-demo-short.mp4">20-Sekunden-Video öffnen</a> · Links siehst du die Referentenansicht, rechts das Bild fürs Publikum. <a href="../assets/pptbridge-demo-full.mp4">Gesamten Ablauf in 2,5 Minuten ansehen</a>.</p>
     </div>
   </div>
 </section>
@@ -355,7 +360,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 <section id="install">
   <div class="wrap">
     <h2>Installation</h2>
-    <p>Den Downloadlink finden Sie in Ihrer Kaufbestätigung von itch.io. <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=de_index_2">Kauf auf itch.io wiederfinden</a> · <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Frühere Käufe über GitHub</a></p>
+    <p>Den Downloadlink finden Sie in Ihrer Kaufbestätigung von itch.io. <a href="https://itch.io/docs/buying/already-bought?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=docs&amp;utm_content=index_2">Kauf auf itch.io wiederfinden</a> · <a href="https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1">Frühere Käufe über GitHub</a></p>
     <p class="lead">Beenden Sie zuerst OBS. Starten Sie OBS nach der Installation im normalen Modus (nicht im abgesicherten Modus), damit Plugins von Drittanbietern geladen werden, und fügen Sie dann <code>PPTBridge SK Slide</code> oder <code>PPTBridge SK Presenter</code> über das <code>+</code>-Menü unter Quellen hinzu.</p>
     <div class="os">
       <div class="card">
@@ -418,7 +423,8 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <h2>Häufige Fragen</h2>
     <details><summary>Kann ich ein PDF in OBS ohne PowerPoint präsentieren?</summary><p>Ja. Installieren Sie PPTBridge SK, fügen Sie die Quelle PPTBridge SK Slide hinzu und wählen Sie Ihr PDF. Die Seiten werden unter Windows und macOS direkt gerendert – ohne PowerPoint, PDF-Reader oder Bildschirmaufnahme. Fügen Sie Presenter mit demselben PDF hinzu, um aktuelle und nächste Seite, Timer und Cues zu sehen. <a href="../guides/de/pdf-slides-presenter-view-obs.html">Zur PDF-Anleitung</a>.</p></details>
     <details><summary>Enthalten PDF-Seiten Sprechernotizen oder Animationen?</summary><p>Bei der PDF-Wiedergabe werden statische Seiten angezeigt. Vorschau auf aktuelle und nächste Seite, Timer und Cues sind verfügbar, aber normale PDF-Exporte enthalten keine PowerPoint-Sprechernotizen und geben weder Animationen noch eingebettete Medien wieder. Verwenden Sie dafür die originale PowerPoint-Datei.</p></details>
-    <details open><summary>Wie erhalte ich die offiziellen Installer?</summary><p>Mit einem Kauf auf itch.io erhalten Sie die Installer für Windows x64 und Macs mit Apple Silicon. Den Downloadlink finden Sie in Ihrer Kaufbestätigung. Der Quellcode des nativen Plugins bleibt unter GPL-2.0-or-later verfügbar.</p></details>
+    <details open><summary>Welche Lizenz gilt für das OBS-Plugin?</summary><p>Für das ursprüngliche Projekt gilt die <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/LICENSE">MIT-Lizenz im Stammverzeichnis des Repositorys</a>. Das native OBS-Plugin im Ordner <code>native-plugin/</code> wird unter <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE">GPL-2.0-or-later</a> vertrieben. Du bezahlst für die fertigen Installationspakete.</p></details>
+    <details open><summary>Wie erhalte ich die offiziellen Installer?</summary><p>Ein Kauf auf itch.io umfasst die Installationsdateien für Windows x64 und Macs mit Apple Silicon. Den Downloadlink findest du im Kaufbeleg. Für das ursprüngliche Projekt gilt die MIT-Lizenz, für das native OBS-Plugin GPL-2.0-or-later.</p></details>
     <details><summary>Wie füge ich PowerPoint zu OBS hinzu?</summary><p>Installieren Sie das Plugin, fügen Sie eine Quelle <code>PPTBridge SK Slide</code> hinzu und wählen Sie Ihre <code>.pptx</code>-Datei. Für den Live-Modus mit Animationen und Videos öffnen Sie die Eigenschaften der Quelle und klicken auf <em>START - Open PowerPoint / Start Live Mode</em>. PDF-Präsentationen werden ohne PowerPoint direkt gerendert.</p></details>
     <details><summary>Wie installiere ich ein OBS-Plugin unter macOS?</summary><p>Laden Sie das ZIP für Apple Silicon herunter, entpacken Sie es und doppelklicken Sie auf <code>1-Install-PPTBridge-SK.command</code>. Falls macOS die Datei blockiert: Rechtsklick → Öffnen. Starten Sie OBS danach im normalen Modus, damit Plugins von Drittanbietern geladen werden.</p></details>
     <details><summary>Funktioniert es unter Windows?</summary><p>Ja. Windows 10/11 x64 ist eine stabile Plattform ab v0.5.10, mit kleinem ZIP und Installation per Doppelklick auf <code>INSTALL.cmd</code>. Benötigt wird OBS Studio 30 oder neuer; PowerPoint nur für PowerPoint-Dateien.</p></details>
@@ -426,6 +432,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
     <details><summary>Werden OSC und Companion unterstützt?</summary><p>Ja. Aktivieren Sie <em>Werkzeuge &gt; PPTBridge SK: Toggle Local OSC Control</em>. Das Plugin lauscht auf <code>127.0.0.1:57130</code> und akzeptiert next/previous/first/last/black/reload, mit OSC-Statusrückmeldung für Companion, QLab oder TouchDesigner.</p></details>
   </div>
 </section>
+<section class="sk-author" aria-label="Über den Entwickler"><h2>Von einem Live-Regisseur entwickelt</h2><p>Ich bin <a href="https://srdjankotarlic.github.io/" rel="author">Srdjan Kotarlic</a> und führe bei Live-Veranstaltungen Regie. Ich habe PPTBridge SK entwickelt, damit die Notizen am Rednerpult bleiben und das Publikum in OBS nur die Folien sieht.</p></section>
 </main>
 
 <footer>
