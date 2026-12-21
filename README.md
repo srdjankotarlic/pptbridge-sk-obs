@@ -4,7 +4,7 @@
 
 [Anleitung auf Deutsch – PowerPoint und PDF in OBS mit separater Referentenansicht präsentieren](https://srdjankotarlic.github.io/pptbridge-sk-obs/de/)
 
-By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
+By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director and software developer.
 
 Built for and used in real live-event production. PPTBridge SK is an independent third-party plugin and is not affiliated with the OBS Project.
 
@@ -245,7 +245,7 @@ The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjank
 
 For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/).
 
-Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/stagedeck) plays PowerPoint and PDF fullscreen on projectors, with PowerPoint Presenter View on a separate monitor. The source is open. [Get the official installers on itch.io](https://srdjankotarlic.itch.io/stagedeck?utm_source=github&utm_medium=referral&utm_campaign=stagedeck&utm_content=pptbridge_readme) for a regular price of $9.95.
+Not presenting through OBS? [StageDeck](https://github.com/srdjankotarlic/stagedeck) plays PowerPoint and PDF fullscreen on projectors, with PowerPoint Presenter View on a separate monitor. The source is open. [Get the official installers on itch.io](https://srdjankotarlic.itch.io/stagedeck?utm_source=github&utm_medium=referral&utm_campaign=stagedeck&utm_content=pptbridge_readme) to run up to 3 presentations per event free or up to 32 with StageDeck Pro ($19.95 once).
 
 ## License
 
