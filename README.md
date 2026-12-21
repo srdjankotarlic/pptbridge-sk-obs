@@ -12,7 +12,11 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 
 [Try the free two-slide speaker notes check](https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/) with your current OBS setup. Record both slides and play the recording back to check what the audience sees.
 
-Official installers for Windows x64 and Apple silicon Mac · **[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583)** · or [itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)
+**Official installers for Windows x64 and Apple silicon Mac**
+
+1. **[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583)** — use your personal GitHub account. Your download invitation may take some time to arrive.
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)** — get your files as soon as payment is confirmed. No GitHub account or invitation needed.
+3. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) — another option if neither checkout works for you.
 
 The source code is public. PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/pptbridge-demo-short.mp4)
 
@@ -45,8 +49,11 @@ PDF playback displays static pages. Use the original PowerPoint deck for live an
 
 ## Download and Install
 
-1. **[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583)** — use a personal GitHub account. Accept the private repository invitation, then [open your downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/latest).
-2. **[itch.io](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=install)** — no GitHub account needed. Use the download link in your receipt.
+Choose one option. If you already paid, use your original purchase link or invitation.
+
+1. **[GitHub Sponsors](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583)** — wait for the invitation and accept it with the personal account you used to pay. Then [open your downloads](https://github.com/protimer-downloads/pptbridge-installers/releases/latest).
+2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=install)** — download on the confirmation page immediately after payment or use the link in your receipt.
+3. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) — if you use this alternative, keep the download link in your receipt.
 
 | Platform | Installer | Status |
 | --- | --- | --- |
