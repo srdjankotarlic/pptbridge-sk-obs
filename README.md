@@ -8,7 +8,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director
 
 Built for and used in real live-event production. PPTBridge SK is an independent third-party plugin and is not affiliated with the OBS Project.
 
-[![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
+[![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
 
 [Try the free two-slide speaker notes check](https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/) with your current OBS setup. Record both slides and play the recording back to check what the audience sees.
 
@@ -224,7 +224,7 @@ Use [GitHub Discussions](https://github.com/srdjankotarlic/pptbridge-sk-obs/disc
 
 ## Releases
 
-The current stable releases are **[v0.5.13 for Apple Silicon](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install)** and **[v0.5.10 for Windows x64](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install)**. Choose the ZIP that matches your operating system.
+The current stable releases are **[v0.5.13 for Apple Silicon](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers)** and **[v0.5.10 for Windows x64](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers)**. Choose the ZIP that matches your operating system.
 
 See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
