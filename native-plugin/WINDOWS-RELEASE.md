@@ -6,7 +6,7 @@ This stable Windows release hardens the existing live PowerPoint and native PDF 
 
 ## Download
 
-Download `pptbridge-obs-windows-x64-v0.5.10.zip`, extract it, close OBS, and double-click `INSTALL.cmd`.
+[Get the Windows installer](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers), download the v0.5.10 ZIP, extract it, close OBS, and double-click `INSTALL.cmd`.
 
 The ZIP contains only:
 

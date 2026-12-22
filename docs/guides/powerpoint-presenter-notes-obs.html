@@ -20,6 +20,7 @@
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="stylesheet" href="guide.css" />
   <link rel="stylesheet" href="../checkout.css" />
+  <script defer src="../checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -42,9 +43,16 @@
   <div class="eyebrow">OBS presentation workflow</div>
   <h1>Use PowerPoint in OBS without showing presenter notes</h1>
   <p class="lede">The reliable layout is two OBS sources tied to the same deck: one clean source for Program and one confidence view for the speaker.</p>
+  <p class="install-label">Get the official PPTBridge SK installers for Windows x64 and Apple Silicon Mac</p>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once<small>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Instant download after payment</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Download from the link in your receipt</small></a>
+  </div>
+  <p class="demo-link" id="demo"><a href="../assets/pptbridge-demo-short.mp4">Watch the 20-second OBS demo (MP4)</a></p>
   <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
   <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Try the free two-slide notes check</a> with your current OBS setup. Record both slides and check the playback for speaker notes.</p>
-  <img class="shot" src="../assets/workflow-overview.png" alt="PPTBridge workflow with a clean Slide source and a separate Presenter source" width="1350" height="1350" />
+  <img loading="lazy" class="shot" src="../assets/workflow-overview.png" alt="PPTBridge workflow with a clean Slide source and a separate Presenter source" width="1350" height="1350" />
   <h2>Why normal capture gets awkward</h2>
   <p>Capturing the PowerPoint desktop or Presenter View can expose the cursor, window chrome, notifications, or speaker notes. It also makes OBS depend on which display and window PowerPoint currently owns.</p>
   <p>PPTBridge adds both outputs as native OBS sources. The audience never sees the Presenter source unless you deliberately put it in Program.</p>
@@ -66,13 +74,9 @@
     <li>Check notes and builds in the exact presentation file you will use.</li>
     <li>Save the OBS scene collection after the rehearsal.</li>
   </ul>
-  <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once<small>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io<small>Instant download after payment</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Download from the link in your receipt</small></a>
-  </div>
   <div><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Open the quickstart</a></div>
   <div class="next"><strong>Next:</strong> <a href="companion-stream-deck-powerpoint-obs.html">Control the same deck from Bitfocus Companion or Stream Deck</a>.</div>
+  <p class="install-return"><a href="#buy-installers">Get the official installers</a></p>
 </article></main>
 <footer><div class="wrap"><a href="./">All PPTBridge guides</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Report an issue</a></div></footer>
 </body>

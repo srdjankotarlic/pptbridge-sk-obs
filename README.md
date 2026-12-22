@@ -18,9 +18,11 @@ Built for and used in real live-event production. PPTBridge SK is an independent
 2. **[itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=readme)** — get your files as soon as payment is confirmed. No GitHub account or invitation needed.
 3. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) — another option if neither checkout works for you.
 
-The source code is public. PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/pptbridge-demo-short.mp4)
+You pay for the official prebuilt installers. The [native OBS plugin](native-plugin/LICENSE) is GPL-2.0-or-later. The repository also contains [MIT-licensed code](LICENSE). You can [build from source](BUILDING.md) for free.
 
-[![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/pptbridge-demo-short.mp4)
+PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+
+[![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 ## Why I charge for the official installers
 
@@ -182,7 +184,7 @@ Live animation and embedded video remain in `PPTBridge SK Slide`; Presenter stay
 
 | Requirement | Apple Silicon stable | Intel Mac v0.5.14 | Windows stable |
 | --- | --- | --- | --- |
-| OS | macOS 12+ | macOS 12+ | Windows 10/11 x64 |
+| OS requirements | macOS 12+ | macOS 12 build target, see test scope below | Windows 10/11 x64 |
 | OBS Studio | 30+ | Intel OBS 32.0.2 or 33.0.1 tested | 30+ |
 | PowerPoint | Required for live `.pptx` | Required for live `.pptx` | Required for PowerPoint files; not for PDF |
 | PDF decks | Supported without PowerPoint | Supported without PowerPoint | Supported without PowerPoint |
@@ -251,7 +253,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
 The PPTBridge SK source remains open. A [GitHub star](https://github.com/srdjankotarlic/pptbridge-sk-obs), a real-world test report, or sharing it with another AV operator helps the project grow.
 
-For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the official ProTimer installers](https://srdjankotarlic.github.io/protimer/).
+For speaker timing alongside presentation playback, use ProTimer to send a speaker countdown to stage displays or OBS. [Get the standalone ProTimer app](https://srdjankotarlic.github.io/protimer/).
 
 For a projector setup without OBS, [StageDeck](https://github.com/srdjankotarlic/stagedeck) plays PowerPoint decks and PDFs full screen with a separate Presenter View. Free supports three files per event. Pro supports 32.
 

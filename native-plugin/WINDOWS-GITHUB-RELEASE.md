@@ -6,12 +6,9 @@ The v0.5.10 Windows release hardens live PowerPoint, native PDF, cache recovery,
 
 ## Downloads
 
-- **[Download Windows x64 v0.5.10](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip)**
-- [Windows SHA-256 checksum](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.10/pptbridge-obs-windows-x64-v0.5.10.zip.sha256)
-- **[Download macOS Apple Silicon v0.5.12](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.5.12/pptbridge-obs-macos-apple-silicon.zip)**
+[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583) requires a personal account. The invitation can take time. [itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=windows_release) gives you the installer immediately after payment. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) sends a receipt link.
 
-Windows and Apple Silicon use separate stable release tags. Intel Mac remains a
-[v0.4.4 beta download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/download/v0.4.4/pptbridge-obs-macos-intel.zip).
+[Open your existing downloads](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install) for Windows x64 v0.5.10 or Apple Silicon v0.5.13. The separate Intel Mac v0.5.14 package is unavailable on itch.io. [Check the Intel test results](https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md) before purchase.
 
 ## Highlights
 
@@ -48,4 +45,4 @@ The Windows release was validated in real OBS Studio 32.1.2 on Windows 11 x64. T
 
 PDF pages use the built-in Windows PDF engine. Password-protected PDFs are not supported. The DLL and installer are not code-signed yet, so Windows may ask for confirmation. Rehearse every production deck on the exact show computer before the event.
 
-Windows x64 is stable on `v0.5.10`. macOS Apple Silicon is stable on `v0.5.12` and uses its separate download.
+Windows x64 is stable on `v0.5.10`. macOS Apple Silicon is stable on `v0.5.13` and uses its separate download.

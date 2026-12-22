@@ -323,8 +323,8 @@ def card_download(path):
         line_gap=12,
     )
     rounded(draw, (78, 592, W - 78, 836), fill=(9, 14, 24, 220), outline=(83, 212, 190, 110), width=2, radius=34)
-    draw.text((112, 634), "Latest release", font=LABEL, fill=MUTED)
-    release_url = "srdjankotarlic.github.io/protimer/download/"
+    draw.text((112, 634), "Installer options", font=LABEL, fill=MUTED)
+    release_url = "srdjankotarlic.github.io/pptbridge-sk-obs/"
     text_block(draw, 112, 688, release_url, MONO, WHITE, W - 240, line_gap=12)
 
     features = [

@@ -2,7 +2,9 @@
 
 ## Which download should I use?
 
-Use the Windows x64 ZIP for Windows 10/11. Use the Apple Silicon ZIP for M-series Macs. Use the Intel ZIP only for older Macs where `About This Mac` says `Processor: Intel`.
+Use the Windows x64 ZIP for Windows 10/11. Use the Apple Silicon ZIP for M-series Macs. Use the Intel ZIP only for older Macs where `About This Mac` says `Processor: Intel`. The Intel installer is not on itch.io. Review [Intel test coverage](qa/INTEL-MACOS-V0514-QA.md) before purchase.
+
+[Get the official installers](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) or [open your existing downloads](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install).
 
 ## Is Windows supported?
 

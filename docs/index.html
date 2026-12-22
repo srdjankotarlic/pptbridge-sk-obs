@@ -46,6 +46,7 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "inLanguage": "en",
   "name": "PPTBridge SK",
   "operatingSystem": "macOS, Windows",
   "applicationCategory": "MultimediaApplication",
@@ -82,6 +83,7 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "en",
   "mainEntity": [
     {
       "@type": "Question",
@@ -239,6 +241,7 @@
   }
 </style>
 <link rel="stylesheet" href="checkout.css" />
+  <script defer src="checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -279,11 +282,11 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 </header>
 
 <main>
-<section class="hero" style="border-top:none">
+<section class="hero" id="pptbridge-sk" style="border-top:none">
   <div class="wrap">
     <h1>Present PDFs and PowerPoint directly in OBS</h1>
     <p class="sub">Show slides in OBS while the speaker sees notes and the next slide on a separate screen. PPTX files require desktop PowerPoint. PDFs work without Office.</p>
-    <p class="byline" style="margin:10px 0 0;font-size:15px"><a href="assets/pptbridge-demo-short.mp4">Watch the 20-second OBS demo (MP4)</a></p>
+    <p class="byline" style="margin:10px 0 0;font-size:15px"><a href="#demo">Watch the 20-second OBS demo (MP4)</a></p>
     <div class="badges">
       <span class="badge">PDFs without PowerPoint</span>
       <span class="badge">Open source</span>
@@ -291,28 +294,20 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
       <span class="badge">Windows x64 — stable</span>
       <span class="badge">OBS Studio 30+</span>
     </div>
-    <p class="support-note"><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Try the free two-slide notes check</a> with your current OBS setup.</p>
+    <p class="support-note" id="rehearse"><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Try the free two-slide notes check</a> with your current OBS setup.</p>
     <div class="checkout" id="buy-installers">
       <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once<small>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</small></a>
       <a class="btn ghost" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=home">itch.io<small>Instant download after payment</small>
-        <p id="winter-sale-2026" hidden><strong>Save 30% on itch.io through 5 January 2027.</strong></p>
+        <p id="winter-sale-2026" hidden><strong>$1.40 until 5 January 2027, 18:00 UTC</strong></p>
       </a>
       <a class="btn ghost" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Download from the link in your receipt</small></a>
     </div>
-    <script>
-      if (Date.now() < Date.parse("2027-01-05T18:00:00Z")) {
-        document.getElementById("winter-sale-2026").hidden = false;
-        const purchaseLink = document.getElementById("buy-itch");
-        const saleUrl = new URL(purchaseLink.href);
-        saleUrl.searchParams.set("utm_campaign", "winter_sale_2026");
-        purchaseLink.href = saleUrl.href;
-      }
-    </script>
-    <div class="support-note">Windows x64 and Apple Silicon Mac only (no Intel Mac installer)</div>
+    <div class="support-note">The itch.io download includes Windows x64 and Apple Silicon Mac. It does not include Intel Mac.</div>
     <p class="support-note"><a href="#why-paid">Why pay for installers?</a></p>
     <p class="support-note"><a href="guides/pdf-slides-presenter-view-obs.html">Set up a PDF in OBS</a> · <a href="#install">Already bought it?</a></p>
     <div class="shot" id="demo">
-      <video controls muted playsinline preload="metadata" poster="assets/demo-preview.png" aria-label="PPTBridge SK presenter view and clean slide output demo">
+      <a class="demo-buy" href="#buy-installers">Get the official installers</a>
+      <video width="1280" height="720" controls muted playsinline preload="metadata" poster="assets/demo-preview.png" aria-label="PPTBridge SK presenter view and clean slide output demo">
         <source src="assets/pptbridge-demo-short.mp4" type="video/mp4" />
         <a href="assets/pptbridge-demo-short.mp4">Watch the short PPTBridge SK demo</a>.
       </video>
@@ -374,7 +369,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
           <li>Let it copy the plugin and open OBS.</li>
           <li>Add <code>PPTBridge SK Slide</code> / <code>PPTBridge SK Presenter</code>.</li>
         </ol>
-        <p>There is no installer for Intel Macs. Read the <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md">Intel requirements and test coverage</a>.</p>
+        <p>The separate Intel Mac build v0.5.14 has limited test coverage. It is not on itch.io. Check the <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md">Intel requirements and remaining tests</a> before buying.</p>
       </div>
       <div class="card">
         <h3>Windows <span class="pill stable">x64 · stable</span></h3>
@@ -440,7 +435,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 <footer>
   <div class="wrap">
     <p>PPTBridge SK for OBS — built by <a href="https://github.com/srdjankotarlic">Srdjan Kotarlic</a> for real live-production work.<br />
-    <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">Source on GitHub</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Report an issue</a></p>
+    <a id="skdesk" href="https://srdjankotarlic.github.io/#tools">All tools</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">Source on GitHub</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Report an issue</a></p>
   </div>
 </footer>
 

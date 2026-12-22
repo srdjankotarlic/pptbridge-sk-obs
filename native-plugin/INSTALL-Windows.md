@@ -2,7 +2,9 @@
 
 ## Download
 
-Download and extract only:
+[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583) requires a personal account. The invitation can take time. [itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=windows_install) gives you the installer immediately after payment. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) sends a receipt link.
+
+When using the GitHub installer release, download and extract only:
 
 `pptbridge-obs-windows-x64-v0.5.10.zip`
 

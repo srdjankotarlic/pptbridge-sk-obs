@@ -77,11 +77,30 @@ footer a { color: var(--muted); }
 
 @media (max-width: 680px) {
   body { font-size: 16px; }
-  .site-header nav a:not(:last-child) { display: none; }
+  .site-header nav > a:not(:last-child) { display: none; }
   main { padding-top: 38px; }
   h1 { font-size: 32px; overflow-wrap: anywhere; }
   .lede { font-size: 18px; }
   .guide-grid { grid-template-columns: 1fr; }
   .cta-row { flex-direction: column; }
   .btn { text-align: center; }
+}
+
+.install-label { margin: 0 0 8px; font-weight: 600; }
+.install-label + .checkout { margin-top: 8px; }
+.quick-demo {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 18px;
+  align-items: center;
+  margin: 18px 0;
+}
+.quick-demo video { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.quick-demo p { margin: 0 0 8px; }
+.demo-link { font-weight: 600; }
+@media (max-width: 680px) {
+  .quick-demo { grid-template-columns: 1fr; gap: 10px; }
+  .site-header code, article, .guide-grid { overflow-wrap: anywhere; }
+  .lede { margin-bottom: 14px; }
+  .install-label, .quick-demo { font-size: 15px; }
 }

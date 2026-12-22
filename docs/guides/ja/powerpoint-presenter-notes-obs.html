@@ -20,6 +20,7 @@
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
   <link rel="stylesheet" href="../../checkout.css" />
+  <script defer src="../../checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -42,9 +43,16 @@
   <div class="eyebrow">OBS のプレゼンワークフロー</div>
   <h1>発表者ノートを見せずに OBS で PowerPoint を使う方法</h1>
   <p class="lede">確実な構成は、同じ資料に対する 2 つの OBS ソースです。プログラム用のクリーンなソースと、発表者用のコンフィデンスビューです。</p>
+  <p class="install-label">Windows x64 と Apple シリコン搭載 Mac 用の PPTBridge SK 公式インストーラー</p>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2（買い切り）<small>GitHub の個人アカウントをご利用ください。非公開リポジトリへの招待が届くまで時間がかかる場合があります。</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>支払い後すぐにダウンロード可能</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>購入確認メールのリンクからダウンロード</small></a>
+  </div>
+  <p class="demo-link" id="demo"><a href="../../assets/pptbridge-demo-short.mp4">OBS のデモを見る（20 秒、MP4）</a></p>
   <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
   <p>今の OBS の設定で発表者ノートが映り込まないか、<a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">2 枚のスライドで無料チェック</a>をお試しください。スライドを 2 枚とも録画し、再生して発表者ノートが映っていないか確認します。</p>
-  <img class="shot" src="../../assets/workflow-overview.png" alt="クリーンな Slide ソースと別の Presenter ソースを使う PPTBridge のワークフロー" width="1350" height="1350" />
+  <img loading="lazy" class="shot" src="../../assets/workflow-overview.png" alt="クリーンな Slide ソースと別の Presenter ソースを使う PPTBridge のワークフロー" width="1350" height="1350" />
   <h2>通常のキャプチャが面倒になる理由</h2>
   <p>PowerPoint のデスクトップや発表者ツールをキャプチャすると、カーソル、ウィンドウ枠、通知、発表者ノートが映ることがあります。さらに OBS は、PowerPoint がその時どの画面とウィンドウを使っているかに左右されます。</p>
   <p>PPTBridge は両方の出力を OBS のネイティブソースとして追加します。意図してプログラムに出さない限り、観客が Presenter ソースを見ることはありません。</p>
@@ -66,13 +74,9 @@
     <li>本番で使うファイルそのものでノートとアニメーションを確認します。</li>
     <li>リハーサル後に OBS のシーンコレクションを保存します。</li>
   </ul>
-  <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2（買い切り）<small>GitHub の個人アカウントをご利用ください。非公開リポジトリへの招待が届くまで時間がかかる場合があります。</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io<small>支払い後すぐにダウンロード可能</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>購入確認メールのリンクからダウンロード</small></a>
-  </div>
   <div><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">クイックスタートを開く</a></div>
   <div class="next"><strong>次は：</strong> <a href="companion-stream-deck-powerpoint-obs.html">同じ資料を Bitfocus Companion や Stream Deck で操作</a>.</div>
+  <p class="install-return"><a href="#buy-installers">公式インストーラーを入手</a></p>
 </article></main>
 <footer><div class="wrap"><a href="./">PPTBridge のガイド一覧</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">問題を報告する</a></div></footer>
 </body>

@@ -20,6 +20,7 @@
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
   <link rel="stylesheet" href="../../checkout.css" />
+  <script defer src="../../checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -42,9 +43,16 @@
   <div class="eyebrow">Flux de présentation OBS</div>
   <h1>Comment utiliser PowerPoint dans OBS sans afficher les notes de l’orateur</h1>
   <p class="lede">La configuration fiable, ce sont deux sources OBS pour le même diaporama : une source propre pour le programme et une vue confidence pour l’orateur.</p>
+  <p class="install-label">Programmes d’installation officiels de PPTBridge SK pour Windows x64 et Mac avec puce Apple</p>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · paiement unique de $2<small>Utilisez un compte GitHub personnel. L’invitation au dépôt privé peut prendre un peu de temps.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Téléchargement immédiat après paiement</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Téléchargement via le lien sur votre reçu</small></a>
+  </div>
+  <p class="demo-link" id="demo"><a href="../../assets/pptbridge-demo-short.mp4">Voir la démo OBS de 20 secondes (MP4)</a></p>
   <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
   <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Faites le test gratuit avec deux diapositives</a> pour vérifier que vos notes restent privées avec votre configuration actuelle d’OBS. Enregistrez les deux diapositives et regardez la vidéo pour vérifier si les notes apparaissent.</p>
-  <img class="shot" src="../../assets/workflow-overview.png" alt="Flux PPTBridge avec une source Slide propre et une source Presenter séparée" width="1350" height="1350" />
+  <img loading="lazy" class="shot" src="../../assets/workflow-overview.png" alt="Flux PPTBridge avec une source Slide propre et une source Presenter séparée" width="1350" height="1350" />
   <h2>Pourquoi la capture classique devient compliquée</h2>
   <p>Si vous capturez le bureau PowerPoint ou le mode Présentateur, le curseur, les bords de fenêtre, les notifications ou les notes de l’orateur peuvent apparaître. OBS dépend aussi de l’écran et de la fenêtre que PowerPoint occupe à ce moment-là.</p>
   <p>PPTBridge ajoute les deux sorties comme sources OBS natives. Le public ne voit jamais la source Presenter, sauf si vous la mettez volontairement au programme.</p>
@@ -66,13 +74,9 @@
     <li>Vérifiez les notes et les animations dans le fichier exact que vous utiliserez.</li>
     <li>Enregistrez la collection de scènes OBS après la répétition.</li>
   </ul>
-  <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · paiement unique de $2<small>Utilisez un compte GitHub personnel. L’invitation au dépôt privé peut prendre un peu de temps.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io<small>Téléchargement immédiat après paiement</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Téléchargement via le lien sur votre reçu</small></a>
-  </div>
   <div><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Ouvrir le démarrage rapide</a></div>
   <div class="next"><strong>Ensuite :</strong> <a href="companion-stream-deck-powerpoint-obs.html">Contrôlez le même diaporama avec Bitfocus Companion ou Stream Deck</a>.</div>
+  <p class="install-return"><a href="#buy-installers">Obtenir les programmes d’installation officiels</a></p>
 </article></main>
 <footer><div class="wrap"><a href="./">Tous les guides PPTBridge</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Signaler un problème</a></div></footer>
 </body>

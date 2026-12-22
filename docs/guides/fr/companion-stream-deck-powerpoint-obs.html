@@ -20,6 +20,7 @@
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
   <link rel="stylesheet" href="../../checkout.css" />
+  <script defer src="../../checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -42,6 +43,13 @@
   <div class="eyebrow">Contrôle de l’événement</div>
   <h1>Contrôler PowerPoint dans OBS avec Companion et Stream Deck</h1>
   <p class="lede">PPTBridge inclut un contrôle OSC local pour que les commandes de diapositives ne dépendent pas du focus clavier et que l’opérateur voie l’état du diaporama.</p>
+  <p class="install-label">Programmes d’installation officiels de PPTBridge SK pour Windows x64 et Mac avec puce Apple</p>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · paiement unique de $2<small>Utilisez un compte GitHub personnel. L’invitation au dépôt privé peut prendre un peu de temps.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_companion_stream_deck_powerpoint_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Téléchargement immédiat après paiement</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Téléchargement via le lien sur votre reçu</small></a>
+  </div>
+  <p class="demo-link" id="demo"><a href="../../assets/pptbridge-demo-short.mp4">Voir la démo OBS de 20 secondes (MP4)</a></p>
   <div class="meta"><span>Bitfocus Companion</span><span>Generic OSC</span><span>Ordinateur local</span></div>
   <h2>1. Activer l’OSC de PPTBridge</h2>
   <ol>
@@ -66,13 +74,9 @@
   <ul><li>PREV et NEXT comme plus gros boutons.</li><li>FIRST, LAST, BLACK et RELOAD comme actions secondaires protégées.</li><li>Diapositive actuelle et nombre de diapositives dans le texte du bouton.</li><li>Indicateurs en direct, chargement et erreur là où l’opérateur les voit sans ouvrir les propriétés OBS.</li></ul>
   <h2>Tester avant le jour J</h2>
   <ol><li>Mettez la scène prévue au programme d’OBS.</li><li>Appuyez sur suivant dans Companion et vérifiez que seul ce diaporama avance.</li><li>Passez à une deuxième scène programme et refaites le test.</li><li>Quittez le mode en direct ou choisissez un instant un mauvais chemin, et vérifiez que votre page d’état l’affiche clairement.</li></ol>
-  <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · paiement unique de $2<small>Utilisez un compte GitHub personnel. L’invitation au dépôt privé peut prendre un peu de temps.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_companion_stream_deck_powerpoint_obs">itch.io<small>Téléchargement immédiat après paiement</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Téléchargement via le lien sur votre reçu</small></a>
-  </div>
   <div><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/COMPANION-CONTROL.md">Guide complet Companion/OSC</a></div>
   <div class="next"><strong>Ensuite :</strong> <a href="powerpoint-obs-without-display-capture.html">Créer un flux PowerPoint sans capture d’écran</a>.</div>
+  <p class="install-return"><a href="#buy-installers">Obtenir les programmes d’installation officiels</a></p>
 </article></main>
 <footer><div class="wrap"><a href="./">Tous les guides PPTBridge</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">Questions de configuration</a></div></footer>
 </body>

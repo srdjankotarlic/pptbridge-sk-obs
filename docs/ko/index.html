@@ -47,12 +47,13 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "inLanguage": "ko",
   "name": "PPTBridge SK",
   "operatingSystem": "macOS, Windows",
   "applicationCategory": "MultimediaApplication",
   "description": "OBS Studio용 오픈 소스 플러그인. PDF 프레젠테이션을 OBS에서 바로 진행하고, PowerPoint 라이브 송출도 지원합니다. Windows와 macOS에서 PDF를 띄울 때 PowerPoint나 PDF 뷰어가 필요 없습니다. 관객용 깨끗한 출력, 현재·다음 슬라이드를 보여 주는 발표자용 미리보기, 타이머, 큐, 프레젠터 리모컨·Companion·OSC 제어를 지원합니다.",
-  "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/",
-  "downloadUrl": "https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers",
+  "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/",
+  "downloadUrl": "https://srdjankotarlic.github.io/pptbridge-sk-obs/ko/#buy-installers",
   "license": "https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/LICENSE",
   "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png",
   "screenshot": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/workflow-overview.png",
@@ -83,6 +84,7 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "inLanguage": "ko",
   "mainEntity": [
     {
       "@type": "Question",
@@ -240,6 +242,7 @@
   }
 </style>
 <link rel="stylesheet" href="../checkout.css" />
+  <script defer src="../checkout.js"></script>
 <style>.sk-author{max-width:64ch;margin:2.2rem auto;padding:1.2rem 0;border-top:1px solid currentColor;text-align:left;font:inherit}
 .sk-author h2{margin:0 0 .45rem;letter-spacing:-.025em;font:700 1.15rem/1.3 system-ui;color:inherit}
 .sk-author p{margin:0;font-size:1rem;line-height:1.55}.sk-author a{color:inherit;text-decoration:underline;text-underline-offset:.2em}
@@ -280,11 +283,11 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 </header>
 
 <main>
-<section class="hero" style="border-top:none">
+<section class="hero" id="pptbridge-sk" style="border-top:none">
   <div class="wrap">
     <h1>PDF와 PowerPoint를 OBS에서 바로 발표하세요</h1>
     <p class="sub">OBS에 슬라이드를 띄우면 발표자는 별도 화면에서 발표자 노트와 다음 슬라이드를 볼 수 있습니다. PPTX 파일을 열려면 데스크톱용 PowerPoint가 필요합니다. PDF는 Office 없이도 표시할 수 있습니다.</p>
-    <p class="byline" style="margin:10px 0 0;font-size:15px"><a href="../assets/pptbridge-demo-short.mp4">20초 OBS 데모 보기(MP4)</a></p>
+    <p class="byline" style="margin:10px 0 0;font-size:15px"><a href="#demo">20초 OBS 데모 보기(MP4)</a></p>
     <div class="badges">
       <span class="badge">PowerPoint 없이 PDF</span>
       <span class="badge">오픈 소스</span>
@@ -292,28 +295,20 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
       <span class="badge">Windows x64 · 안정 버전</span>
       <span class="badge">OBS Studio 30+</span>
     </div>
-    <p class="support-note">현재 OBS 설정에서 발표자 노트가 시청자에게 보이는지 <a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">슬라이드 두 장으로 무료로 확인해 보세요</a>.</p>
+    <p class="support-note" id="rehearse">현재 OBS 설정에서 발표자 노트가 시청자에게 보이는지 <a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">슬라이드 두 장으로 무료로 확인해 보세요</a>.</p>
     <div class="checkout" id="buy-installers">
       <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 일시불<small>개인 GitHub 계정을 사용하세요. 비공개 저장소 초대가 도착하기까지 시간이 걸릴 수 있습니다.</small></a>
       <a class="btn ghost" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=home">itch.io<small>결제 후 즉시 다운로드</small>
-        <p id="winter-sale-2026" hidden><strong>2027년 1월 5일까지 itch.io에서 30% 할인됩니다.</strong></p>
+        <p id="winter-sale-2026" hidden><strong>$1.40 (2027년 1월 5일 18:00 UTC까지)</strong></p>
       </a>
       <a class="btn ghost" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>영수증의 링크에서 다운로드</small></a>
     </div>
-    <script>
-      if (Date.now() < Date.parse("2027-01-05T18:00:00Z")) {
-        document.getElementById("winter-sale-2026").hidden = false;
-        const purchaseLink = document.getElementById("buy-itch");
-        const saleUrl = new URL(purchaseLink.href);
-        saleUrl.searchParams.set("utm_campaign", "winter_sale_2026");
-        purchaseLink.href = saleUrl.href;
-      }
-    </script>
-    <div class="support-note">Windows x64 및 Apple Silicon Mac 전용 (Intel Mac용 설치 파일 없음)</div>
+    <div class="support-note">itch.io 다운로드에는 Windows x64 버전과 Apple Silicon Mac 버전이 포함됩니다. Intel Mac 버전은 포함되지 않습니다.</div>
     <p class="support-note"><a href="#why-paid">설치 파일이 유료인 이유는 무엇인가요?</a></p>
     <p class="support-note"><a href="../guides/ko/pdf-slides-presenter-view-obs.html">OBS에서 PDF 설정하기</a> · <a href="#install">이미 구매하셨나요?</a></p>
     <div class="shot" id="demo">
-      <video controls muted playsinline preload="metadata" poster="../assets/demo-preview.png" aria-label="PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력">
+      <a class="demo-buy" href="#buy-installers">공식 설치 파일 받기</a>
+      <video width="1280" height="720" controls muted playsinline preload="metadata" poster="../assets/demo-preview.png" aria-label="PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력">
         <source src="../assets/pptbridge-demo-short.mp4" type="video/mp4" />
         <a href="../assets/pptbridge-demo-short.mp4">PPTBridge SK 짧은 데모 보기</a>.
       </video>
@@ -375,7 +370,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
           <li>플러그인 복사와 OBS 실행이 끝날 때까지 기다립니다.</li>
           <li><code>PPTBridge SK Slide</code> / <code>PPTBridge SK Presenter</code>를 추가합니다.</li>
         </ol>
-        <p>Intel Mac용 설치 파일은 없습니다. <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md">Intel Mac 시스템 요구 사항과 테스트 범위</a>를 확인하세요.</p>
+        <p>별도 Intel Mac 빌드 v0.5.14은 일부만 테스트되었으며 itch.io에서는 제공하지 않습니다. 구매 전에 <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/INTEL-MACOS-V0514-QA.md">Intel 요구 사항과 아직 테스트하지 않은 항목</a>을 확인하세요.</p>
       </div>
       <div class="card">
         <h3>Windows <span class="pill stable">x64 · 안정 버전</span></h3>
@@ -440,7 +435,7 @@ header.site .i18n-lang{flex-shrink:0;margin-left:8px}
 
 <footer>
   <div class="wrap">
-    <p><a href="https://github.com/srdjankotarlic">Srdjan Kotarlic</a>이 라이브 제작 현장을 위해 OBS용 PPTBridge SK를 개발했습니다.<br /> <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub 소스 코드</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">문제 신고</a></p>
+    <p><a href="https://github.com/srdjankotarlic">Srdjan Kotarlic</a>이 라이브 제작 현장을 위해 OBS용 PPTBridge SK를 개발했습니다.<br /> <a id="skdesk" href="https://srdjankotarlic.github.io/#tools">모든 도구</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub 소스 코드</a> · <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">문제 신고</a></p>
   </div>
 </footer>
 

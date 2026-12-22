@@ -21,6 +21,7 @@
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
   <link rel="stylesheet" href="../../checkout.css" />
+  <script defer src="../../checkout.js"></script>
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="PPTBridge SK" />
   <meta property="og:title" content="Come presentare PDF in OBS senza PowerPoint" />
@@ -36,10 +37,11 @@
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
+  "inLanguage": "it",
   "headline": "Come presentare PDF in OBS senza PowerPoint",
   "description": "Come aprire slide PDF direttamente in OBS, con uscita pulita per il pubblico e una vista relatore separata.",
   "datePublished": "2026-08-28",
-  "dateModified": "2026-09-12",
+  "dateModified": "2026-12-22",
   "author": {
     "@type": "Person",
     "name": "Srdjan Kotarlic"
@@ -48,7 +50,7 @@
     "@type": "Person",
     "name": "Srdjan Kotarlic"
   },
-  "mainEntityOfPage": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html",
+  "mainEntityOfPage": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/it/pdf-slides-presenter-view-obs.html",
   "image": "https://srdjankotarlic.github.io/pptbridge-sk-obs/assets/og-image.png"
 }
 </script>
@@ -74,6 +76,21 @@
   <div class="eyebrow">Plugin PDF open source per OBS · Windows + macOS</div>
   <h1>Come presentare PDF in OBS senza PowerPoint</h1>
   <p class="lede">Hai già le slide in PDF? Apri il file direttamente in PPTBridge SK. Il renderer PDF integrato porta pagine pulite in OBS senza PowerPoint, senza un altro lettore PDF e senza cattura dello schermo. Se vuoi, aggiungi una vista relatore per vedere pagina attuale, pagina successiva, timer e lista dei cue mentre il pubblico vede solo la presentazione.</p>
+  <p class="install-label">Programmi di installazione ufficiali di PPTBridge SK per Windows x64 e Mac con chip Apple</p>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 una tantum<small>Usa un account GitHub personale. L’invito al repository privato potrebbe richiedere un po’ di tempo.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_pdf_slides_presenter_view_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Download immediato dopo il pagamento</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Scarica dal link nella ricevuta</small></a>
+  </div>
+  <div class="quick-demo" id="demo">
+    <video width="1280" height="720" controls muted playsinline preload="none" poster="../../assets/demo-preview.png" aria-label="Demo di PPTBridge SK: vista relatore e uscita slide pulita">
+      <source src="../../assets/pptbridge-demo-short.mp4" type="video/mp4" />
+    </video>
+    <div>
+      <p>Guarda la diapositiva successiva a sinistra. Quando avanzi, il pubblico la vede a destra.</p>
+      <p class="demo-link"><a href="../../assets/pptbridge-demo-short.mp4">Guarda la demo di OBS di 20 secondi (MP4)</a></p>
+    </div>
+  </div>
   <div class="meta"><span>Rendering PDF diretto</span><span>Pagina attuale + successiva</span><span>Timer + lista dei cue</span></div>
   <p><a href="#setup">Configurare un PDF in OBS</a></p>
   <h2>Perché usare PPTBridge per i PDF?</h2>
@@ -120,13 +137,9 @@
     <li>Tieni il PDF in una cartella fissa dell’evento così OBS lo ritrova dopo un riavvio.</li>
   </ul>
   <p>Il <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/qa/MACOS-PPT-PDF-REGRESSION-2026-09-07.md">report di regressione macOS del 7 settembre</a> pubblicato documenta test con cinque PDF, inclusi navigazione tra le pagine e nero/ripristino. La <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/native-plugin/WINDOWS-TESTING.md">guida ai test per Windows</a> descrive i test del PDF nativo. Prova comunque i tuoi file e la tua configurazione di produzione.</p>
-  <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 una tantum<small>Usa un account GitHub personale. L’invito al repository privato potrebbe richiedere un po’ di tempo.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_pdf_slides_presenter_view_obs">itch.io<small>Download immediato dopo il pagamento</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Scarica dal link nella ricevuta</small></a>
-  </div>
   <div><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Avvio rapido</a></div>
   <div class="next"><strong>Preferisci un file PowerPoint?</strong> <a href="powerpoint-presenter-notes-obs.html">Leggi la guida alle note del relatore di PowerPoint</a>.</div>
+  <p class="install-return"><a href="#buy-installers">Scarica i programmi di installazione ufficiali</a></p>
 </article></main>
 <footer><div class="wrap"><a href="./">Tutte le guide PPTBridge</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/discussions">Domande sulla configurazione</a></div></footer>
 </body>

@@ -62,5 +62,10 @@
   "71f2ee2bc9": "PowerPoint 파일을 쓰시나요?",
   "c570d6957b": "PowerPoint 발표자 노트 가이드 읽기",
   "0328b0e0c2": "모든 PPTBridge 가이드",
-  "c09bacd679": "설정 질문"
+  "c09bacd679": "설정 질문",
+  "743d926cba": "Windows x64 및 Apple Silicon Mac용 PPTBridge SK 공식 설치 파일",
+  "ef9763c902": "왼쪽의 다음 슬라이드를 확인하세요. 슬라이드를 넘기면 오른쪽의 관객용 화면에 표시됩니다.",
+  "9723df84b2": "<a href=\"{{0}}\">20초 OBS 데모 보기(MP4)</a>",
+  "83b449acc5": "<a href=\"{{0}}\">공식 설치 파일 받기</a>",
+  "37d4e0262c": "PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력"
 }

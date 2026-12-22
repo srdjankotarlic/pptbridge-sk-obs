@@ -4,7 +4,11 @@
 
 This folder contains the native OBS plugin version of PPTBridge SK for **PDF and PowerPoint presentations**. PDFs render directly on Windows and macOS without PowerPoint or a separate PDF reader. Use Slide for clean audience pages and Presenter for current/next preview, timer, and cue guidance. [PDF setup guide](https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html).
 
-The official installers cost **$2 once** via GitHub Sponsors. Get the official Windows x64 and Apple Silicon builds through the [PPTBridge SK purchase](https://srdjankotarlic.github.io/pptbridge-sk-obs/). After accepting the GitHub invitation, choose the ZIP for your platform from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
+The [native plugin](LICENSE) is GPL-2.0-or-later. This repository also contains [MIT-licensed code](../LICENSE). Payment covers the official prebuilt installers.
+
+[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583) requires a personal account. The invitation can take time. [itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=native_readme) gives you the installer immediately after payment. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) sends a receipt link.
+
+After accepting the GitHub invitation, choose the ZIP for your platform from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 
 It is designed to show up inside OBS as real source types:
 
@@ -29,8 +33,8 @@ This native version is built around a practical conference workflow:
 
 ## Platform Status
 
-- macOS Apple Silicon: stable public release path, tested and packaged
-- macOS Intel: v0.5.14 from the same Mac sources; see [Intel QA coverage](../qa/INTEL-MACOS-V0514-QA.md)
+- macOS Apple Silicon: stable installer, tested and packaged
+- macOS Intel: v0.5.14 is separate and unavailable on itch.io, see [Intel QA coverage](../qa/INTEL-MACOS-V0514-QA.md)
 - Windows: stable runtime-tested binary package with `INSTALL.cmd` for OBS 30+ on Windows 10/11 x64
 
 ## Quick Platform Guide

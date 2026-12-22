@@ -348,7 +348,14 @@ function translatePage(group, lang, translations) {
   // JSON-LD first (ranges), then HTML units; replace from the end.
   const edits = [];
   for (const block of collectJsonLd(html)) {
-    const out = JSON.stringify(block.json, (k, v) => (v && v.__unit ? restore(tr(v.__unit), v.__unit.values) : v), 2);
+    // A translated page describes its own canonical URL. Never localize external offers or asset URLs.
+    const out = JSON.stringify(block.json, (k, v) => {
+      if (v && v.__unit) return restore(tr(v.__unit), v.__unit.values);
+      if (v === group.url || (typeof v === 'string' && v.startsWith(group.url + '#'))) {
+        return langDirUrl(group, lang) + v.slice(group.url.length);
+      }
+      return v;
+    }, 2);
     const inLang = out.replace(/"inLanguage": "en"/g, `"inLanguage": "${LANGS[lang].hreflang}"`);
     edits.push({ start: block.start, end: block.end, text: `\n${inLang}\n` });
   }

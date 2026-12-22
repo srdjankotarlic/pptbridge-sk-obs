@@ -4,7 +4,11 @@ Separate installers are available for Apple Silicon and Intel Macs. Open `Apple 
 
 ## Fast Install
 
-1. The official installers cost **$2 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and accept the GitHub invitation. Choose `pptbridge-obs-macos-apple-silicon.zip` or `pptbridge-obs-macos-intel.zip` for your processor from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
+For Apple Silicon, [GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583) requires a personal account. The invitation can take time. [itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=mac_install) gives you the installer immediately after payment. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) sends a receipt link.
+
+The Intel v0.5.14 build is separate. It is not available on itch.io. Before buying for an Intel Mac, check the [Intel test scope](../qa/INTEL-MACOS-V0514-QA.md).
+
+1. Use your original receipt for a store purchase. If you used GitHub Sponsors, accept your invitation and choose `pptbridge-obs-macos-apple-silicon.zip` or `pptbridge-obs-macos-intel.zip` for your processor from the [PPTBridge installer release](https://github.com/protimer-downloads/pptbridge-installers/releases/tag/installers-v1).
 2. Unzip it.
 3. Double-click `1-Install-PPTBridge-SK.command`.
 4. If OBS is open, quit OBS manually and run the installer again.
@@ -17,7 +21,7 @@ Separate installers are available for Apple Silicon and Intel Macs. Open `Apple 
 
 If macOS blocks the command the first time, right-click it and choose `Open`.
 
-The current Intel v0.5.14 binary targets macOS 12.0 and is checked with Intel OBS 32.0.2 and 33.0.1. OBS 33 requires macOS 13 or newer. The old Intel v0.4.4 package required macOS 26 despite its incorrect README; use v0.5.13 instead. The packages are ad-hoc signed and not notarized. See [Intel QA coverage](../qa/INTEL-MACOS-V0514-QA.md).
+The current Intel v0.5.14 binary targets macOS 12.0 and is checked with Intel OBS 32.0.2 and 33.0.1. OBS 33 requires macOS 13 or newer. The old Intel v0.4.4 package required macOS 26 despite its incorrect README; use Intel v0.5.14 instead. The packages are ad-hoc signed and not notarized. See [Intel QA coverage](../qa/INTEL-MACOS-V0514-QA.md).
 
 Turn off Stage Manager in `System Settings > Desktop & Dock` for live
 animation and video while using other apps. With Stage Manager enabled,

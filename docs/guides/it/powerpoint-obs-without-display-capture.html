@@ -20,6 +20,7 @@
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
   <link rel="stylesheet" href="../guide.css" />
   <link rel="stylesheet" href="../../checkout.css" />
+  <script defer src="../../checkout.js"></script>
 <!-- i18n:style -->
 <style>
 .i18n-lang{position:relative;display:inline-block;font:500 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;z-index:50}
@@ -42,9 +43,16 @@
   <div class="eyebrow">Flusso con un solo computer</div>
   <h1>Usare PowerPoint in OBS senza cattura dello schermo né secondo computer</h1>
   <p class="lede">PPTBridge trasforma la presentazione in una sorgente OBS. Il desktop resta libero per OBS, un browser o software di controllo mentre il pubblico vede solo la slide.</p>
+  <p class="install-label">Programmi di installazione ufficiali di PPTBridge SK per Windows x64 e Mac con chip Apple</p>
+  <div class="checkout" id="buy-installers">
+    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 una tantum<small>Usa un account GitHub personale. L’invito al repository privato potrebbe richiedere un po’ di tempo.</small></a>
+    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_obs_without_display_capture">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Download immediato dopo il pagamento</small></a>
+    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Scarica dal link nella ricevuta</small></a>
+  </div>
+  <p class="demo-link" id="demo"><a href="../../assets/pptbridge-demo-short.mp4">Guarda la demo di OBS di 20 secondi (MP4)</a></p>
   <div class="meta"><span>Sorgente OBS nativa</span><span>Nessuna cattura del desktop</span><span>Più presentazioni insieme</span></div>
   <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Fai la prova gratuita con due diapositive</a> per verificare se la configurazione attuale di OBS nasconde le note del relatore. Registra entrambe le diapositive e riproduci il video per controllare se le note sono visibili.</p>
-  <img class="shot" src="../../assets/launch-overview.png" alt="Sorgenti e controlli PPTBridge in OBS Studio" width="1600" height="900" />
+  <img loading="lazy" class="shot" src="../../assets/launch-overview.png" alt="Sorgenti e controlli PPTBridge in OBS Studio" width="1600" height="900" />
   <h2>Il percorso base del segnale</h2>
   <ol><li>Aggiungi <strong>PPTBridge SK Slide</strong> alla scena che va in programma.</li><li>Scegli il file della presentazione nelle proprietà della sorgente.</li><li>Ridimensiona o ritaglia la sorgente come qualsiasi altra sorgente OBS.</li><li>Naviga con le scorciatoie PPTBridge, la cattura del telecomando, Companion o OSC.</li></ol>
   <p>Con un PDF, PPTBridge renderizza le pagine direttamente. Con un file PowerPoint si carica prima l’anteprima statica; avvia la modalità PowerPoint dal vivo quando servono animazioni, video o audio incorporati.</p>
@@ -55,13 +63,9 @@
   <p>Le normali frecce sinistra/destra restano libere per altro lavoro. Le scorciatoie predefinite con OBS attivo sono <code>2</code> per avanti e <code>1</code> per indietro. Per un telecomando di palco che funzioni anche quando un’altra app è attiva, abilita Spotlight/Clicker Capture e usa i suoi Pagina giù/Pagina su.</p>
   <h2>Checklist per le prove</h2>
   <ul><li>Verifica che la presentazione sia nella scena di programma prevista.</li><li>Prova ogni animazione, video e cue audio in modalità dal vivo.</li><li>Ridimensiona la finestra di PowerPoint e verifica che il programma resti stabile.</li><li>Lascia attiva un’altra applicazione mentre il telecomando di palco fa avanzare le slide.</li><li>Esegui il test di protezione dell’ultima slide.</li></ul>
-  <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 una tantum<small>Usa un account GitHub personale. L’invito al repository privato potrebbe richiedere un po’ di tempo.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_obs_without_display_capture">itch.io<small>Download immediato dopo il pagamento</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Scarica dal link nella ricevuta</small></a>
-  </div>
   <div><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/SETUP-GUIDE.md">Configurazione completa</a></div>
   <div class="next"><strong>Preferisci un PDF?</strong> <a href="pdf-slides-presenter-view-obs.html">Configura slide PDF dirette e una vista confidence</a>.</div>
+  <p class="install-return"><a href="#buy-installers">Scarica i programmi di installazione ufficiali</a></p>
 </article></main>
 <footer><div class="wrap"><a href="./">Tutte le guide PPTBridge</a> | <a href="https://github.com/srdjankotarlic/pptbridge-sk-obs/issues">Segnala un problema</a></div></footer>
 </body>

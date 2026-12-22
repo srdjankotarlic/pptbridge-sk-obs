@@ -104,7 +104,7 @@ PPTBridge SK can be controlled without keyboard focus:
 
 ## Limitations
 
-- stable packages are available for Windows x64 and Apple Silicon; Intel Mac uses the older v0.4.4 beta
+- stable packages are available for Windows x64 and Apple Silicon; the separate Intel Mac v0.5.14 build has limited test coverage and is not on itch.io
 - macOS distribution is currently unsigned / not notarized; follow the included installation instructions
 - PowerPoint is required for `.pptx` live mode, while PDF decks work without PowerPoint
 - PDF pages are static: no PowerPoint animations, click builds, or embedded audio/video playback

@@ -1,6 +1,6 @@
 # Changelog
 
-PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 remains stable on v0.5.10, with Intel Mac on a separate beta track. Download the current packages from the [README](README.md#download-and-install) or [GitHub Releases](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases).
+[Official installers](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) cover Apple Silicon v0.5.13 and Windows x64 v0.5.10. The [separate Intel Mac v0.5.14 build](qa/INTEL-MACOS-V0514-QA.md) is not on itch.io. The version tags below link to source history. [Returning buyers](README.md#download-and-install) can use their original purchase links.
 
 ## v0.5.13 - On-Air Preview and Installation Reliability
 
@@ -11,7 +11,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Build the Windows PDF renderer using C++20 coroutines with current MSVC SDKs. Add a Windows x64 build, installer, PDF and module validation workflow.
 - Add the Apple Silicon runtime results and the Windows validation scope to the [QA notes](qa/V0513-PLATFORM-QA.md).
 
-[Apple Silicon v0.5.13 release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.13)
+[Apple Silicon v0.5.13 source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.13)
 
 ## macOS v0.5.12 - Cache Integrity and Live Capture Recovery
 
@@ -23,7 +23,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Fix the installer's final prompt so a successful non-interactive installation returns success.
 - Add cache replacement/corruption regression coverage and every-page Slide/Presenter checks. Preserve the existing Windows release and user OBS/NDI settings.
 
-[Apple Silicon v0.5.12 release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.12)
+[Apple Silicon v0.5.12 source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.12)
 
 ## macOS v0.5.11 - Apple Silicon Validation and Routing Hardening
 
@@ -35,7 +35,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Expanded the repeatable macOS runtime suite and fixed QA timing/decode assumptions that could falsely report failures on slower first loads or media slides.
 - Kept the release package minimal: one Apple Silicon ZIP, one checksum, and the double-click installer.
 
-[Apple Silicon v0.5.11 release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.11)
+[Apple Silicon v0.5.11 source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.11)
 
 ## Windows v0.5.10 - Production Hardening
 
@@ -48,7 +48,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Expanded release QA to cover real event decks, an 8 GB media deck, animation pixel validation, same-name decks, nested scenes, multiple simultaneous PowerPoint/PDF sources, PDF corruption/recovery/concurrency, repeated lifecycle runs, resource plateau, and negative installer paths.
 - Kept the Windows download to exactly five user-facing files with the same extract-and-double-click workflow.
 
-[Windows v0.5.10 release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10)
+[Windows v0.5.10 source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.10)
 
 ## Windows v0.5.9 - Stable PDF Support
 
@@ -59,7 +59,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Added standalone renderer checks and real OBS runtime coverage for valid multi-page PDFs, corrupted PDF rejection, navigation, Presenter, exact page counts, caching, clicker-style input, and OSC.
 - Kept the Windows download to five files with the same double-click `INSTALL.cmd` workflow.
 
-[Windows v0.5.9 release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.9)
+[Windows v0.5.9 source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.9)
 
 ## Windows v0.5.8 - Stable
 
@@ -69,7 +69,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Replaced the fragile PowerShell `Start-Process` elevation path with Windows ShellExecute `runas`, including a clear message when UAC permission is cancelled.
 - Validated Slide, Presenter, animations, audio/video, resize, final-slide protection, Program-scene clicker routing, multiple decks, OSC, recovery, legacy `.ppt`, invalid input safety, and repeated Start/Stop stress in real OBS.
 
-[Windows stable release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.8)
+[Windows stable source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.8)
 
 ## v0.5.8-windows-beta.1 - Windows x64 Beta
 
@@ -85,7 +85,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Added a five-file Windows ZIP with a double-click installer that detects normal, portable, and custom OBS installations.
 - Added Windows runtime QA for OBS source registration, Presenter rendering, audio/video, clicker/OSC, invalid files, multiple decks, legacy decks, and repeated Start/Stop stress.
 
-[Windows beta release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.8-windows-beta.1)
+[Windows beta source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.8-windows-beta.1)
 
 ## macOS v0.5.8 - Apple Silicon Stable
 
@@ -98,7 +98,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 - Expanded embedded-audio cleanup and release QA coverage.
 - Kept normal left/right arrows free and documented PageDown/PageUp clicker capture correctly.
 
-[Release notes and download](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.8)
+[source tag](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.5.8)
 
 ## Release History
 
@@ -122,7 +122,7 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 | [v0.4.7](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.7) | Previous Apple Silicon stable | Faster Presenter preparation and final-slide live protection |
 | [v0.4.6](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.6) | Previous Apple Silicon stable | Live-control stability and safer process handling |
 | [v0.4.5](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.5) | Previous Apple Silicon stable | Presenter stability, clearer controls, and clean packaging |
-| [v0.4.4](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.4) | Intel Mac beta | Current separate Intel Mac package |
+| [v0.4.4](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.4) | Intel Mac beta | Superseded by v0.5.14 |
 | [v0.4.3](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.3) | Previous Apple Silicon stable | Default Presenter clicker capture |
 | [v0.4.2](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.2) | Previous Apple Silicon stable | Spotlight/clicker capture and manual PowerPoint lifecycle controls |
 | [v0.4.1](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.4.1) | Previous stable | Manual PowerPoint lifecycle controls |
@@ -130,4 +130,4 @@ PPTBridge SK v0.5.13 is the current stable Apple Silicon release. Windows x64 re
 | [v0.3.0](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.3.0) | Previous stable | Presenter customization and confidence-monitor polish |
 | [v0.2.2](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases/tag/v0.2.2) | Previous stable | First separate Apple Silicon and Intel public builds |
 
-For complete technical detail, open the matching release page in [GitHub Releases](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases).
+[Public source release and installation guide](https://github.com/srdjankotarlic/pptbridge-sk-obs/releases).

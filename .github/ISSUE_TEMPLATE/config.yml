@@ -10,8 +10,8 @@ contact_links:
     url: https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/SUPPORT.md
     about: Check what information to include before opening an issue.
   - name: Get the official installers
-    url: https://srdjankotarlic.github.io/protimer/download/
-    about: Get the Windows x64 and Apple Silicon installers in the one-time $2 GitHub Sponsors bundle.
+    url: https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers
+    about: Choose GitHub Sponsors ($2 once, invitation), itch.io (instant download) or Gumroad.
   - name: v1.0 release checklist
     url: https://github.com/srdjankotarlic/pptbridge-sk-obs/issues/1
     about: Track signing, notarization, and launch readiness.

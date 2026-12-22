@@ -4,12 +4,14 @@ This is the shortest path from download to a working PDF or PowerPoint scene in 
 
 ## 1. Download The Right ZIP
 
-The official installers cost **$2 once** via GitHub Sponsors. Open the [official download page](https://srdjankotarlic.github.io/pptbridge-sk-obs/) and follow the current access instructions before selecting your build.
+[GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583) requires a personal account. The invitation can take time. [itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=quickstart) gives you the installer immediately after payment. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) sends a receipt link.
+
+[Already paid? Open your downloads](https://srdjankotarlic.github.io/pptbridge-sk-obs/#install). The Intel Mac build is separate and unavailable on itch.io. Review [Intel test coverage](qa/INTEL-MACOS-V0514-QA.md) before buying.
 
 | Platform | Download | Status |
 | --- | --- | --- |
-| Windows 10/11 x64 | [Windows v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | Stable |
-| Apple Silicon Mac (M-series) | [Apple Silicon v0.5.13 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/) | Stable |
+| Windows 10/11 x64 | [Windows v0.5.10 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) | Stable |
+| Apple Silicon Mac (M-series) | [Apple Silicon v0.5.13 ZIP](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) | Stable |
 
 To check your Mac type, open `Apple menu > About This Mac`. Choose the ZIP for your platform from the installer release.
 

@@ -7,6 +7,11 @@ on:
       - 'docs/**'
       - 'i18n/**'
       - 'scripts/i18n-pages.js'
+      - 'scripts/check-purchase-routes.js'
+      - '*.md'
+      - 'native-plugin/*.md'
+      - '.github/FUNDING.yml'
+      - '.github/ISSUE_TEMPLATE/config.yml'
       - '.github/workflows/site-i18n.yml'
   push:
     branches: [main]
@@ -14,6 +19,11 @@ on:
       - 'docs/**'
       - 'i18n/**'
       - 'scripts/i18n-pages.js'
+      - 'scripts/check-purchase-routes.js'
+      - '*.md'
+      - 'native-plugin/*.md'
+      - '.github/FUNDING.yml'
+      - '.github/ISSUE_TEMPLATE/config.yml'
       - '.github/workflows/site-i18n.yml'
 
 permissions:
@@ -27,3 +37,5 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
       - name: Translated pages match the English source
         run: node scripts/i18n-pages.js check
+      - name: Check installer offers, local links and search metadata
+        run: node scripts/check-purchase-routes.js
