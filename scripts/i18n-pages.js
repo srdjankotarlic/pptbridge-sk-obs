@@ -56,6 +56,7 @@ const HL_START = '<!-- i18n:hreflang -->';
 const HL_END = '<!-- /i18n:hreflang -->';
 const SM_START = '<!-- i18n:sitemap -->';
 const SM_END = '<!-- /i18n:sitemap -->';
+const MEASUREMENT = '<script defer src="/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>\n';
 
 // ---------------------------------------------------------------- helpers
 
@@ -326,6 +327,7 @@ function decorate(html, group, lang, file) {
 
 // The English page carries generated blocks; translations start without them.
 function stripGenerated(html) {
+  html = html.replace(MEASUREMENT, '');
   for (const [a, b] of [[HL_START, HL_END], [SW_START, SW_END], [ST_START, ST_END]]) {
     html = html.replace(new RegExp(`[ \\t]*${a}[\\s\\S]*?${b}\\n?`), '');
   }
@@ -477,6 +479,11 @@ function outputs() {
       const translations = JSON.parse(read(trFile(group, lang)));
       files.set(file, translatePage(group, lang, translations));
     }
+  }
+  // The shared script belongs only on these product pages and guides.
+  for (const [file, html] of files) {
+    if (!html.includes('</head>')) fail(`${file}: missing head`);
+    if (!html.includes(MEASUREMENT)) files.set(file, html.replace('</head>', MEASUREMENT + '</head>'));
   }
   for (const sitemap of new Set(config.groups.map((g) => g.sitemap || config.sitemap))) {
     files.set(sitemap, buildSitemap(sitemap));
