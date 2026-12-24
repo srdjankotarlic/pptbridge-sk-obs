@@ -7,28 +7,27 @@
   <meta name="description" content="Put song lyrics and sermon slides from PowerPoint or PDF into your church live stream in OBS, keep the pastor's notes on a stage monitor, and skip a worship software subscription. See how to set up PPTBridge SK." />
   <link rel="canonical" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/church-livestream-powerpoint-obs.html" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
-  <link rel="stylesheet" href="guide.css" />
-  <link rel="stylesheet" href="../checkout.css" />
+  <link rel="stylesheet" href="../style.css" />
   <script defer src="../checkout.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Church live stream with PowerPoint in OBS","description":"Song lyrics and sermon slides from PowerPoint or PDF in OBS, with the pastor's notes on a stage monitor.","url":"https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/church-livestream-powerpoint-obs.html","inLanguage":"en","datePublished":"2026-12-15","dateModified": "2026-12-22","author":{"@type":"Person","name":"Srdjan Kotarlic","url":"https://srdjankotarlic.github.io/"},"about":{"@type":"SoftwareApplication","name":"PPTBridge SK","url":"https://srdjankotarlic.github.io/pptbridge-sk-obs/","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10/11 x64, macOS Apple Silicon","offers":{"@type":"Offer","price":"2.00","priceCurrency":"USD"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need ProPresenter to show slides in a church live stream?","acceptedAnswer":{"@type":"Answer","text":"No, if your songs and sermon slides are already in PowerPoint or PDF. PPTBridge SK adds them to OBS as clean sources. You need dedicated worship software only for a lyrics library, Bible verse search, CCLI reporting or video layers."}},{"@type":"Question","name":"How much does PPTBridge SK cost?","acceptedAnswer":{"@type":"Answer","text":"The regular price is $2 for both the Windows x64 and Apple Silicon Mac installers. There is no subscription."}},{"@type":"Question","name":"Can the pastor see notes without the stream showing them?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Slide source goes to the stream. The Presenter source, with current and next slide, notes and timer, goes to a stage monitor through an OBS fullscreen projector."}},{"@type":"Question","name":"Do I need PowerPoint?","acceptedAnswer":{"@type":"Answer","text":"Only for PowerPoint files and their animations. PDFs render directly in OBS on Windows and macOS."}}]}]}</script>
 <script defer src="/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
-<body>
-<header class="site-header"><div class="wrap"><img src="../assets/favicon.png" alt="" /><a class="brand" href="../">PPTBridge SK</a><nav><a href="./">Guides</a><a href="../#install">Install</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav></div></header>
+<body class="guide">
+<header class="site-header"><div class="wrap"><img src="../assets/favicon.png" alt="" width="28" height="28" /><a class="brand" href="../">PPTBridge SK</a><nav><a href="./">Guides</a><a href="../#install">Install</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav></div></header>
 <main><article class="wrap">
   <div class="eyebrow">Church live stream</div>
   <h1>Church live stream with PowerPoint in OBS: songs, sermon slides and the pastor's notes</h1>
   <p class="lede">Many churches already build songs and sermon slides in PowerPoint and stream the service with OBS. You do not need a worship software subscription to bring those slides into the stream. You need clean slides for the stream and private notes for the pastor.</p>
   <p class="install-label">Get the official PPTBridge SK installers for Windows x64 and Apple Silicon Mac</p>
   <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once<small>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_church_livestream_powerpoint_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Instant download after payment</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Download from the link in your receipt</small></a>
+    <div><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once</a><p>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</p></div>
+    <div><a class="btn" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_church_livestream_powerpoint_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong></a><p>Instant download after payment</p></div>
+    <div><a class="btn" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad</a><p>Download from the link in your receipt</p></div>
   </div>
   <p class="demo-link" id="demo"><a href="../assets/pptbridge-demo-short.mp4">Watch the 20-second OBS demo (MP4)</a></p>
   <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
   <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Try the free two-slide notes check</a> with your current OBS setup. Record both slides and check the playback for speaker notes.</p>
-  <img loading="lazy" class="shot" src="../assets/workflow-overview.png" alt="PPTBridge workflow with a clean Slide source for the stream and a separate Presenter source for the pastor" width="1350" height="1350" />
+  <picture><source media="(max-width:860px)" srcset="../assets/pptbridge-two-views-tall-1200.webp" width="1200" height="1600" /><img loading="lazy" class="shot" src="../assets/pptbridge-two-views-1600.webp" srcset="../assets/pptbridge-two-views-1600.webp 1600w, ../assets/pptbridge-two-views-3200.webp 3200w" sizes="(max-width:872px) calc(100vw - 40px), 808px" alt="PPTBridge workflow with a clean Slide source for the stream and a separate Presenter source for the pastor" width="1600" height="620" /></picture>
   <h2>The setup</h2>
   <ol>
     <li>Use the original PPTX in desktop PowerPoint to keep the pastor’s notes. Use a PDF for static pages without notes.</li>

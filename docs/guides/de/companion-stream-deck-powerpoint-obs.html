@@ -18,8 +18,7 @@
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html">
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
-  <link rel="stylesheet" href="../guide.css" />
-  <link rel="stylesheet" href="../../checkout.css" />
+  <link rel="stylesheet" href="../../style.css" />
   <script defer src="../../checkout.js"></script>
 <!-- i18n:style -->
 <style>
@@ -32,13 +31,13 @@
 .i18n-lang-menu a[aria-current]{font-weight:700}
 .i18n-lang-float{position:absolute;top:12px;right:16px}
 .site-header .wrap{flex-wrap:wrap}
-.site-header .i18n-lang{margin-left:auto}
+.site-header .i18n-lang{margin-left:8px}
 </style>
 <!-- /i18n:style -->
 <script defer src="/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
-<body>
-<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" /><a class="brand" href="../../de/">PPTBridge SK</a><nav><a href="./">Anleitungen</a><a href="../../de/#control">Steuerung</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Deutsch</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../companion-stream-deck-powerpoint-obs.html">English</a><a hreflang="de" lang="de" href="companion-stream-deck-powerpoint-obs.html" aria-current="page">Deutsch</a><a hreflang="es" lang="es" href="../es/companion-stream-deck-powerpoint-obs.html">Español</a><a hreflang="fr" lang="fr" href="../fr/companion-stream-deck-powerpoint-obs.html">Français</a><a hreflang="it" lang="it" href="../it/companion-stream-deck-powerpoint-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/companion-stream-deck-powerpoint-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/companion-stream-deck-powerpoint-obs.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/companion-stream-deck-powerpoint-obs.html">한국어</a></div></details><!-- /i18n:switcher -->
+<body class="guide">
+<header class="site-header"><div class="wrap"><img src="../../assets/favicon.png" alt="" width="28" height="28" /><a class="brand" href="../../de/">PPTBridge SK</a><nav><a href="./">Anleitungen</a><a href="../../de/#control">Steuerung</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Deutsch</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../companion-stream-deck-powerpoint-obs.html">English</a><a hreflang="de" lang="de" href="companion-stream-deck-powerpoint-obs.html" aria-current="page">Deutsch</a><a hreflang="es" lang="es" href="../es/companion-stream-deck-powerpoint-obs.html">Español</a><a hreflang="fr" lang="fr" href="../fr/companion-stream-deck-powerpoint-obs.html">Français</a><a hreflang="it" lang="it" href="../it/companion-stream-deck-powerpoint-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/companion-stream-deck-powerpoint-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/companion-stream-deck-powerpoint-obs.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/companion-stream-deck-powerpoint-obs.html">한국어</a></div></details><!-- /i18n:switcher -->
 </nav></div></header>
 <main><article class="wrap">
   <div class="eyebrow">Show-Steuerung</div>
@@ -46,9 +45,9 @@
   <p class="lede">PPTBridge enthält eine lokale OSC-Steuerung, damit Folienbefehle nicht vom Tastaturfokus abhängen und der Operator den Deck-Status sieht.</p>
   <p class="install-label">Offizielle PPTBridge SK-Installationspakete für Windows x64 und Macs mit Apple Silicon</p>
   <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · einmalig $2<small>Für ein persönliches GitHub-Konto. Die Einladung zum privaten Repository kann etwas dauern.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_companion_stream_deck_powerpoint_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Sofortiger Download nach der Zahlung</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Download über den Link in der Kaufbestätigung</small></a>
+    <div><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · einmalig $2</a><p>Für ein persönliches GitHub-Konto. Die Einladung zum privaten Repository kann etwas dauern.</p></div>
+    <div><a class="btn" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_companion_stream_deck_powerpoint_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong></a><p>Sofortiger Download nach der Zahlung</p></div>
+    <div><a class="btn" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad</a><p>Download über den Link in der Kaufbestätigung</p></div>
   </div>
   <p class="demo-link" id="demo"><a href="../../assets/pptbridge-demo-short.mp4">20-Sekunden-Demo für OBS ansehen (MP4)</a></p>
   <div class="meta"><span>Bitfocus Companion</span><span>Generic OSC</span><span>Lokaler Rechner</span></div>

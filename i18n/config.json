@@ -9,7 +9,7 @@
     "ko"
   ],
   "sitemap": "docs/sitemap.xml",
-  "lastmod": "2026-12-22",
+  "lastmod": "2026-12-24",
   "groups": [
     {
       "id": "home",
@@ -23,42 +23,42 @@
       "source": "docs/guides/index.html",
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/",
       "switcherAnchor": "  </div>\n</header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:8px}"
     },
     {
       "id": "guide-pdf-slides-presenter-view-obs",
       "source": "docs/guides/pdf-slides-presenter-view-obs.html",
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/pdf-slides-presenter-view-obs.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:8px}"
     },
     {
       "id": "guide-obs-powerpoint-plugin",
       "source": "docs/guides/obs-powerpoint-plugin.html",
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html",
       "switcherAnchor": "  </div>\n</header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:8px}"
     },
     {
       "id": "guide-powerpoint-obs-without-display-capture",
       "source": "docs/guides/powerpoint-obs-without-display-capture.html",
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-obs-without-display-capture.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:8px}"
     },
     {
       "id": "guide-powerpoint-presenter-notes-obs",
       "source": "docs/guides/powerpoint-presenter-notes-obs.html",
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:8px}"
     },
     {
       "id": "guide-companion-stream-deck-powerpoint-obs",
       "source": "docs/guides/companion-stream-deck-powerpoint-obs.html",
       "url": "https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/companion-stream-deck-powerpoint-obs.html",
       "switcherAnchor": "</nav></div></header>",
-      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:auto}"
+      "extraCss": ".site-header .wrap{flex-wrap:wrap}\n.site-header .i18n-lang{margin-left:8px}"
     }
   ],
   "externalLocalized": [

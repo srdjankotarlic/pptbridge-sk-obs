@@ -28,7 +28,7 @@ for (const file of ['README.md', 'native-plugin/README.md', 'QUICKSTART.md', 'SE
   checkOffers(file, read(file));
 }
 assert(read('.github/ISSUE_TEMPLATE/config.yml').includes(site + '#buy-installers'));
-assert.equal(read('README.md').split('\n').find(l => l.includes('img.shields.io')).split(site + '#buy-installers').length, 3);
+assert.equal(read('README.md').split('\n').find(l => l.startsWith('Windows x64 [')).split(site + '#buy-installers').length, 3);
 assert.equal(sitemap.length, pages.length);
 for (const page of pages) {
   const html = read('docs/' + page);

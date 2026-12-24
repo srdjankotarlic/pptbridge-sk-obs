@@ -19,8 +19,7 @@
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
-  <link rel="stylesheet" href="../guide.css" />
-  <link rel="stylesheet" href="../../checkout.css" />
+  <link rel="stylesheet" href="../../style.css" />
   <script defer src="../../checkout.js"></script>
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="PPTBridge SK" />
@@ -65,15 +64,15 @@
 .i18n-lang-menu a[aria-current]{font-weight:700}
 .i18n-lang-float{position:absolute;top:12px;right:16px}
 .site-header .wrap{flex-wrap:wrap}
-.site-header .i18n-lang{margin-left:auto}
+.site-header .i18n-lang{margin-left:8px}
 </style>
 <!-- /i18n:style -->
 <script defer src="/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
-<body>
+<body class="guide">
 <header class="site-header">
   <div class="wrap">
-    <img src="../../assets/favicon.png" alt="" />
+    <img src="../../assets/favicon.png" alt="" width="28" height="28" />
     <a class="brand" href="../../es/">PPTBridge SK</a>
     <nav><a href="./">Guías</a><a href="#demo">Demo</a><a href="../../es/#install">Instalación</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav>
 <!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Español</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../obs-powerpoint-plugin.html">English</a><a hreflang="de" lang="de" href="../de/obs-powerpoint-plugin.html">Deutsch</a><a hreflang="es" lang="es" href="obs-powerpoint-plugin.html" aria-current="page">Español</a><a hreflang="fr" lang="fr" href="../fr/obs-powerpoint-plugin.html">Français</a><a hreflang="it" lang="it" href="../it/obs-powerpoint-plugin.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/obs-powerpoint-plugin.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/obs-powerpoint-plugin.html">日本語</a><a hreflang="ko" lang="ko" href="../ko/obs-powerpoint-plugin.html">한국어</a></div></details><!-- /i18n:switcher -->
@@ -85,12 +84,12 @@
   <p class="lede">PPTBridge SK lleva a OBS una señal de diapositivas limpia y una vista del orador/confidence como dos fuentes nativas. El público solo ve la presentación; el orador o el operador ven notas, siguiente diapositiva, temporizador y lista de cues.</p>
   <p class="install-label">Instaladores oficiales de PPTBridge SK para Windows x64 y Mac con Apple Silicon</p>
   <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · pago único de $2<small>Usa una cuenta personal de GitHub. La invitación al repositorio privado puede tardar en llegar.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Descarga inmediata tras el pago</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Descarga desde el enlace de tu recibo</small></a>
+    <div><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · pago único de $2</a><p>Usa una cuenta personal de GitHub. La invitación al repositorio privado puede tardar en llegar.</p></div>
+    <div><a class="btn" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong></a><p>Descarga inmediata tras el pago</p></div>
+    <div><a class="btn" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad</a><p>Descarga desde el enlace de tu recibo</p></div>
   </div>
   <div class="quick-demo" id="demo">
-    <video width="1280" height="720" controls muted playsinline preload="none" poster="../../assets/demo-preview.png" aria-label="Demo de PPTBridge SK: vista de presentador y salida limpia de diapositivas">
+    <video width="1920" height="1080" controls muted playsinline preload="none" poster="../../assets/demo-poster.jpg" aria-label="Demo de PPTBridge SK: vista de presentador y salida limpia de diapositivas">
       <source src="../../assets/pptbridge-demo-short.mp4" type="video/mp4" />
     </video>
     <div>
@@ -101,7 +100,7 @@
   <div class="meta"><span>Código abierto</span><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
 
   <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Haz la prueba gratuita con dos diapositivas</a> para comprobar si tu configuración actual de OBS oculta las notas del ponente. Graba ambas diapositivas y reproduce la grabación para ver si aparecen las notas del ponente.</p>
-  <img loading="lazy" class="shot" src="../../assets/workflow-overview.png" alt="Flujo de PPTBridge SK con una fuente Slide limpia para el programa y una fuente Presenter separada para el orador" width="1350" height="1350" />
+  <picture><source media="(max-width:860px)" srcset="../../assets/pptbridge-two-views-tall-1200.webp" width="1200" height="1600" /><img loading="lazy" class="shot" src="../../assets/pptbridge-two-views-1600.webp" srcset="../../assets/pptbridge-two-views-1600.webp 1600w, ../../assets/pptbridge-two-views-3200.webp 3200w" sizes="(max-width:872px) calc(100vw - 40px), 808px" alt="Flujo de PPTBridge SK con una fuente Slide limpia para el programa y una fuente Presenter separada para el orador" width="1600" height="620" /></picture>
 
   <h2>¿Qué problema resuelve?</h2>
   <p>La captura normal de PowerPoint suele requerir una presentación a pantalla completa, una segunda pantalla o elegir con cuidado una ventana. Eso puede mostrar el escritorio, enviar las notas del orador a la salida equivocada o hacer que el control de diapositivas dependa del foco del teclado. PPTBridge mantiene el flujo de presentación dentro de OBS:</p>
@@ -144,7 +143,7 @@
 
   <h2>Antes de usarlo en directo</h2>
   <p>Ensaya la misma presentación en el equipo de producción, sobre todo si tiene fuentes personalizadas, animaciones, vídeo o audio incrustado. Confirma que la fuente Slide está en la escena de programa, que la fuente Presenter está en la pantalla confidence correcta y que cada método de control llega a la presentación correcta.</p>
-  <div class="cta-row"><a class="btn primary" href="#demo">Ver la demo de 20 segundos</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Abrir el inicio rápido</a></div>
+  <div class="cta-row"><a class="btn primary" href="#demo">Ver la demo de 20 segundos</a><a class="btn" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">Abrir el inicio rápido</a></div>
   <div class="next"><strong>¿Un flujo concreto?</strong> Consulta las guías de <a href="powerpoint-presenter-notes-obs.html">notas del orador</a>, <a href="powerpoint-obs-without-display-capture.html">trabajar sin captura de pantalla</a>, <a href="pdf-slides-presenter-view-obs.html">presentaciones PDF</a>o <a href="companion-stream-deck-powerpoint-obs.html">Companion y Stream Deck</a>.</div>
   <p class="install-return"><a href="#buy-installers">Obtener los instaladores oficiales</a></p>
 </article></main>

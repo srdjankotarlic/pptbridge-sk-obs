@@ -18,8 +18,7 @@
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/powerpoint-presenter-notes-obs.html">
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
-  <link rel="stylesheet" href="guide.css" />
-  <link rel="stylesheet" href="../checkout.css" />
+  <link rel="stylesheet" href="../style.css" />
   <script defer src="../checkout.js"></script>
 <!-- i18n:style -->
 <style>
@@ -32,13 +31,13 @@
 .i18n-lang-menu a[aria-current]{font-weight:700}
 .i18n-lang-float{position:absolute;top:12px;right:16px}
 .site-header .wrap{flex-wrap:wrap}
-.site-header .i18n-lang{margin-left:auto}
+.site-header .i18n-lang{margin-left:8px}
 </style>
 <!-- /i18n:style -->
 <script defer src="/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
-<body>
-<header class="site-header"><div class="wrap"><img src="../assets/favicon.png" alt="" /><a class="brand" href="../">PPTBridge SK</a><nav><a href="./">Guides</a><a href="../#install">Install</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>English</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="powerpoint-presenter-notes-obs.html" aria-current="page">English</a><a hreflang="de" lang="de" href="de/powerpoint-presenter-notes-obs.html">Deutsch</a><a hreflang="es" lang="es" href="es/powerpoint-presenter-notes-obs.html">Español</a><a hreflang="fr" lang="fr" href="fr/powerpoint-presenter-notes-obs.html">Français</a><a hreflang="it" lang="it" href="it/powerpoint-presenter-notes-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="pt-br/powerpoint-presenter-notes-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="ja/powerpoint-presenter-notes-obs.html">日本語</a><a hreflang="ko" lang="ko" href="ko/powerpoint-presenter-notes-obs.html">한국어</a></div></details><!-- /i18n:switcher -->
+<body class="guide">
+<header class="site-header"><div class="wrap"><img src="../assets/favicon.png" alt="" width="28" height="28" /><a class="brand" href="../">PPTBridge SK</a><nav><a href="./">Guides</a><a href="../#install">Install</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a><!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>English</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="powerpoint-presenter-notes-obs.html" aria-current="page">English</a><a hreflang="de" lang="de" href="de/powerpoint-presenter-notes-obs.html">Deutsch</a><a hreflang="es" lang="es" href="es/powerpoint-presenter-notes-obs.html">Español</a><a hreflang="fr" lang="fr" href="fr/powerpoint-presenter-notes-obs.html">Français</a><a hreflang="it" lang="it" href="it/powerpoint-presenter-notes-obs.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="pt-br/powerpoint-presenter-notes-obs.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="ja/powerpoint-presenter-notes-obs.html">日本語</a><a hreflang="ko" lang="ko" href="ko/powerpoint-presenter-notes-obs.html">한국어</a></div></details><!-- /i18n:switcher -->
 </nav></div></header>
 <main><article class="wrap">
   <div class="eyebrow">OBS presentation workflow</div>
@@ -46,14 +45,14 @@
   <p class="lede">The reliable layout is two OBS sources tied to the same deck: one clean source for Program and one confidence view for the speaker.</p>
   <p class="install-label">Get the official PPTBridge SK installers for Windows x64 and Apple Silicon Mac</p>
   <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once<small>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>Instant download after payment</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>Download from the link in your receipt</small></a>
+    <div><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 once</a><p>Use a personal GitHub account. The invitation to the private repository may take time to arrive.</p></div>
+    <div><a class="btn" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_powerpoint_presenter_notes_obs">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong></a><p>Instant download after payment</p></div>
+    <div><a class="btn" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad</a><p>Download from the link in your receipt</p></div>
   </div>
   <p class="demo-link" id="demo"><a href="../assets/pptbridge-demo-short.mp4">Watch the 20-second OBS demo (MP4)</a></p>
   <div class="meta"><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
   <p><a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">Try the free two-slide notes check</a> with your current OBS setup. Record both slides and check the playback for speaker notes.</p>
-  <img loading="lazy" class="shot" src="../assets/workflow-overview.png" alt="PPTBridge workflow with a clean Slide source and a separate Presenter source" width="1350" height="1350" />
+  <picture><source media="(max-width:860px)" srcset="../assets/pptbridge-two-views-tall-1200.webp" width="1200" height="1600" /><img loading="lazy" class="shot" src="../assets/pptbridge-two-views-1600.webp" srcset="../assets/pptbridge-two-views-1600.webp 1600w, ../assets/pptbridge-two-views-3200.webp 3200w" sizes="(max-width:872px) calc(100vw - 40px), 808px" alt="PPTBridge workflow with a clean Slide source and a separate Presenter source" width="1600" height="620" /></picture>
   <h2>Why normal capture gets awkward</h2>
   <p>Capturing the PowerPoint desktop or Presenter View can expose the cursor, window chrome, notifications, or speaker notes. It also makes OBS depend on which display and window PowerPoint currently owns.</p>
   <p>PPTBridge adds both outputs as native OBS sources. The audience never sees the Presenter source unless you deliberately put it in Program.</p>

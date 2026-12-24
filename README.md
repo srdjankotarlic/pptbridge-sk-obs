@@ -1,5 +1,7 @@
 # PPTBridge SK
 
+[![PPTBridge SK running inside OBS with clean Slide and Presenter sources](docs/assets/pptbridge-obs-3200.webp)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+
 **Present PDFs and live PowerPoint decks directly in OBS. Send clean slides to your audience while the presenter sees the current slide, what comes next, and the timer. PDFs run on Windows and macOS without PowerPoint or a separate PDF reader.**
 
 [Anleitung auf Deutsch – PowerPoint und PDF in OBS mit separater Referentenansicht präsentieren](https://srdjankotarlic.github.io/pptbridge-sk-obs/de/)
@@ -8,7 +10,7 @@ By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, live event director
 
 Built for and used in real live-event production. PPTBridge SK is an independent third-party plugin and is not affiliated with the OBS Project.
 
-[![Windows v0.5.10 stable](https://img.shields.io/badge/Windows-v0.5.10%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) [![macOS Apple Silicon v0.5.13 stable](https://img.shields.io/badge/macOS%20Apple%20Silicon-v0.5.13%20stable-2ea44f)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) ![OBS Studio 30+](https://img.shields.io/badge/OBS%20Studio-30%2B-4c4c4c)
+Windows x64 [v0.5.10 stable](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) · macOS Apple Silicon [v0.5.13 stable](https://srdjankotarlic.github.io/pptbridge-sk-obs/#buy-installers) · OBS Studio 30+
 
 [Try the free two-slide speaker notes check](https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/) with your current OBS setup. Record both slides and play the recording back to check what the audience sees.
 
@@ -22,8 +24,6 @@ You pay for the official prebuilt installers. The [native OBS plugin](native-plu
 
 PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
-[![PPTBridge SK running inside OBS with clean Slide and Presenter sources](native-plugin/media/github/pptbridge-demo-preview.png)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
-
 ## Why I charge for the official installers
 
 I started PPTBridge SK as an open-source project and made the first installers available for free. As more people started using it, I spent more of my own time testing Windows and Mac builds, investigating OBS and PowerPoint compatibility, and fixing issues that show up during real productions.
@@ -31,6 +31,8 @@ I started PPTBridge SK as an open-source project and made the first installers a
 Charging once for the official installers helps me keep doing that work. Your payment supports ongoing testing, fixes, and research into better ways to run PDF and PowerPoint presentations in OBS. The source code remains public.
 
 ## Present PDFs Directly In OBS
+
+![A PDF page in OBS Studio: the presenter view in Preview and the clean page in Program](docs/assets/pptbridge-pdf-3200.webp)
 
 [Send your speaker a three-page camera and caption check](docs/guest-check/) in English or German. A remote viewer can test the room codes on a phone before the talk.
 
@@ -97,6 +99,8 @@ PDF decks render directly on Windows and macOS and do not require PowerPoint. De
 
 ## Two Sources, One Deck
 
+![The clean slide for the audience next to the presenter view with the next slide, notes and timer](docs/assets/pptbridge-two-views-3200.webp)
+
 | OBS source | What it shows | Put it here |
 | --- | --- | --- |
 | `PPTBridge SK Slide` | Clean PDF pages or PowerPoint slides; animations/video in PowerPoint live mode | Program scene, projector, stream, or recording |
@@ -117,6 +121,8 @@ The presenter view is rendered by PPTBridge inside OBS. It is not a screen captu
 - Recovers or reattaches a live slideshow without restarting the whole OBS session.
 
 ## PowerPoint Live Mode
+
+![Source settings in OBS: a PowerPoint deck with the Live Mode buttons, and a PDF with page buttons](docs/assets/pptbridge-settings-3200.webp)
 
 **macOS:** turn off Stage Manager in `System Settings > Desktop & Dock` for
 live animation and video while working in other apps. With Stage Manager on,
@@ -168,6 +174,8 @@ OSC feedback can report current/total slide, titles, timer, deck/file/source nam
 Create one OBS scene per deck and add that deck's Slide/Presenter sources to it. Start each `.pptx` you want ready, then switch Program scenes during the show. Hotkeys, OSC, and clicker capture follow the PPTBridge source in the current Program scene, not whichever source happened to render last.
 
 ## Presenter Customization
+
+![Presenter view with the current slide, the next slide, speaker notes and the cue list](docs/assets/pptbridge-cues-2400.webp)
 
 `PPTBridge SK Presenter` includes:
 
@@ -264,3 +272,5 @@ The original project is covered by the MIT license in the repository root. The n
 ## Credits
 
 Built by [Srdjan Kotarlic](https://github.com/srdjankotarlic) for real live-production work on stage and in broadcast.
+
+The pictures show PPTBridge SK in OBS Studio on a Mac. The conference and its talks are made up. [Picture credits](docs/CREDITS.md)

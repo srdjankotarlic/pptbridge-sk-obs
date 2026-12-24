@@ -17,6 +17,9 @@
   "86b69e4e35": "Use PowerPoint without display capture",
   "73d93fea19": "A native-source workflow that does not expose the desktop or require a second computer.",
   "743d926cba": "Get the official PPTBridge SK installers for Windows x64 and Apple Silicon Mac",
+  "3565d9c71e": "Use a personal GitHub account. The invitation to the private repository may take time to arrive.",
+  "20f5bbdc21": "Instant download after payment",
+  "aea63bbf21": "Download from the link in your receipt",
   "9723df84b2": "<a href=\"{{0}}\">Watch the 20-second OBS demo (MP4)</a>",
   "8fb228f796": "PPTBridge SK",
   "fd6c3ebf7b": "Install",
@@ -27,11 +30,8 @@
   "2b600400d4": "use the",
   "04e6b28c9c": "PPTBridge show checklist",
   "de2115b44b": "GitHub Sponsors · {{0}} once",
-  "3565d9c71e": "Use a personal GitHub account. The invitation to the private repository may take time to arrive.",
   "9cda3ac633": "itch.io",
-  "20f5bbdc21": "Instant download after payment",
   "5e0e084d9f": "Gumroad",
-  "aea63bbf21": "Download from the link in your receipt",
   "d61fc1dd96": "Ask a setup question",
   "bd7b4f006d": "Report an issue"
 }

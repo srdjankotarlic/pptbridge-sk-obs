@@ -19,8 +19,7 @@
   <link rel="alternate" hreflang="x-default" href="https://srdjankotarlic.github.io/pptbridge-sk-obs/guides/obs-powerpoint-plugin.html">
   <!-- /i18n:hreflang -->
   <link rel="icon" type="image/png" href="../../assets/favicon.png" />
-  <link rel="stylesheet" href="../guide.css" />
-  <link rel="stylesheet" href="../../checkout.css" />
+  <link rel="stylesheet" href="../../style.css" />
   <script defer src="../../checkout.js"></script>
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="PPTBridge SK" />
@@ -65,15 +64,15 @@
 .i18n-lang-menu a[aria-current]{font-weight:700}
 .i18n-lang-float{position:absolute;top:12px;right:16px}
 .site-header .wrap{flex-wrap:wrap}
-.site-header .i18n-lang{margin-left:auto}
+.site-header .i18n-lang{margin-left:8px}
 </style>
 <!-- /i18n:style -->
 <script defer src="/measure.js" data-site="85478251-37a9-4b6a-b9f1-23c482b2c2d3"></script>
 </head>
-<body>
+<body class="guide">
 <header class="site-header">
   <div class="wrap">
-    <img src="../../assets/favicon.png" alt="" />
+    <img src="../../assets/favicon.png" alt="" width="28" height="28" />
     <a class="brand" href="../../ko/">PPTBridge SK</a>
     <nav><a href="./">가이드</a><a href="#demo">데모</a><a href="../../ko/#install">설치</a><a href="https://github.com/srdjankotarlic/pptbridge-sk-obs">GitHub</a></nav>
 <!-- i18n:switcher --><details class="i18n-lang"><summary aria-label="Language"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>한국어</summary><div class="i18n-lang-menu"><a hreflang="en" lang="en" href="../obs-powerpoint-plugin.html">English</a><a hreflang="de" lang="de" href="../de/obs-powerpoint-plugin.html">Deutsch</a><a hreflang="es" lang="es" href="../es/obs-powerpoint-plugin.html">Español</a><a hreflang="fr" lang="fr" href="../fr/obs-powerpoint-plugin.html">Français</a><a hreflang="it" lang="it" href="../it/obs-powerpoint-plugin.html">Italiano</a><a hreflang="pt-BR" lang="pt-BR" href="../pt-br/obs-powerpoint-plugin.html">Português (Brasil)</a><a hreflang="ja" lang="ja" href="../ja/obs-powerpoint-plugin.html">日本語</a><a hreflang="ko" lang="ko" href="obs-powerpoint-plugin.html" aria-current="page">한국어</a></div></details><!-- /i18n:switcher -->
@@ -85,12 +84,12 @@
   <p class="lede">PPTBridge SK는 깔끔한 슬라이드 출력과 발표자/컨피던스 화면을 두 개의 기본 소스로 OBS에 추가합니다. 관객은 자료만 보고, 발표자나 오퍼레이터는 노트, 다음 슬라이드, 타이머, 큐 목록을 봅니다.</p>
   <p class="install-label">Windows x64 및 Apple Silicon Mac용 PPTBridge SK 공식 설치 파일</p>
   <div class="checkout" id="buy-installers">
-    <a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 일시불<small>개인 GitHub 계정을 사용하세요. 비공개 저장소 초대가 도착하기까지 시간이 걸릴 수 있습니다.</small></a>
-    <a class="btn secondary" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong><small>결제 후 즉시 다운로드</small></a>
-    <a class="btn secondary" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad<small>영수증의 링크에서 다운로드</small></a>
+    <div><a class="btn primary" href="https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583">GitHub Sponsors · $2 일시불</a><p>개인 GitHub 계정을 사용하세요. 비공개 저장소 초대가 도착하기까지 시간이 걸릴 수 있습니다.</p></div>
+    <div><a class="btn" id="buy-itch" href="https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=pptbridge_sk&amp;utm_content=guide_obs_powerpoint_plugin">itch.io <strong id="winter-sale-2026" hidden>$1.40</strong></a><p>결제 후 즉시 다운로드</p></div>
+    <div><a class="btn" href="https://kotagimna.gumroad.com/l/pptbridge-sk">Gumroad</a><p>영수증의 링크에서 다운로드</p></div>
   </div>
   <div class="quick-demo" id="demo">
-    <video width="1280" height="720" controls muted playsinline preload="none" poster="../../assets/demo-preview.png" aria-label="PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력">
+    <video width="1920" height="1080" controls muted playsinline preload="none" poster="../../assets/demo-poster.jpg" aria-label="PPTBridge SK 데모: 발표자 화면과 깨끗한 슬라이드 출력">
       <source src="../../assets/pptbridge-demo-short.mp4" type="video/mp4" />
     </video>
     <div>
@@ -101,7 +100,7 @@
   <div class="meta"><span>오픈 소스</span><span>Windows x64</span><span>macOS Apple Silicon</span><span>OBS Studio 30+</span></div>
 
   <p>현재 OBS 설정에서 발표자 노트가 시청자에게 보이는지 <a href="https://srdjankotarlic.github.io/guides/obs-powerpoint-speaker-notes/">슬라이드 두 장으로 무료로 확인해 보세요</a>. 두 슬라이드를 모두 녹화한 뒤 재생하면서 발표자 노트가 화면에 나오는지 확인하세요.</p>
-  <img loading="lazy" class="shot" src="../../assets/workflow-overview.png" alt="프로그램용 깔끔한 Slide 소스와 발표자용 별도 Presenter 소스를 쓰는 PPTBridge SK 작업 흐름" width="1350" height="1350" />
+  <picture><source media="(max-width:860px)" srcset="../../assets/pptbridge-two-views-tall-1200.webp" width="1200" height="1600" /><img loading="lazy" class="shot" src="../../assets/pptbridge-two-views-1600.webp" srcset="../../assets/pptbridge-two-views-1600.webp 1600w, ../../assets/pptbridge-two-views-3200.webp 3200w" sizes="(max-width:872px) calc(100vw - 40px), 808px" alt="프로그램용 깔끔한 Slide 소스와 발표자용 별도 Presenter 소스를 쓰는 PPTBridge SK 작업 흐름" width="1600" height="620" /></picture>
 
   <h2>어떤 문제를 해결하나요?</h2>
   <p>일반적인 PowerPoint 캡처는 전체 화면 슬라이드 쇼, 두 번째 화면, 신중한 창 선택이 필요한 경우가 많습니다. 그러면 바탕화면이 드러나거나, 발표자 노트가 엉뚱한 출력으로 나가거나, 슬라이드 제어가 키보드 포커스에 좌우될 수 있습니다. PPTBridge는 발표 작업 흐름을 OBS 안에 둡니다:</p>
@@ -144,7 +143,7 @@
 
   <h2>라이브로 쓰기 전에</h2>
   <p>실제로 쓸 제작용 컴퓨터에서 바로 그 자료로 리허설하세요. 특히 사용자 글꼴, 애니메이션, 내장 비디오나 오디오가 있는 발표라면 더욱 그렇습니다. Slide 소스가 프로그램 장면에 있는지, Presenter 소스가 올바른 컨피던스 화면에 있는지, 모든 제어 방식이 올바른 자료에 닿는지 확인하세요.</p>
-  <div class="cta-row"><a class="btn primary" href="#demo">20초 데모 보기</a><a class="btn secondary" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">빠른 시작 열기</a></div>
+  <div class="cta-row"><a class="btn primary" href="#demo">20초 데모 보기</a><a class="btn" href="https://github.com/srdjankotarlic/pptbridge-sk-obs/blob/main/QUICKSTART.md">빠른 시작 열기</a></div>
   <div class="next"><strong>특정 작업 흐름이 필요하신가요?</strong> 다음 가이드도 참고하세요: <a href="powerpoint-presenter-notes-obs.html">발표자 노트</a>, <a href="powerpoint-obs-without-display-capture.html">화면 캡처 없는 작업</a>, <a href="pdf-slides-presenter-view-obs.html">PDF 자료</a>또는 <a href="companion-stream-deck-powerpoint-obs.html">Companion과 Stream Deck</a>.</div>
   <p class="install-return"><a href="#buy-installers">공식 설치 파일 받기</a></p>
 </article></main>
