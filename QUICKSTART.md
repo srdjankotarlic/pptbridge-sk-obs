@@ -2,6 +2,8 @@
 
 This is the shortest path from download to a working PDF or PowerPoint scene in OBS. **PDFs work directly on Windows and macOS, without PowerPoint or a separate PDF reader.**
 
+Prefer to watch? [The 4:41 tutorial](https://www.youtube.com/watch?v=Ft_qaUFKMhE) shows the whole setup on a Mac.
+
 ## 1. Download The Right ZIP
 
 [GitHub Sponsors · $2 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691583) requires a personal account. The invitation can take time. [itch.io · Instant download](https://srdjankotarlic.itch.io/pptbridge-sk?utm_source=github&utm_medium=referral&utm_campaign=pptbridge_sk&utm_content=quickstart) gives you the installer immediately after payment. [Gumroad](https://kotagimna.gumroad.com/l/pptbridge-sk) sends a receipt link.
