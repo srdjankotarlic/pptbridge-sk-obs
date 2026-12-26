@@ -1,6 +1,4 @@
-<img src="docs/assets/icon-512.png" width="200" height="200" alt="PPTBridge SK logo">
-
-# PPTBridge SK
+# <img src="docs/assets/icon-256.png" width="36" height="36" alt="PPTBridge SK logo"> PPTBridge SK
 
 [![PPTBridge SK running inside OBS with clean Slide and Presenter sources](docs/assets/pptbridge-obs-3200.webp)](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
