@@ -55,5 +55,3 @@ footer{border-top:1px solid var(--line);color:var(--sub);font-size:15px;padding-
 .part{padding-bottom:80px}.say{margin-top:24px}.cols{gap:28px;margin-top:36px}.after{margin-top:32px}.row>.wrap{padding-block:48px}}
 @media(max-width:620px){header .wrap{gap:9px}header img{width:32px;height:32px}.name,.brand{font-size:18px}.guide header .wrap{padding-block:14px}.guide header nav a:not(:last-of-type){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-.chapters{list-style:none;padding:0;max-width:34em}.chapters li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid #ffffff1f}.chapters span{color:var(--sub);font-variant-numeric:tabular-nums}
