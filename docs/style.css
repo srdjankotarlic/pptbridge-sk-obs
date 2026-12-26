@@ -24,7 +24,7 @@ header nav{margin-left:auto;display:flex;align-items:center;gap:8px 24px}header 
 /* opening */
 .hero{padding-top:40px;text-align:center}.hero h1{font-size:clamp(34px,4.3vw,58px)}.hero .sub{max-width:34em;margin:22px auto 0;color:var(--sub);font-size:21px;text-wrap:pretty}
 .hero .checkout{max-width:960px;margin:34px auto 0}.hero .support-note{margin-top:22px}.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;margin-top:10px}.quick .support-note{margin:0}
-.hero figure{padding:36px 0 88px}.hero figure img{width:100%}
+.hero figure{padding:36px 0 88px}.close{padding:110px 0 120px;text-align:center}.close img{display:block;margin:0 auto 34px}.hero figure img{width:100%}
 .badges,.guide .meta{display:flex;flex-wrap:wrap;color:var(--sub);font-size:16px;overflow:hidden}.badges span,.meta span{position:relative;padding-left:1.3em}.badges span::before,.meta span::before{content:"·";position:absolute;left:.52em}.badges span:first-child,.meta span:first-child{padding-left:0}.badges span:first-child::before,.meta span:first-child::before{content:none}
 .badges{margin-top:24px;justify-content:center}
 /* one picture, one thing it does */
