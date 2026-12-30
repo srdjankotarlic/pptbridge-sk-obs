@@ -13,6 +13,7 @@
   "aea63bbf21": "Download from the link in your receipt",
   "ef9763c902": "Watch the next slide on the left. When the operator advances, that slide goes to the audience on the right.",
   "9723df84b2": "<a href=\"{{0}}\">Watch the 20-second OBS demo (MP4)</a>",
+  "2f3854db62": "<a href=\"{{0}}\">Watch the tutorial on YouTube (3:11)</a>",
   "d3060e4cea": "<a href=\"{{0}}\">Try the free two-slide notes check</a> with your current OBS setup. Record both slides and check the playback for speaker notes.",
   "2b52e291ab": "What problem does it solve?",
   "2b7cca2c5e": "Normal PowerPoint capture often needs a full-screen slideshow, a second display, or a carefully selected window. That can expose the desktop, put presenter notes on the wrong output, and make slide control depend on keyboard focus. PPTBridge keeps the presentation workflow inside OBS:",

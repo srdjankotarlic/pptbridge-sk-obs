@@ -2,7 +2,7 @@
 
 **Created by Srđan Kotarlić** | Windows v0.5.10 / Apple Silicon v0.5.13
 
-For the fastest install path, start with [QUICKSTART.md](QUICKSTART.md). This guide is the fuller walkthrough for setup, controls, multiple decks, and troubleshooting.
+For the fastest install path, start with [QUICKSTART.md](QUICKSTART.md). To see every click first, [watch the 3:11 tutorial on YouTube](https://www.youtube.com/watch?v=DnbcBvMHVzM). This guide is the fuller walkthrough for setup, controls, multiple decks, and troubleshooting.
 
 ## What This Is
 
