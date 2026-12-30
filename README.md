@@ -22,7 +22,7 @@ Windows x64 [v0.5.10 stable](https://srdjankotarlic.github.io/pptbridge-sk-obs/#
 
 You pay for the official prebuilt installers. The [native OBS plugin](native-plugin/LICENSE) is GPL-2.0-or-later. The repository also contains [MIT-licensed code](LICENSE). You can [build from source](BUILDING.md) for free.
 
-PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the tutorial on YouTube, 4:42](https://www.youtube.com/watch?v=Ft_qaUFKMhE) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
+PPTX files require desktop PowerPoint. PDFs work without Office. [5-minute quickstart](QUICKSTART.md) · [Watch the tutorial on YouTube, 3:11](https://www.youtube.com/watch?v=DnbcBvMHVzM) · [Watch the 20-second demo](https://srdjankotarlic.github.io/pptbridge-sk-obs/#demo)
 
 ## Why I charge for the official installers
 

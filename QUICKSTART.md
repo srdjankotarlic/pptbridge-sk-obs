@@ -2,7 +2,7 @@
 
 This is the shortest path from download to a working PDF or PowerPoint scene in OBS. **PDFs work directly on Windows and macOS, without PowerPoint or a separate PDF reader.**
 
-Prefer to watch? [The 4:42 tutorial on YouTube](https://www.youtube.com/watch?v=Ft_qaUFKMhE) shows the whole setup on a Mac.
+Prefer to watch? [The 3:11 tutorial on YouTube](https://www.youtube.com/watch?v=DnbcBvMHVzM) shows the whole setup on a Mac.
 
 ## 1. Download The Right ZIP
 

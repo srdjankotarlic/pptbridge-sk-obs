@@ -83,7 +83,6 @@
   "727399af75": "Doppelklicken Sie auf <code>INSTALL.cmd</code>.",
   "1ccc2021ae": "Öffnen Sie OBS Studio (30+). PowerPoint wird nur für PowerPoint-Dateien benötigt.",
   "baa5c1df94": "Fügen Sie <code>PPTBridge SK Slide</code> für die Publikumsausgabe hinzu.",
-  "f7362b2478": "Ausführliche Anleitungen (Englisch): <a href=\"{{0}}\">Schnellstart</a> · <a href=\"{{1}}\">Einrichtung</a> · <a href=\"{{2}}\">Companion / OSC</a>",
   "772a06bd2f": "Steuern Sie Ihre Folien so, wie Sie Ihre Show fahren",
   "b7acd8caf1": "PPTBridge ignoriert OBS-Hotkeys, solange eine andere App im Fokus ist – Tippen in anderen Programmen blättert also nie versehentlich weiter. Aktivieren Sie die globale Presenter-Erfassung nur, wenn eine Bühnenfernbedienung die Folien app-übergreifend steuern soll.",
   "cf3c65c920": "OBS-Hotkeys",
@@ -131,7 +130,6 @@
   "ea1d3df298": "Steuerung",
   "929a28d261": "Anleitungen",
   "5442e2b64f": "GitHub",
-  "b990592d05": "PPTBridge SK Logo",
   "de2115b44b": "GitHub Sponsors · einmalig {{0}}",
   "9cda3ac633": "itch.io",
   "5e0e084d9f": "Gumroad",
@@ -150,5 +148,7 @@
   "6ace9c7a7c": "PPTBridge-SK-Workflow: Slide-Quelle fürs Publikum und Presenter-Quelle für den Referentenmonitor",
   "599d0f4240": "Über den Entwickler",
   "18a30cb599": "Eigenschaften der Quelle in OBS: eine PowerPoint-Präsentation mit den Schaltflächen für den Live-Modus und ein PDF mit Schaltflächen zum Blättern",
-  "02d3b58e43": "Referentenansicht mit aktueller Folie, nächster Folie, Sprechernotizen und Cue-Liste"
+  "02d3b58e43": "Referentenansicht mit aktueller Folie, nächster Folie, Sprechernotizen und Cue-Liste",
+  "900696a86d": "Ausführliche Anleitungen (Englisch): <a href=\"{{0}}\">Video-Tutorial auf YouTube</a> · <a href=\"{{1}}\">Schnellstart</a> · <a href=\"{{2}}\">Einrichtung</a> · <a href=\"{{3}}\">Companion / OSC</a>",
+  "32a6dbd171": "<a href=\"{{0}}\">Tutorial auf YouTube ansehen</a> (3:11, Text auf Englisch): Installation, Folien, Notizen für den Redner, PDF, Klicker, schwarzer Bildschirm und Live-Animationen."
 }

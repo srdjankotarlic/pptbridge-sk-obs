@@ -83,7 +83,6 @@
   "727399af75": "Clique duas vezes em <code>INSTALL.cmd</code>.",
   "1ccc2021ae": "Abra o OBS Studio (30+). O PowerPoint só é necessário para arquivos do PowerPoint.",
   "baa5c1df94": "Adicione o <code>PPTBridge SK Slide</code> para a saída do público.",
-  "f7362b2478": "Guias completos (em inglês): <a href=\"{{0}}\">Início rápido</a> · <a href=\"{{1}}\">Guia de configuração</a> · <a href=\"{{2}}\">Companion / OSC</a>",
   "772a06bd2f": "Controle os slides do jeito que você conduz o seu evento",
   "b7acd8caf1": "O PPTBridge ignora os atalhos do OBS quando outro aplicativo está em foco, então digitar em outro lugar nunca muda um slide. Ative a captura global do passador de slides só quando quiser que um controle de palco passe os slides a partir de qualquer aplicativo.",
   "cf3c65c920": "Atalhos do OBS",
@@ -131,7 +130,6 @@
   "ea1d3df298": "Controle",
   "929a28d261": "Guias",
   "5442e2b64f": "GitHub",
-  "b990592d05": "Logo do PPTBridge SK",
   "de2115b44b": "GitHub Sponsors · pagamento único de {{0}}",
   "9cda3ac633": "itch.io",
   "5e0e084d9f": "Gumroad",
@@ -150,5 +148,7 @@
   "6ace9c7a7c": "Fluxo do PPTBridge SK: fonte Slide para o público e fonte Presenter para o monitor do orador",
   "599d0f4240": "Sobre o desenvolvedor",
   "18a30cb599": "Propriedades da fonte no OBS: uma apresentação do PowerPoint com os botões do modo ao vivo e um PDF com os botões para mudar de página",
-  "02d3b58e43": "Visão do apresentador com o slide atual, o próximo slide, as anotações do orador e a lista de deixas"
+  "02d3b58e43": "Visão do apresentador com o slide atual, o próximo slide, as anotações do orador e a lista de deixas",
+  "900696a86d": "Guias completos (em inglês): <a href=\"{{0}}\">Tutorial em vídeo no YouTube</a> · <a href=\"{{1}}\">Início rápido</a> · <a href=\"{{2}}\">Guia de configuração</a> · <a href=\"{{3}}\">Companion / OSC</a>",
+  "32a6dbd171": "<a href=\"{{0}}\">Assistir ao tutorial no YouTube</a> (3:11, textos em inglês): instalação, slides, notas do apresentador, PDF, passador de slides, tela preta e animações ao vivo."
 }

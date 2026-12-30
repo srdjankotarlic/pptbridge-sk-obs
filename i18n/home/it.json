@@ -83,7 +83,6 @@
   "727399af75": "Fai doppio clic su <code>INSTALL.cmd</code>.",
   "1ccc2021ae": "Apri OBS Studio (30+). PowerPoint serve solo per i file PowerPoint.",
   "baa5c1df94": "Aggiungi <code>PPTBridge SK Slide</code> per l’uscita del pubblico.",
-  "f7362b2478": "Guide complete (in inglese): <a href=\"{{0}}\">Avvio rapido</a> · <a href=\"{{1}}\">Guida all’installazione</a> · <a href=\"{{2}}\">Companion / OSC</a>",
   "772a06bd2f": "Controlla le slide come gestisci il tuo show",
   "b7acd8caf1": "PPTBridge ignora le scorciatoie di OBS quando un’altra app è in primo piano, quindi scrivere altrove non cambia mai una slide. Attiva la cattura globale del presenter solo se vuoi che un telecomando di palco controlli le slide da qualsiasi app.",
   "cf3c65c920": "Scorciatoie di OBS",
@@ -131,7 +130,6 @@
   "ea1d3df298": "Controllo",
   "929a28d261": "Guide",
   "5442e2b64f": "GitHub",
-  "b990592d05": "Logo di PPTBridge SK",
   "de2115b44b": "GitHub Sponsors · {{0}} una tantum",
   "9cda3ac633": "itch.io",
   "5e0e084d9f": "Gumroad",
@@ -150,5 +148,7 @@
   "6ace9c7a7c": "Flusso di PPTBridge SK: fonte Slide per il pubblico e fonte Presenter per il monitor del relatore",
   "599d0f4240": "Informazioni sullo sviluppatore",
   "18a30cb599": "Proprietà della fonte in OBS: una presentazione PowerPoint con i pulsanti della modalità live e un PDF con i pulsanti per cambiare pagina",
-  "02d3b58e43": "Vista relatore con la diapositiva corrente, la successiva, le note del relatore e la lista dei cue"
+  "02d3b58e43": "Vista relatore con la diapositiva corrente, la successiva, le note del relatore e la lista dei cue",
+  "900696a86d": "Guide complete (in inglese): <a href=\"{{0}}\">Video tutorial su YouTube</a> · <a href=\"{{1}}\">Avvio rapido</a> · <a href=\"{{2}}\">Guida all’installazione</a> · <a href=\"{{3}}\">Companion / OSC</a>",
+  "32a6dbd171": "<a href=\"{{0}}\">Guarda il tutorial su YouTube</a> (3:11, testi in inglese): installazione, slide, note del relatore, PDF, telecomando, schermo nero e animazioni dal vivo."
 }

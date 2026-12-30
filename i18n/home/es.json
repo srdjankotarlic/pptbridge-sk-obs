@@ -83,7 +83,6 @@
   "727399af75": "Haz doble clic en <code>INSTALL.cmd</code>.",
   "1ccc2021ae": "Abre OBS Studio (30+). PowerPoint solo se necesita para archivos de PowerPoint.",
   "baa5c1df94": "Añade <code>PPTBridge SK Slide</code> para la salida del público.",
-  "f7362b2478": "Guías completas (en inglés): <a href=\"{{0}}\">Inicio rápido</a> · <a href=\"{{1}}\">Guía de configuración</a> · <a href=\"{{2}}\">Companion / OSC</a>",
   "772a06bd2f": "Controla tus diapositivas como manejas tu evento",
   "b7acd8caf1": "PPTBridge ignora los atajos de OBS cuando otra aplicación está en primer plano, así que escribir en otro programa nunca cambia una diapositiva. Activa la captura global del presentador inalámbrico solo cuando quieras que un control de escenario mueva las diapositivas desde cualquier aplicación.",
   "cf3c65c920": "Atajos de OBS",
@@ -131,7 +130,6 @@
   "ea1d3df298": "Control",
   "929a28d261": "Guías",
   "5442e2b64f": "GitHub",
-  "b990592d05": "Logotipo de PPTBridge SK",
   "de2115b44b": "GitHub Sponsors · pago único de {{0}}",
   "9cda3ac633": "itch.io",
   "5e0e084d9f": "Gumroad",
@@ -150,5 +148,7 @@
   "6ace9c7a7c": "Flujo de PPTBridge SK: fuente Slide para el público y fuente Presenter para el monitor del orador",
   "599d0f4240": "Sobre el desarrollador",
   "18a30cb599": "Propiedades de la fuente en OBS: una presentación de PowerPoint con los botones del modo en vivo y un PDF con los botones para pasar páginas",
-  "02d3b58e43": "Vista de presentador con la diapositiva actual, la siguiente, las notas del orador y la lista de cues"
+  "02d3b58e43": "Vista de presentador con la diapositiva actual, la siguiente, las notas del orador y la lista de cues",
+  "900696a86d": "Guías completas (en inglés): <a href=\"{{0}}\">Tutorial en vídeo en YouTube</a> · <a href=\"{{1}}\">Inicio rápido</a> · <a href=\"{{2}}\">Guía de configuración</a> · <a href=\"{{3}}\">Companion / OSC</a>",
+  "32a6dbd171": "<a href=\"{{0}}\">Ver el tutorial en YouTube</a> (3:11, textos en inglés): instalación, diapositivas, notas del orador, PDF, mando, pantalla en negro y animaciones en directo."
 }

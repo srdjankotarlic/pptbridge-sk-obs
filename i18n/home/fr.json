@@ -83,7 +83,6 @@
   "727399af75": "Double-cliquez sur <code>INSTALL.cmd</code>.",
   "1ccc2021ae": "Ouvrez OBS Studio (30+). PowerPoint n’est nécessaire que pour les fichiers PowerPoint.",
   "baa5c1df94": "Ajoutez <code>PPTBridge SK Slide</code> pour la sortie public.",
-  "f7362b2478": "Guides complets (en anglais) : <a href=\"{{0}}\">Démarrage rapide</a> · <a href=\"{{1}}\">Guide d’installation</a> · <a href=\"{{2}}\">Companion / OSC</a>",
   "772a06bd2f": "Pilotez vos diapositives comme vous menez votre spectacle",
   "b7acd8caf1": "PPTBridge ignore les raccourcis OBS lorsqu’une autre application est au premier plan : taper ailleurs ne change jamais de diapositive. Activez la capture globale de la télécommande seulement si vous voulez qu’une télécommande de scène pilote les diapositives depuis n’importe quelle application.",
   "cf3c65c920": "Raccourcis OBS",
@@ -131,7 +130,6 @@
   "ea1d3df298": "Pilotage",
   "929a28d261": "Guides",
   "5442e2b64f": "GitHub",
-  "b990592d05": "Logo de PPTBridge SK",
   "de2115b44b": "GitHub Sponsors · paiement unique de {{0}}",
   "9cda3ac633": "itch.io",
   "5e0e084d9f": "Gumroad",
@@ -150,5 +148,7 @@
   "6ace9c7a7c": "Flux PPTBridge SK : source Slide pour le public et source Presenter pour l’écran de l’orateur",
   "599d0f4240": "À propos du développeur",
   "18a30cb599": "Propriétés de la source dans OBS : une présentation PowerPoint avec les boutons du mode live et un PDF avec les boutons de navigation",
-  "02d3b58e43": "Vue présentateur avec la diapositive actuelle, la suivante, les notes de l’orateur et la liste de cues"
+  "02d3b58e43": "Vue présentateur avec la diapositive actuelle, la suivante, les notes de l’orateur et la liste de cues",
+  "900696a86d": "Guides complets (en anglais) : <a href=\"{{0}}\">Tutoriel vidéo sur YouTube</a> · <a href=\"{{1}}\">Démarrage rapide</a> · <a href=\"{{2}}\">Guide d’installation</a> · <a href=\"{{3}}\">Companion / OSC</a>",
+  "32a6dbd171": "<a href=\"{{0}}\">Voir le tutoriel sur YouTube</a> (3:11, textes en anglais) : installation, diapositives, notes de l’orateur, PDF, télécommande, écran noir et animations en direct."
 }
